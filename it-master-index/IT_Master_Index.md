@@ -1,0 +1,6263 @@
+# 0. Information Technology
+
+## 1 Computing and Engineering Foundations
+
+### 1.1 Computer Science → 1.5, 1.7
+- 1.1.1 Theory of computation
+    - 1.1.1.1 Automata
+        - 1.1.1.1.1 deterministic finite automata
+        - 1.1.1.1.2 nondeterministic finite automata
+        - 1.1.1.1.3 pushdown automata
+        - 1.1.1.1.4 Turing machines
+    - 1.1.1.2 Formal languages
+        - 1.1.1.2.1 regular
+        - 1.1.1.2.2 context-free
+        - 1.1.1.2.3 context-sensitive
+        - 1.1.1.2.4 recursively enumerable
+    - 1.1.1.3 Computability
+        - 1.1.1.3.1 decidability
+        - 1.1.1.3.2 reducibility
+        - 1.1.1.3.3 halting problem
+- 1.1.2 Complexity theory
+    - 1.1.2.1 Time and space
+        - 1.1.2.1.1 P
+        - 1.1.2.1.2 NP
+        - 1.1.2.1.3 PSPACE
+        - 1.1.2.1.4 EXPTIME
+        - 1.1.2.1.5 NP-completeness
+        - 1.1.2.1.6 parameterized complexity
+- 1.1.3 Algorithms
+    - 1.1.3.1 Algorithm design
+        - 1.1.3.1.1 divide and conquer
+        - 1.1.3.1.2 greedy algorithms
+        - 1.1.3.1.3 dynamic programming
+        - 1.1.3.1.4 backtracking
+        - 1.1.3.1.5 randomized algorithms
+    - 1.1.3.2 Sorting
+        - 1.1.3.2.1 insertion sort
+        - 1.1.3.2.2 merge sort
+        - 1.1.3.2.3 quicksort
+        - 1.1.3.2.4 heapsort
+        - 1.1.3.2.5 counting sort
+        - 1.1.3.2.6 radix sort
+    - 1.1.3.3 Graph algorithms
+        - 1.1.3.3.1 breadth-first search
+        - 1.1.3.3.2 depth-first search
+        - 1.1.3.3.3 Dijkstra
+        - 1.1.3.3.4 Bellman–Ford
+        - 1.1.3.3.5 Floyd–Warshall
+        - 1.1.3.3.6 Kruskal
+        - 1.1.3.3.7 Prim
+        - 1.1.3.3.8 max flow
+        - 1.1.3.3.9 Shortest paths
+            - 1.1.3.3.9.1 Single-source shortest paths
+                - 1.1.3.3.9.1.1 Edge-weight assumptions
+                - 1.1.3.3.9.1.2 Relaxation
+                - 1.1.3.3.9.1.3 Negative cycles
+    - 1.1.3.4 String algorithms
+        - 1.1.3.4.1 Knuth–Morris–Pratt
+        - 1.1.3.4.2 Boyer–Moore
+        - 1.1.3.4.3 Aho–Corasick
+        - 1.1.3.4.4 suffix arrays
+- 1.1.4 Data structures
+    - 1.1.4.1 Linear structures
+        - 1.1.4.1.1 array
+        - 1.1.4.1.2 linked list
+        - 1.1.4.1.3 stack
+        - 1.1.4.1.4 queue
+        - 1.1.4.1.5 deque
+    - 1.1.4.2 Associative structures
+        - 1.1.4.2.1 hash table
+        - 1.1.4.2.2 hash function
+        - 1.1.4.2.3 collision resolution
+        - 1.1.4.2.4 load factor
+    - 1.1.4.3 Trees
+        - 1.1.4.3.1 binary search tree
+        - 1.1.4.3.2 AVL tree
+        - 1.1.4.3.3 red–black tree
+        - 1.1.4.3.4 B-tree
+        - 1.1.4.3.5 B+ tree
+        - 1.1.4.3.6 trie
+        - 1.1.4.3.7 heap
+    - 1.1.4.4 Graphs
+        - 1.1.4.4.1 adjacency list
+        - 1.1.4.4.2 adjacency matrix
+        - 1.1.4.4.3 edge list
+        - 1.1.4.4.4 disjoint sets
+- 1.1.5 Algorithms and data structures
+    - 1.1.5.1 Arrays and lists
+    - 1.1.5.2 Stacks and queues
+    - 1.1.5.3 Hash tables
+    - 1.1.5.4 Trees and graphs
+    - 1.1.5.5 Searching
+    - 1.1.5.6 Sorting
+    - 1.1.5.7 Complexity
+- 1.1.6 Computational theory
+- 1.1.7 Discrete mathematics
+- 1.1.8 Computational mathematics
+- 1.1.9 Computer architecture
+- 1.1.10 Automata theory
+    - 1.1.10.1 Finite-state models
+        - 1.1.10.1.1 Finite automata
+            - 1.1.10.1.1.1 Regular languages
+                - 1.1.10.1.1.1.1 Determinism
+                - 1.1.10.1.1.1.2 Closure under union
+                - 1.1.10.1.1.1.3 State minimization
+- 1.1.11 Programming language theory
+- 1.1.12 Compiler design
+- 1.1.13 Computational complexity
+- 1.1.14 Parallel computing
+- 1.1.15 Distributed computing
+- 1.1.16 Numerical computing
+- 1.1.17 Scientific computing
+
+### 1.2 Computer Engineering → 1.9, 1.10
+- 1.2.1 Digital logic
+    - 1.2.1.1 Combinational circuits
+        - 1.2.1.1.1 Boolean gates
+        - 1.2.1.1.2 multiplexer
+        - 1.2.1.1.3 decoder
+        - 1.2.1.1.4 encoder
+        - 1.2.1.1.5 adder
+        - 1.2.1.1.6 comparator
+    - 1.2.1.2 Sequential circuits
+        - 1.2.1.2.1 latch
+        - 1.2.1.2.2 flip-flop
+        - 1.2.1.2.3 register
+        - 1.2.1.2.4 counter
+        - 1.2.1.2.5 finite-state machine
+- 1.2.2 Computer architecture
+    - 1.2.2.1 Instruction set architecture
+        - 1.2.2.1.1 addressing mode
+        - 1.2.2.1.2 opcode
+        - 1.2.2.1.3 register file
+        - 1.2.2.1.4 exception model
+        - 1.2.2.1.5 memory ordering
+    - 1.2.2.2 Microarchitecture
+        - 1.2.2.2.1 pipeline
+        - 1.2.2.2.2 superscalar issue
+        - 1.2.2.2.3 speculation
+        - 1.2.2.2.4 branch prediction
+        - 1.2.2.2.5 reorder buffer
+- 1.2.3 Hardware design
+    - 1.2.3.1 Hardware description languages
+        - 1.2.3.1.1 Verilog
+        - 1.2.3.1.2 SystemVerilog
+        - 1.2.3.1.3 VHDL
+        - 1.2.3.1.4 Chisel
+    - 1.2.3.2 Implementation
+        - 1.2.3.2.1 logic synthesis
+        - 1.2.3.2.2 placement
+        - 1.2.3.2.3 routing
+        - 1.2.3.2.4 static timing analysis
+        - 1.2.3.2.5 design-rule checking
+- 1.2.4 System-on-chip design
+    - 1.2.4.1 bus fabric
+    - 1.2.4.2 DMA controller
+    - 1.2.4.3 interrupt controller
+    - 1.2.4.4 clock domain crossing
+- 1.2.5 Digital electronics
+- 1.2.6 Microprocessors
+- 1.2.7 Microcontrollers
+- 1.2.8 Computer hardware architecture
+    - 1.2.8.1 Memory hierarchy
+        - 1.2.8.1.1 Cache organization
+            - 1.2.8.1.1.1 Cache behavior
+                - 1.2.8.1.1.1.1 Associativity
+                - 1.2.8.1.1.1.2 Replacement policy
+                - 1.2.8.1.1.1.3 Write-back
+- 1.2.9 Memory systems
+- 1.2.10 Processor architecture
+- 1.2.11 Digital logic design
+    - 1.2.11.1 Sequential circuits
+        - 1.2.11.1.1 Finite-state control
+            - 1.2.11.1.1.1 Clocked design
+                - 1.2.11.1.1.1.1 Setup and hold time
+                - 1.2.11.1.1.1.2 Clock-domain crossing
+                - 1.2.11.1.1.1.3 Metastability
+- 1.2.12 Embedded computing
+- 1.2.13 Hardware-software integration
+- 1.2.14 Semiconductor technologies
+- 1.2.15 VLSI design
+- 1.2.16 FPGA systems
+- 1.2.17 System-on-chip architecture
+
+### 1.3 Programming and Software Development → 9.8
+- 1.3.1 Programming paradigms
+    - 1.3.1.1 procedural
+    - 1.3.1.2 object-oriented
+    - 1.3.1.3 functional
+    - 1.3.1.4 logic
+    - 1.3.1.5 reactive
+    - 1.3.1.6 concurrent
+    - 1.3.1.7 dataflow
+    - 1.3.1.8 Event-driven
+- 1.3.2 Language elements
+    - 1.3.2.1 Lexical structure
+        - 1.3.2.1.1 tokens
+        - 1.3.2.1.2 identifiers
+        - 1.3.2.1.3 keywords
+        - 1.3.2.1.4 literals
+        - 1.3.2.1.5 comments
+    - 1.3.2.2 Type systems
+        - 1.3.2.2.1 primitive types
+        - 1.3.2.2.2 algebraic types
+        - 1.3.2.2.3 generics
+        - 1.3.2.2.4 subtyping
+        - 1.3.2.2.5 type inference
+        - 1.3.2.2.6 polymorphism
+    - 1.3.2.3 Control and composition
+        - 1.3.2.3.1 expressions
+        - 1.3.2.3.2 assignment
+        - 1.3.2.3.3 loops
+        - 1.3.2.3.4 branching
+        - 1.3.2.3.5 recursion
+        - 1.3.2.3.6 functions
+        - 1.3.2.3.7 closures
+        - 1.3.2.3.8 exceptions
+    - 1.3.2.4 Memory semantics
+        - 1.3.2.4.1 value semantics
+        - 1.3.2.4.2 reference semantics
+        - 1.3.2.4.3 ownership
+        - 1.3.2.4.4 borrowing
+        - 1.3.2.4.5 garbage collection
+- 1.3.3 Languages
+    - 1.3.3.1 Systems languages
+        - 1.3.3.1.1 C
+            - 1.3.3.1.1.1 Language model
+                - 1.3.3.1.1.1.1 declaration
+                - 1.3.3.1.1.1.2 pointer
+                - 1.3.3.1.1.1.3 array
+                - 1.3.3.1.1.1.4 structure
+                - 1.3.3.1.1.1.5 union
+                - 1.3.3.1.1.1.6 enum
+                - 1.3.3.1.1.1.7 preprocessor directive
+                - 1.3.3.1.1.1.8 translation unit
+            - 1.3.3.1.1.2 Storage duration
+                - 1.3.3.1.1.2.1 automatic
+                - 1.3.3.1.1.2.2 static
+                - 1.3.3.1.1.2.3 allocated
+                - 1.3.3.1.1.2.4 thread
+        - 1.3.3.1.2 C++
+            - 1.3.3.1.2.1 Resource management
+                - 1.3.3.1.2.1.1 RAII
+                - 1.3.3.1.2.1.2 unique_ptr
+                - 1.3.3.1.2.1.3 shared_ptr
+                - 1.3.3.1.2.1.4 weak_ptr
+                - 1.3.3.1.2.1.5 move semantics
+                - 1.3.3.1.2.1.6 value category
+        - 1.3.3.1.3 Rust
+            - 1.3.3.1.3.1 Ownership model
+                - 1.3.3.1.3.1.1 move
+                - 1.3.3.1.3.1.2 borrow
+                - 1.3.3.1.3.1.3 lifetime
+                - 1.3.3.1.3.1.4 mutable reference
+                - 1.3.3.1.3.1.5 trait
+                - 1.3.3.1.3.1.6 associated type
+                - 1.3.3.1.3.1.7 pattern matching
+        - 1.3.3.1.4 Zig
+        - 1.3.3.1.5 Ada
+        - 1.3.3.1.6 Fortran
+        - 1.3.3.1.7 COBOL
+        - 1.3.3.1.8 Assembly languages
+    - 1.3.3.2 Managed and scripting languages
+        - 1.3.3.2.1 Java
+            - 1.3.3.2.1.1 Execution infrastructure
+                - 1.3.3.2.1.1.1 source compilation
+                - 1.3.3.2.1.1.2 class file
+                - 1.3.3.2.1.1.3 class loader
+                - 1.3.3.2.1.1.4 bytecode verifier
+                - 1.3.3.2.1.1.5 JVM
+                - 1.3.3.2.1.1.6 garbage collector
+            - 1.3.3.2.1.2 Language model
+                - 1.3.3.2.1.2.1 primitive type
+                - 1.3.3.2.1.2.2 reference type
+                - 1.3.3.2.1.2.3 class
+                - 1.3.3.2.1.2.4 interface
+                - 1.3.3.2.1.2.5 record
+                - 1.3.3.2.1.2.6 enum
+                - 1.3.3.2.1.2.7 annotation
+                - 1.3.3.2.1.2.8 generic type
+        - 1.3.3.2.2 C#
+            - 1.3.3.2.2.1 Language model
+                - 1.3.3.2.2.1.1 value type
+                - 1.3.3.2.2.1.2 reference type
+                - 1.3.3.2.2.1.3 delegate
+                - 1.3.3.2.2.1.4 interface
+                - 1.3.3.2.2.1.5 nullable reference
+                - 1.3.3.2.2.1.6 async method
+                - 1.3.3.2.2.1.7 LINQ
+        - 1.3.3.2.3 Kotlin
+        - 1.3.3.2.4 Python
+            - 1.3.3.2.4.1 Lexical elements
+                - 1.3.3.2.4.1.1 indentation
+                - 1.3.3.2.4.1.2 identifier
+                - 1.3.3.2.4.1.3 keyword
+                - 1.3.3.2.4.1.4 string literal
+                - 1.3.3.2.4.1.5 numeric literal
+                - 1.3.3.2.4.1.6 f-string
+            - 1.3.3.2.4.2 Built-in types
+                - 1.3.3.2.4.2.1 int
+                - 1.3.3.2.4.2.2 float
+                - 1.3.3.2.4.2.3 complex
+                - 1.3.3.2.4.2.4 bool
+                - 1.3.3.2.4.2.5 str
+                - 1.3.3.2.4.2.6 bytes
+                - 1.3.3.2.4.2.7 list
+                - 1.3.3.2.4.2.8 tuple
+                - 1.3.3.2.4.2.9 set
+                - 1.3.3.2.4.2.10 dict
+            - 1.3.3.2.4.3 Execution model
+                - 1.3.3.2.4.3.1 module
+                - 1.3.3.2.4.3.2 package
+                - 1.3.3.2.4.3.3 scope
+                - 1.3.3.2.4.3.4 namespace
+                - 1.3.3.2.4.3.5 generator
+                - 1.3.3.2.4.3.6 coroutine
+                - 1.3.3.2.4.3.7 context manager
+            - 1.3.3.2.4.4 Runtime and packaging
+                - 1.3.3.2.4.4.1 CPython
+                - 1.3.3.2.4.4.2 virtual environment
+                - 1.3.3.2.4.4.3 wheel
+                - 1.3.3.2.4.4.4 pip
+                - 1.3.3.2.4.4.5 PyPI
+                - 1.3.3.2.4.4.6 pyproject.toml
+        - 1.3.3.2.5 Ruby
+        - 1.3.3.2.6 PHP
+        - 1.3.3.2.7 Lua
+        - 1.3.3.2.8 Perl
+        - 1.3.3.2.9 Bash
+        - 1.3.3.2.10 PowerShell
+    - 1.3.3.3 Functional and logic languages
+        - 1.3.3.3.1 Haskell
+        - 1.3.3.3.2 OCaml
+        - 1.3.3.3.3 F#
+        - 1.3.3.3.4 Clojure
+        - 1.3.3.3.5 Erlang
+        - 1.3.3.3.6 Elixir
+        - 1.3.3.3.7 Prolog
+        - 1.3.3.3.8 Scheme
+    - 1.3.3.4 Multiplatform and scientific languages
+        - 1.3.3.4.1 Go
+        - 1.3.3.4.2 Swift
+        - 1.3.3.4.3 Dart
+        - 1.3.3.4.4 Julia
+        - 1.3.3.4.5 R
+        - 1.3.3.4.6 MATLAB
+    - 1.3.3.5 Python → 1.3.3.2.4
+    - 1.3.3.6 Java → 1.3.3.2.1
+    - 1.3.3.7 C
+    - 1.3.3.8 C++ → 1.3.3.1.2
+    - 1.3.3.9 C# → 1.3.3.2.2
+    - 1.3.3.10 Go
+    - 1.3.3.11 Rust → 1.3.3.1.3
+    - 1.3.3.12 Kotlin
+    - 1.3.3.13 Swift
+    - 1.3.3.14 PHP
+    - 1.3.3.15 Dart
+    - 1.3.3.16 R
+- 1.3.4 Language implementation
+    - 1.3.4.1 Compilation
+        - 1.3.4.1.1 lexical analysis
+        - 1.3.4.1.2 parsing
+        - 1.3.4.1.3 abstract syntax tree
+        - 1.3.4.1.4 intermediate representation
+            - 1.3.4.1.4.1 Static single assignment
+                - 1.3.4.1.4.1.1 Phi functions
+                - 1.3.4.1.4.1.2 Dominance
+                - 1.3.4.1.4.1.3 Def-use chains
+        - 1.3.4.1.5 optimization
+        - 1.3.4.1.6 code generation
+        - 1.3.4.1.7 linking
+    - 1.3.4.2 Runtime
+        - 1.3.4.2.1 interpreter
+        - 1.3.4.2.2 bytecode
+        - 1.3.4.2.3 JIT compilation
+        - 1.3.4.2.4 garbage collector
+        - 1.3.4.2.5 call stack
+        - 1.3.4.2.6 exception unwinding
+    - 1.3.4.3 Toolchains
+        - 1.3.4.3.1 GCC
+        - 1.3.4.3.2 Clang
+        - 1.3.4.3.3 LLVM
+        - 1.3.4.3.4 JVM
+        - 1.3.4.3.5 .NET CLR
+        - 1.3.4.3.6 CPython
+- 1.3.5 Programming fundamentals
+- 1.3.6 Procedural programming
+- 1.3.7 Object-oriented programming
+- 1.3.8 Functional programming
+- 1.3.9 Declarative programming
+- 1.3.10 Event-driven programming
+- 1.3.11 Concurrent programming
+- 1.3.12 Parallel programming
+- 1.3.13 Reactive programming
+- 1.3.14 Scripting
+- 1.3.15 Systems programming
+- 1.3.16 Application programming
+- 1.3.17 Low-code development
+- 1.3.18 No-code development
+
+### 1.4 Software Engineering → 1.10
+- 1.4.1 Requirements engineering
+    - 1.4.1.1 elicitation
+    - 1.4.1.2 use cases
+    - 1.4.1.3 user stories
+    - 1.4.1.4 nonfunctional requirements
+    - 1.4.1.5 traceability
+- 1.4.2 Architecture
+    - 1.4.2.1 System styles
+        - 1.4.2.1.1 layered
+        - 1.4.2.1.2 hexagonal
+        - 1.4.2.1.3 modular monolith
+        - 1.4.2.1.4 microservices
+        - 1.4.2.1.5 event-driven
+        - 1.4.2.1.6 pipes and filters
+- 1.4.3 Software design
+    - 1.4.3.1 Object design patterns
+        - 1.4.3.1.1 factory
+        - 1.4.3.1.2 strategy
+        - 1.4.3.1.3 observer
+        - 1.4.3.1.4 adapter
+        - 1.4.3.1.5 decorator
+        - 1.4.3.1.6 command
+    - 1.4.3.2 Modeling
+        - 1.4.3.2.1 UML
+        - 1.4.3.2.2 SysML
+        - 1.4.3.2.3 sequence diagrams
+        - 1.4.3.2.4 statecharts
+        - 1.4.3.2.5 data-flow diagrams
+- 1.4.4 Maintenance and evolution
+    - 1.4.4.1 refactoring
+    - 1.4.4.2 compatibility
+    - 1.4.4.3 deprecation
+    - 1.4.4.4 technical debt
+    - 1.4.4.5 configuration management
+- 1.4.5 Formal methods
+    - 1.4.5.1 model checking
+    - 1.4.5.2 theorem proving
+    - 1.4.5.3 abstract interpretation
+    - 1.4.5.4 refinement
+    - 1.4.5.5 Hoare logic
+- 1.4.6 Version control
+    - 1.4.6.1 Git → 9.1.1.1
+    - 1.4.6.2 GitHub
+    - 1.4.6.3 GitLab
+- 1.4.7 Software development lifecycle (SDLC)
+- 1.4.8 Software architecture
+    - 1.4.8.1 Architectural decisions
+        - 1.4.8.1.1 Quality attribute tradeoffs
+            - 1.4.8.1.1.1 Decision records
+                - 1.4.8.1.1.1.1 Context and constraints
+                - 1.4.8.1.1.1.2 Alternatives considered
+                - 1.4.8.1.1.1.3 Consequences
+- 1.4.9 Design patterns
+- 1.4.10 Software modeling
+- 1.4.11 Software implementation
+- 1.4.12 Software integration
+- 1.4.13 Software maintenance
+- 1.4.14 Software modernization
+- 1.4.15 Software configuration management
+- 1.4.16 Agile development
+- 1.4.17 Software documentation
+- 1.4.18 Software quality assurance
+
+### 1.5 Computational Mathematics and Statistics → 1.1, 1.8
+- 1.5.1 Discrete mathematics
+    - 1.5.1.1 Logic
+        - 1.5.1.1.1 proposition
+        - 1.5.1.1.2 predicate
+        - 1.5.1.1.3 quantifier
+        - 1.5.1.1.4 inference rule
+        - 1.5.1.1.5 truth table
+        - 1.5.1.1.6 satisfiability
+    - 1.5.1.2 Sets and relations
+        - 1.5.1.2.1 membership
+        - 1.5.1.2.2 union
+        - 1.5.1.2.3 intersection
+        - 1.5.1.2.4 Cartesian product
+        - 1.5.1.2.5 equivalence relation
+        - 1.5.1.2.6 partial order
+    - 1.5.1.3 Combinatorics
+        - 1.5.1.3.1 permutations
+        - 1.5.1.3.2 combinations
+        - 1.5.1.3.3 inclusion–exclusion
+        - 1.5.1.3.4 recurrence
+        - 1.5.1.3.5 generating function
+- 1.5.2 Numerical computing
+    - 1.5.2.1 Linear algebra
+        - 1.5.2.1.1 vector
+        - 1.5.2.1.2 matrix
+        - 1.5.2.1.3 basis
+        - 1.5.2.1.4 rank
+        - 1.5.2.1.5 eigenvalue
+        - 1.5.2.1.6 singular value decomposition
+    - 1.5.2.2 Numerical analysis
+        - 1.5.2.2.1 floating-point error
+        - 1.5.2.2.2 conditioning
+        - 1.5.2.2.3 convergence
+        - 1.5.2.2.4 interpolation
+        - 1.5.2.2.5 quadrature
+        - 1.5.2.2.6 iterative solver
+- 1.5.3 Probability
+    - 1.5.3.1 random variable
+    - 1.5.3.2 probability distribution
+    - 1.5.3.3 conditional probability
+    - 1.5.3.4 Bayes theorem
+    - 1.5.3.5 expectation
+    - 1.5.3.6 variance
+
+### 1.6 Information and Coding Theory → 1.8
+- 1.6.1 Information measures
+    - 1.6.1.1 entropy
+    - 1.6.1.2 conditional entropy
+    - 1.6.1.3 mutual information
+    - 1.6.1.4 channel capacity
+- 1.6.2 Source coding
+    - 1.6.2.1 Huffman coding
+    - 1.6.2.2 arithmetic coding
+    - 1.6.2.3 Lempel–Ziv coding
+- 1.6.3 Error detection and correction
+    - 1.6.3.1 parity
+    - 1.6.3.2 Hamming distance
+    - 1.6.3.3 CRC
+    - 1.6.3.4 Reed–Solomon
+    - 1.6.3.5 LDPC
+
+### 1.7 Operations Research and Optimization → 1.1
+- 1.7.1 Optimization models
+    - 1.7.1.1 decision variable
+    - 1.7.1.2 objective function
+    - 1.7.1.3 constraint
+    - 1.7.1.4 feasible region
+- 1.7.2 Optimization methods
+    - 1.7.2.1 gradient descent
+    - 1.7.2.2 simplex
+    - 1.7.2.3 interior-point method
+    - 1.7.2.4 branch and bound
+    - 1.7.2.5 constraint programming
+- 1.7.3 Decision science
+    - 1.7.3.1 queuing theory
+    - 1.7.3.2 Markov chains
+    - 1.7.3.3 stochastic optimization
+    - 1.7.3.4 simulation optimization
+
+### 1.8 Information Representation and Encoding → 1.5, 1.6
+- 1.8.1 Text encoding
+    - 1.8.1.1 ASCII
+    - 1.8.1.2 EBCDIC
+    - 1.8.1.3 Unicode code point
+    - 1.8.1.4 UTF-8
+    - 1.8.1.5 UTF-16
+    - 1.8.1.6 UTF-32
+    - 1.8.1.7 normalization form
+- 1.8.2 Number representation
+    - 1.8.2.1 binary
+    - 1.8.2.2 decimal
+    - 1.8.2.3 hexadecimal
+    - 1.8.2.4 two’s complement
+    - 1.8.2.5 fixed-point
+    - 1.8.2.6 IEEE 754
+- 1.8.3 Data representation
+    - 1.8.3.1 byte order
+    - 1.8.3.2 bit field
+    - 1.8.3.3 alignment
+    - 1.8.3.4 serialization
+    - 1.8.3.5 binary framing
+
+### 1.9 Semiconductor and Programmable Hardware Design → 1.2, 5.1
+- 1.9.1 Semiconductor device categories
+    - 1.9.1.1 MOSFET
+    - 1.9.1.2 CMOS
+    - 1.9.1.3 FinFET
+    - 1.9.1.4 gate-all-around transistor
+- 1.9.2 Digital implementation
+    - 1.9.2.1 standard cell
+    - 1.9.2.2 macro
+    - 1.9.2.3 clock tree
+    - 1.9.2.4 power grid
+    - 1.9.2.5 timing path
+- 1.9.3 Programmable hardware
+    - 1.9.3.1 FPGA
+    - 1.9.3.2 lookup table
+    - 1.9.3.3 programmable interconnect
+    - 1.9.3.4 block RAM
+    - 1.9.3.5 DSP slice
+
+### 1.10 Systems and Safety Engineering → 1.2, 1.4, 10.8, 15.12
+- 1.10.1 Systems engineering lifecycle
+    - 1.10.1.1 stakeholder needs
+    - 1.10.1.2 requirements allocation
+    - 1.10.1.3 trade study
+    - 1.10.1.4 verification
+    - 1.10.1.5 validation
+- 1.10.2 Safety engineering
+    - 1.10.2.1 hazard analysis
+    - 1.10.2.2 FMEA
+    - 1.10.2.3 fault tree
+    - 1.10.2.4 safety case
+    - 1.10.2.5 redundant design
+- 1.10.3 Model-based systems engineering
+    - 1.10.3.1 requirement model
+    - 1.10.3.2 interface block
+    - 1.10.3.3 activity model
+    - 1.10.3.4 state machine
+
+## 2 Application Development
+
+### 2.1 Web Development → 2.5, 13.2
+- 2.1.1 Browser platform
+    - 2.1.1.1 HTML
+        - 2.1.1.1.1 document tree
+        - 2.1.1.1.2 elements
+        - 2.1.1.1.3 attributes
+        - 2.1.1.1.4 forms
+            - 2.1.1.1.4.1 input
+            - 2.1.1.1.4.2 textarea
+            - 2.1.1.1.4.3 select
+            - 2.1.1.1.4.4 button
+            - 2.1.1.1.4.5 fieldset
+            - 2.1.1.1.4.6 legend
+            - 2.1.1.1.4.7 label
+            - 2.1.1.1.4.8 form validation
+        - 2.1.1.1.5 labels
+        - 2.1.1.1.6 semantic landmarks
+            - 2.1.1.1.6.1 header
+            - 2.1.1.1.6.2 nav
+            - 2.1.1.1.6.3 main
+            - 2.1.1.1.6.4 aside
+            - 2.1.1.1.6.5 footer
+            - 2.1.1.1.6.6 section
+            - 2.1.1.1.6.7 article
+        - 2.1.1.1.7 media elements
+        - 2.1.1.1.8 Semantics
+    - 2.1.1.2 CSS
+        - 2.1.1.2.1 selector
+        - 2.1.1.2.2 cascade
+            - 2.1.1.2.2.1 origin
+            - 2.1.1.2.2.2 importance
+            - 2.1.1.2.2.3 cascade layer
+            - 2.1.1.2.2.4 specificity
+            - 2.1.1.2.2.5 source order
+        - 2.1.1.2.3 specificity
+        - 2.1.1.2.4 inheritance
+        - 2.1.1.2.5 box model
+        - 2.1.1.2.6 Flexbox
+            - 2.1.1.2.6.1 main axis
+            - 2.1.1.2.6.2 cross axis
+            - 2.1.1.2.6.3 flex basis
+            - 2.1.1.2.6.4 flex grow
+            - 2.1.1.2.6.5 flex shrink
+            - 2.1.1.2.6.6 alignment
+        - 2.1.1.2.7 Grid
+            - 2.1.1.2.7.1 grid track
+            - 2.1.1.2.7.2 grid line
+            - 2.1.1.2.7.3 grid cell
+            - 2.1.1.2.7.4 grid area
+            - 2.1.1.2.7.5 implicit grid
+            - 2.1.1.2.7.6 subgrid
+        - 2.1.1.2.8 media queries
+        - 2.1.1.2.9 container queries
+        - 2.1.1.2.10 Selectors
+        - 2.1.1.2.11 Responsive design
+    - 2.1.1.3 JavaScript and TypeScript
+        - 2.1.1.3.1 ECMAScript modules
+        - 2.1.1.3.2 promises
+        - 2.1.1.3.3 async functions
+        - 2.1.1.3.4 event loop
+        - 2.1.1.3.5 structural typing
+        - 2.1.1.3.6 discriminated unions
+        - 2.1.1.3.7 JavaScript
+            - 2.1.1.3.7.1 lexical scope
+            - 2.1.1.3.7.2 prototype
+            - 2.1.1.3.7.3 closure
+            - 2.1.1.3.7.4 generator
+            - 2.1.1.3.7.5 Promise
+            - 2.1.1.3.7.6 module namespace
+            - 2.1.1.3.7.7 Language fundamentals
+            - 2.1.1.3.7.8 Browser APIs
+            - 2.1.1.3.7.9 Document Object Model
+        - 2.1.1.3.8 TypeScript
+            - 2.1.1.3.8.1 interface
+            - 2.1.1.3.8.2 type alias
+            - 2.1.1.3.8.3 tuple
+            - 2.1.1.3.8.4 union
+            - 2.1.1.3.8.5 intersection
+            - 2.1.1.3.8.6 generic constraint
+            - 2.1.1.3.8.7 narrowing
+            - 2.1.1.3.8.8 Types
+            - 2.1.1.3.8.9 Interfaces
+            - 2.1.1.3.8.10 Generics
+    - 2.1.1.4 Web APIs
+        - 2.1.1.4.1 DOM
+        - 2.1.1.4.2 event propagation
+        - 2.1.1.4.3 Fetch
+        - 2.1.1.4.4 Web Storage
+        - 2.1.1.4.5 IndexedDB
+        - 2.1.1.4.6 Service Workers
+        - 2.1.1.4.7 Web Workers
+        - 2.1.1.4.8 Web Components
+- 2.1.2 Front-end frameworks
+    - 2.1.2.1 React
+        - 2.1.2.1.1 Reconciliation
+            - 2.1.2.1.1.1 Fiber
+            - 2.1.2.1.1.2 render phase
+            - 2.1.2.1.1.3 commit phase
+            - 2.1.2.1.1.4 component identity
+            - 2.1.2.1.1.5 key
+            - 2.1.2.1.1.6 batching
+        - 2.1.2.1.2 UI structure
+            - 2.1.2.1.2.1 JSX
+                - 2.1.2.1.2.1.1 Expressions
+                - 2.1.2.1.2.1.2 Attributes
+                - 2.1.2.1.2.1.3 Conditional rendering
+                - 2.1.2.1.2.1.4 Rendering lists
+                - 2.1.2.1.2.1.5 List keys
+            - 2.1.2.1.2.2 Components
+                - 2.1.2.1.2.2.1 Function components
+                - 2.1.2.1.2.2.2 Class components
+                - 2.1.2.1.2.2.3 Component imports and exports
+                - 2.1.2.1.2.2.4 Component composition
+            - 2.1.2.1.2.3 Props
+                - 2.1.2.1.2.3.1 Passing props
+                - 2.1.2.1.2.3.2 Destructuring props
+                - 2.1.2.1.2.3.3 Children
+        - 2.1.2.1.3 Interactivity
+            - 2.1.2.1.3.1 Events
+                - 2.1.2.1.3.1.1 Event handlers
+                - 2.1.2.1.3.1.2 Event propagation
+                - 2.1.2.1.3.1.3 Default browser behavior
+            - 2.1.2.1.3.2 State
+                - 2.1.2.1.3.2.1 State snapshots
+                - 2.1.2.1.3.2.2 Queued updates
+                - 2.1.2.1.3.2.3 Objects in state
+                - 2.1.2.1.3.2.4 Arrays in state
+            - 2.1.2.1.3.3 Shared state
+                - 2.1.2.1.3.3.1 Lifting state
+                - 2.1.2.1.3.3.2 State preservation and reset
+                - 2.1.2.1.3.3.3 Reducers
+                - 2.1.2.1.3.3.4 Context
+        - 2.1.2.1.4 Built-in hooks
+            - 2.1.2.1.4.1 State hooks
+                - 2.1.2.1.4.1.1 useState
+                - 2.1.2.1.4.1.2 useReducer
+                - 2.1.2.1.4.1.3 useOptimistic
+            - 2.1.2.1.4.2 Context hooks
+                - 2.1.2.1.4.2.1 useContext
+            - 2.1.2.1.4.3 Ref hooks
+                - 2.1.2.1.4.3.1 useRef
+                - 2.1.2.1.4.3.2 useImperativeHandle
+            - 2.1.2.1.4.4 Effect hooks
+                - 2.1.2.1.4.4.1 useEffect
+                    - 2.1.2.1.4.4.1.1 Setup and cleanup
+                        - 2.1.2.1.4.4.1.1.1 First setup
+                        - 2.1.2.1.4.4.1.1.2 Cleanup before re-synchronization
+                        - 2.1.2.1.4.4.1.1.3 Final cleanup
+                        - 2.1.2.1.4.4.1.1.4 Strict Mode development checks
+                    - 2.1.2.1.4.4.1.2 Dependencies
+                        - 2.1.2.1.4.4.1.2.1 Reactive values
+                        - 2.1.2.1.4.4.1.2.2 No dependency list
+                        - 2.1.2.1.4.4.1.2.3 Empty dependency list
+                        - 2.1.2.1.4.4.1.2.4 Specified dependencies
+                        - 2.1.2.1.4.4.1.2.5 Dependency equality
+                        - 2.1.2.1.4.4.1.2.6 Object dependencies
+                        - 2.1.2.1.4.4.1.2.7 Function dependencies
+                    - 2.1.2.1.4.4.1.3 Uses
+                        - 2.1.2.1.4.4.1.3.1 Connections and subscriptions
+                        - 2.1.2.1.4.4.1.3.2 Browser APIs and widgets
+                        - 2.1.2.1.4.4.1.3.3 Data fetching
+                    - 2.1.2.1.4.4.1.4 Troubleshooting
+                        - 2.1.2.1.4.4.1.4.1 Repeated execution
+                        - 2.1.2.1.4.4.1.4.2 Infinite re-runs
+                        - 2.1.2.1.4.4.1.4.3 Unexpected cleanup
+                        - 2.1.2.1.4.4.1.4.4 Visual flicker
+                - 2.1.2.1.4.4.2 useLayoutEffect
+                - 2.1.2.1.4.4.3 useInsertionEffect
+                - 2.1.2.1.4.4.4 useEffectEvent
+            - 2.1.2.1.4.5 Performance hooks
+                - 2.1.2.1.4.5.1 useMemo
+                - 2.1.2.1.4.5.2 useCallback
+                - 2.1.2.1.4.5.3 useTransition
+                - 2.1.2.1.4.5.4 useDeferredValue
+            - 2.1.2.1.4.6 Other hooks
+                - 2.1.2.1.4.6.1 useDebugValue
+                - 2.1.2.1.4.6.2 useId
+                - 2.1.2.1.4.6.3 useSyncExternalStore
+                - 2.1.2.1.4.6.4 useActionState
+            - 2.1.2.1.4.7 Custom hooks
+        - 2.1.2.1.5 Built-in components
+            - 2.1.2.1.5.1 Fragment
+            - 2.1.2.1.5.2 Profiler
+            - 2.1.2.1.5.3 Suspense
+            - 2.1.2.1.5.4 StrictMode
+            - 2.1.2.1.5.5 Activity
+            - 2.1.2.1.5.6 ViewTransition
+        - 2.1.2.1.6 React DOM
+            - 2.1.2.1.6.1 Browser rendering and hydration
+                - 2.1.2.1.6.1.1 createRoot
+                - 2.1.2.1.6.1.2 hydrateRoot
+            - 2.1.2.1.6.2 Server rendering
+                - 2.1.2.1.6.2.1 Web Streams
+                    - 2.1.2.1.6.2.1.1 renderToReadableStream
+                    - 2.1.2.1.6.2.1.2 resume
+                - 2.1.2.1.6.2.2 Node.js Streams
+                    - 2.1.2.1.6.2.2.1 renderToPipeableStream
+                    - 2.1.2.1.6.2.2.2 resumeToPipeableStream
+                - 2.1.2.1.6.2.3 Non-streaming rendering
+                    - 2.1.2.1.6.2.3.1 renderToString
+                    - 2.1.2.1.6.2.3.2 renderToStaticMarkup
+            - 2.1.2.1.6.3 Static rendering
+                - 2.1.2.1.6.3.1 Web Streams
+                    - 2.1.2.1.6.3.1.1 prerender
+                    - 2.1.2.1.6.3.1.2 resumeAndPrerender
+                - 2.1.2.1.6.3.2 Node.js Streams
+                    - 2.1.2.1.6.3.2.1 prerenderToNodeStream
+                    - 2.1.2.1.6.3.2.2 resumeAndPrerenderToNodeStream
+        - 2.1.2.1.7 React Server Components
+            - 2.1.2.1.7.1 Server Components
+            - 2.1.2.1.7.2 Server Functions
+            - 2.1.2.1.7.3 Client and server directives
+        - 2.1.2.1.8 Overview
+            - 2.1.2.1.8.1 Introduction
+            - 2.1.2.1.8.2 First app
+            - 2.1.2.1.8.3 Rendering
+            - 2.1.2.1.8.4 Upgrading
+        - 2.1.2.1.9 JavaScript fundamentals used in React
+            - 2.1.2.1.9.1 Classes
+            - 2.1.2.1.9.2 Arrow functions
+            - 2.1.2.1.9.3 Variables
+            - 2.1.2.1.9.4 Array mapping
+            - 2.1.2.1.9.5 Destructuring
+            - 2.1.2.1.9.6 Spread operator
+            - 2.1.2.1.9.7 Modules
+            - 2.1.2.1.9.8 Ternary operator
+            - 2.1.2.1.9.9 Template strings
+        - 2.1.2.1.10 JSX
+            - 2.1.2.1.10.1 Introduction
+            - 2.1.2.1.10.2 Expressions
+            - 2.1.2.1.10.3 Attributes
+            - 2.1.2.1.10.4 Conditional rendering
+        - 2.1.2.1.11 Components
+            - 2.1.2.1.11.1 Function components
+            - 2.1.2.1.11.2 Class components
+        - 2.1.2.1.12 Props
+            - 2.1.2.1.12.1 Passing props
+            - 2.1.2.1.12.2 Destructuring props
+            - 2.1.2.1.12.3 Children
+        - 2.1.2.1.13 Events
+        - 2.1.2.1.14 Conditional rendering
+    - 2.1.2.2 Angular
+        - 2.1.2.2.1 Core primitives
+            - 2.1.2.2.1.1 component
+            - 2.1.2.2.1.2 template
+            - 2.1.2.2.1.3 directive
+            - 2.1.2.2.1.4 pipe
+            - 2.1.2.2.1.5 service
+            - 2.1.2.2.1.6 dependency injection
+            - 2.1.2.2.1.7 signal
+            - 2.1.2.2.1.8 router
+    - 2.1.2.3 Vue
+        - 2.1.2.3.1 Component model
+            - 2.1.2.3.1.1 single-file component
+            - 2.1.2.3.1.2 template
+            - 2.1.2.3.1.3 prop
+            - 2.1.2.3.1.4 event
+            - 2.1.2.3.1.5 slot
+            - 2.1.2.3.1.6 ref
+            - 2.1.2.3.1.7 computed
+            - 2.1.2.3.1.8 watcher
+    - 2.1.2.4 Svelte
+    - 2.1.2.5 jQuery
+    - 2.1.2.6 AngularJS
+- 2.1.3 Styling systems
+    - 2.1.3.1 Bootstrap
+    - 2.1.3.2 W3.CSS
+    - 2.1.3.3 Sass
+    - 2.1.3.4 Tailwind CSS
+- 2.1.4 Server-side web development
+    - 2.1.4.1 Node.js
+    - 2.1.4.2 Express
+    - 2.1.4.3 Django
+    - 2.1.4.4 Flask
+    - 2.1.4.5 FastAPI
+    - 2.1.4.6 ASP.NET Core
+    - 2.1.4.7 Spring Boot
+    - 2.1.4.8 Laravel
+    - 2.1.4.9 Ruby on Rails
+- 2.1.5 Web rendering and delivery
+    - 2.1.5.1 static site generation
+    - 2.1.5.2 server-side rendering
+    - 2.1.5.3 hydration
+    - 2.1.5.4 client-side routing
+    - 2.1.5.5 progressive web apps
+- 2.1.6 Front-end development
+    - 2.1.6.1 Web platform
+        - 2.1.6.1.1 HTML → 2.1.1.1
+        - 2.1.6.1.2 CSS → 2.1.1.2
+        - 2.1.6.1.3 JavaScript → 2.1.1.3.7
+        - 2.1.6.1.4 TypeScript → 2.1.1.3.8
+        - 2.1.6.1.5 Web assets
+            - 2.1.6.1.5.1 SVG
+            - 2.1.6.1.5.2 Canvas
+            - 2.1.6.1.5.3 Icons
+            - 2.1.6.1.5.4 Character encodings
+    - 2.1.6.2 UI tooling
+        - 2.1.6.2.1 Sass
+        - 2.1.6.2.2 Bootstrap
+        - 2.1.6.2.3 W3.CSS
+    - 2.1.6.3 JavaScript UI libraries
+        - 2.1.6.3.1 Vue → 2.1.2.3
+        - 2.1.6.3.2 Angular → 2.1.2.2
+        - 2.1.6.3.3 AngularJS
+        - 2.1.6.3.4 jQuery
+    - 2.1.6.4 Front-end libraries and frameworks
+        - 2.1.6.4.1 React → 2.1.2.1
+    - 2.1.6.5 React → 2.1.2.1
+- 2.1.7 Back-end development
+    - 2.1.7.1 Node.js
+    - 2.1.7.2 Django
+    - 2.1.7.3 PHP
+    - 2.1.7.4 ASP.NET Core
+    - 2.1.7.5 Classic ASP
+- 2.1.8 Web application architecture
+    - 2.1.8.1 Single-page applications
+    - 2.1.8.2 Server-side rendering
+    - 2.1.8.3 Static site generation
+    - 2.1.8.4 Progressive web applications
+- 2.1.9 Web performance
+    - 2.1.9.1 HTTP caching
+        - 2.1.9.1.1 Validation
+            - 2.1.9.1.1.1 Conditional requests
+                - 2.1.9.1.1.1.1 Entity tags
+                - 2.1.9.1.1.1.2 If-None-Match
+                - 2.1.9.1.1.1.3 304 Not Modified
+        - 2.1.9.1.2 Cache reuse
+            - 2.1.9.1.2.1 Freshness
+                - 2.1.9.1.2.1.1 Freshness lifetime
+                    - 2.1.9.1.2.1.1.1 Explicit lifetime
+                        - 2.1.9.1.2.1.1.1.1 max-age response directive
+                        - 2.1.9.1.2.1.1.1.2 s-maxage response directive
+                        - 2.1.9.1.2.1.1.1.3 Expires response header
+                    - 2.1.9.1.2.1.1.2 Heuristic lifetime
+                - 2.1.9.1.2.1.2 Current age
+                - 2.1.9.1.2.1.3 Stale response
+            - 2.1.9.1.2.2 Cache selection
+                - 2.1.9.1.2.2.1 Vary request-header matching
+                    - 2.1.9.1.2.2.1.1 Vary: 
+            - 2.1.9.1.2.3 Revalidation
+                - 2.1.9.1.2.3.1 Validator-based revalidation
+                    - 2.1.9.1.2.3.1.1 304 Not Modified handling
+- 2.1.10 Web accessibility
+    - 2.1.10.1 Keyboard interaction
+        - 2.1.10.1.1 Focus management
+            - 2.1.10.1.1.1 Focus visibility
+                - 2.1.10.1.1.1.1 Visible focus indicators
+                - 2.1.10.1.1.1.2 Focus obscuration
+                - 2.1.10.1.1.1.3 Keyboard traps
+- 2.1.11 Full-stack development
+- 2.1.12 Web application development
+- 2.1.13 Website development
+- 2.1.14 Progressive web applications
+- 2.1.15 Single-page applications
+- 2.1.16 Server-side rendering
+- 2.1.17 Web services
+- 2.1.18 Content management systems
+- 2.1.19 E-commerce development
+- 2.1.20 Browser extension development
+
+### 2.2 Mobile Application Development
+- 2.2.1 Native application platforms
+    - 2.2.1.1 Android
+        - 2.2.1.1.1 activity
+        - 2.2.1.1.2 fragment
+        - 2.2.1.1.3 view model
+        - 2.2.1.1.4 intent
+        - 2.2.1.1.5 Jetpack Compose
+        - 2.2.1.1.6 Android Runtime
+    - 2.2.1.2 iOS
+        - 2.2.1.2.1 UIKit
+        - 2.2.1.2.2 SwiftUI
+        - 2.2.1.2.3 application lifecycle
+        - 2.2.1.2.4 app extensions
+        - 2.2.1.2.5 background tasks
+- 2.2.2 Cross-platform frameworks
+    - 2.2.2.1 Flutter
+    - 2.2.2.2 React Native
+    - 2.2.2.3 .NET MAUI
+    - 2.2.2.4 Kotlin Multiplatform
+- 2.2.3 Device integration
+    - 2.2.3.1 notifications
+    - 2.2.3.2 sensors
+    - 2.2.3.3 geolocation
+    - 2.2.3.4 background sync
+    - 2.2.3.5 biometric authentication
+    - 2.2.3.6 application signing
+- 2.2.4 Cross-platform
+    - 2.2.4.1 Flutter
+    - 2.2.4.2 React Native
+- 2.2.5 Native platforms
+    - 2.2.5.1 Android
+    - 2.2.5.2 iOS
+- 2.2.6 Android development
+- 2.2.7 iOS development
+- 2.2.8 Native application development
+- 2.2.9 Cross-platform development
+- 2.2.10 Hybrid application development
+- 2.2.11 Mobile application architecture
+    - 2.2.11.1 Offline-capable apps
+        - 2.2.11.1.1 Local state
+            - 2.2.11.1.1.1 Synchronization
+                - 2.2.11.1.1.1.1 Queued updates
+                - 2.2.11.1.1.1.2 Conflict resolution
+                - 2.2.11.1.1.1.3 Sync retry
+- 2.2.12 Mobile user interfaces
+- 2.2.13 Mobile application testing
+- 2.2.14 Mobile application security
+- 2.2.15 Wearable application development
+
+### 2.3 Desktop Application Development
+- 2.3.1 Desktop frameworks
+    - 2.3.1.1 WinUI
+    - 2.3.1.2 WPF
+    - 2.3.1.3 Qt
+    - 2.3.1.4 GTK
+    - 2.3.1.5 Cocoa
+    - 2.3.1.6 Electron
+    - 2.3.1.7 Tauri
+    - 2.3.1.8 JavaFX
+- 2.3.2 Application lifecycle
+    - 2.3.2.1 installers
+    - 2.3.2.2 package updates
+    - 2.3.2.3 plugin loading
+    - 2.3.2.4 file associations
+    - 2.3.2.5 process lifecycle
+- 2.3.3 Native integration
+    - 2.3.3.1 window manager
+    - 2.3.3.2 shell integration
+    - 2.3.3.3 system tray
+    - 2.3.3.4 clipboard
+    - 2.3.3.5 accessibility tree
+    - 2.3.3.6 drag and drop
+- 2.3.4 Windows applications
+- 2.3.5 macOS applications
+- 2.3.6 Linux applications
+- 2.3.7 Cross-platform desktop applications
+- 2.3.8 Graphical user interfaces
+    - 2.3.8.1 Event-driven interfaces
+        - 2.3.8.1.1 UI thread
+            - 2.3.8.1.1.1 Background work
+                - 2.3.8.1.1.1.1 Task cancellation
+                - 2.3.8.1.1.1.2 Progress updates
+                - 2.3.8.1.1.1.3 UI-thread dispatch
+- 2.3.9 Command-line applications
+- 2.3.10 Desktop utilities
+- 2.3.11 Desktop automation
+
+### 2.4 Game Development and Interactive Computing → 13.3
+- 2.4.1 Game engines
+    - 2.4.1.1 Unreal Engine
+    - 2.4.1.2 Unity
+    - 2.4.1.3 Godot
+    - 2.4.1.4 Game loops
+        - 2.4.1.4.1 Simulation timing
+            - 2.4.1.4.1.1 Fixed time steps
+                - 2.4.1.4.1.1.1 Frame interpolation
+                - 2.4.1.4.1.1.2 Tick rates
+                - 2.4.1.4.1.1.3 Accumulated time
+- 2.4.2 Engine subsystems
+    - 2.4.2.1 Gameplay
+        - 2.4.2.1.1 scene graph
+        - 2.4.2.1.2 entity-component model
+        - 2.4.2.1.3 input mapping
+        - 2.4.2.1.4 gameplay scripting
+    - 2.4.2.2 Simulation
+        - 2.4.2.2.1 rigid-body dynamics
+        - 2.4.2.2.2 collision detection
+        - 2.4.2.2.3 constraints
+        - 2.4.2.2.4 animation blending
+        - 2.4.2.2.5 skeletal rigging
+    - 2.4.2.3 Multiplayer
+        - 2.4.2.3.1 authoritative server
+        - 2.4.2.3.2 replication
+        - 2.4.2.3.3 snapshot interpolation
+        - 2.4.2.3.4 matchmaking
+        - 2.4.2.3.5 latency compensation
+- 2.4.3 Runtime tooling
+    - 2.4.3.1 asset pipeline
+    - 2.4.3.2 shader variants
+    - 2.4.3.3 profiling
+    - 2.4.3.4 level editors
+- 2.4.4 Game programming
+- 2.4.5 Computer graphics
+- 2.4.6 Physics engines
+- 2.4.7 Game artificial intelligence
+- 2.4.8 Game networking
+- 2.4.9 Multiplayer systems
+- 2.4.10 Simulation systems
+- 2.4.11 Interactive media
+- 2.4.12 Game testing
+- 2.4.13 Game infrastructure
+
+### 2.5 Application Integration and API Engineering → 2.1, 10.9
+- 2.5.1 API styles
+    - 2.5.1.1 REST
+    - 2.5.1.2 RPC
+    - 2.5.1.3 GraphQL
+    - 2.5.1.4 gRPC
+    - 2.5.1.5 SOAP
+    - 2.5.1.6 webhooks
+- 2.5.2 Interface contracts
+    - 2.5.2.1 OpenAPI
+    - 2.5.2.2 JSON Schema
+    - 2.5.2.3 Protocol Buffers
+    - 2.5.2.4 WSDL
+    - 2.5.2.5 AsyncAPI
+- 2.5.3 API lifecycle
+    - 2.5.3.1 versioning
+    - 2.5.3.2 compatibility
+    - 2.5.3.3 schema registry
+    - 2.5.3.4 rate limiting
+    - 2.5.3.5 idempotency
+    - 2.5.3.6 contract validation
+- 2.5.4 Integration patterns
+    - 2.5.4.1 publish–subscribe
+    - 2.5.4.2 request–reply
+    - 2.5.4.3 message routing
+    - 2.5.4.4 transactional outbox
+    - 2.5.4.5 saga
+    - 2.5.4.6 dead-letter queue
+- 2.5.5 Data formats
+    - 2.5.5.1 JSON
+    - 2.5.5.2 XML
+- 2.5.6 Integration interfaces
+    - 2.5.6.1 REST
+    - 2.5.6.2 OpenAPI
+    - 2.5.6.3 GraphQL
+    - 2.5.6.4 gRPC
+- 2.5.7 Application programming interfaces (APIs)
+    - 2.5.7.1 Contract evolution
+        - 2.5.7.1.1 Compatibility
+            - 2.5.7.1.1.1 Schema changes
+                - 2.5.7.1.1.1.1 Optional fields
+                - 2.5.7.1.1.1.2 Deprecation notices
+                - 2.5.7.1.1.1.3 Consumer contract tests
+- 2.5.8 REST architecture
+- 2.5.9 SOAP web services
+- 2.5.10 GraphQL
+- 2.5.11 Remote procedure calls
+- 2.5.12 API gateways
+- 2.5.13 API management
+- 2.5.14 Middleware
+- 2.5.15 Enterprise application integration
+- 2.5.16 Message queues
+- 2.5.17 Event streaming
+- 2.5.18 Service-oriented architecture
+- 2.5.19 Microservices
+- 2.5.20 Event-driven architecture
+- 2.5.21 Integration platforms
+
+## 3 Data and Information Management
+
+### 3.1 Database Management → 3.2, 3.6
+- 3.1.1 Database theory
+    - 3.1.1.1 Relational model
+        - 3.1.1.1.1 relation
+        - 3.1.1.1.2 tuple
+        - 3.1.1.1.3 attribute
+        - 3.1.1.1.4 domain
+        - 3.1.1.1.5 primary key
+        - 3.1.1.1.6 foreign key
+        - 3.1.1.1.7 relational algebra
+    - 3.1.1.2 Normalization
+        - 3.1.1.2.1 functional dependency
+        - 3.1.1.2.2 first normal form
+        - 3.1.1.2.3 second normal form
+        - 3.1.1.2.4 third normal form
+        - 3.1.1.2.5 BCNF
+        - 3.1.1.2.6 fourth normal form
+- 3.1.2 Query languages
+    - 3.1.2.1 SQL
+        - 3.1.2.1.1 SELECT
+        - 3.1.2.1.2 INSERT
+        - 3.1.2.1.3 UPDATE
+        - 3.1.2.1.4 DELETE
+        - 3.1.2.1.5 CREATE TABLE
+        - 3.1.2.1.6 GRANT
+        - 3.1.2.1.7 COMMIT
+        - 3.1.2.1.8 ROLLBACK
+    - 3.1.2.2 SQL query structure
+        - 3.1.2.2.1 FROM
+        - 3.1.2.2.2 WHERE
+        - 3.1.2.2.3 GROUP BY
+        - 3.1.2.2.4 HAVING
+        - 3.1.2.2.5 ORDER BY
+        - 3.1.2.2.6 JOIN
+        - 3.1.2.2.7 CTE
+        - 3.1.2.2.8 window function
+        - 3.1.2.2.9 subquery
+- 3.1.3 Database engine internals
+    - 3.1.3.1 Concurrency
+        - 3.1.3.1.1 ACID
+        - 3.1.3.1.2 MVCC
+        - 3.1.3.1.3 locks
+        - 3.1.3.1.4 latches
+        - 3.1.3.1.5 isolation anomalies
+        - 3.1.3.1.6 serializability
+    - 3.1.3.2 Physical storage
+        - 3.1.3.2.1 pages
+        - 3.1.3.2.2 buffer pool
+        - 3.1.3.2.3 write-ahead logging
+        - 3.1.3.2.4 B+ tree index
+        - 3.1.3.2.5 LSM tree
+        - 3.1.3.2.6 checkpoints
+    - 3.1.3.3 Query execution
+        - 3.1.3.3.1 parser
+        - 3.1.3.3.2 optimizer
+        - 3.1.3.3.3 statistics
+        - 3.1.3.3.4 cost model
+        - 3.1.3.3.5 join operators
+        - 3.1.3.3.6 execution plan
+- 3.1.4 Relational Databases
+    - 3.1.4.1 Relational Database Management Systems
+        - 3.1.4.1.1 MySQL
+            - 3.1.4.1.1.1 Storage engines
+                - 3.1.4.1.1.1.1 InnoDB
+                    - 3.1.4.1.1.1.1.1 buffer pool
+                    - 3.1.4.1.1.1.1.2 clustered index
+                    - 3.1.4.1.1.1.1.3 secondary index
+                    - 3.1.4.1.1.1.1.4 redo log
+                    - 3.1.4.1.1.1.1.5 undo log
+                    - 3.1.4.1.1.1.1.6 doublewrite buffer
+                    - 3.1.4.1.1.1.1.7 change buffer
+                    - 3.1.4.1.1.1.1.8 tablespace
+                - 3.1.4.1.1.1.2 MyISAM
+                - 3.1.4.1.1.1.3 MEMORY
+                - 3.1.4.1.1.1.4 ARCHIVE
+                - 3.1.4.1.1.1.5 NDB
+            - 3.1.4.1.1.2 Database objects
+                - 3.1.4.1.1.2.1 table
+                - 3.1.4.1.1.2.2 view
+                - 3.1.4.1.1.2.3 index
+                - 3.1.4.1.1.2.4 stored procedure
+                - 3.1.4.1.1.2.5 stored function
+                - 3.1.4.1.1.2.6 trigger
+                - 3.1.4.1.1.2.7 scheduled event
+            - 3.1.4.1.1.3 Data types
+                - 3.1.4.1.1.3.1 Exact numeric types
+                    - 3.1.4.1.1.3.1.1 Integer types
+                        - 3.1.4.1.1.3.1.1.1 TINYINT
+                        - 3.1.4.1.1.3.1.1.2 SMALLINT
+                        - 3.1.4.1.1.3.1.1.3 MEDIUMINT
+                        - 3.1.4.1.1.3.1.1.4 INT
+                        - 3.1.4.1.1.3.1.1.5 BIGINT
+                    - 3.1.4.1.1.3.1.2 Fixed-point types
+                        - 3.1.4.1.1.3.1.2.1 DECIMAL
+                        - 3.1.4.1.1.3.1.2.2 NUMERIC
+                - 3.1.4.1.1.3.2 DECIMAL
+                - 3.1.4.1.1.3.3 FLOAT
+                - 3.1.4.1.1.3.4 DOUBLE
+                - 3.1.4.1.1.3.5 CHAR
+                - 3.1.4.1.1.3.6 VARCHAR
+                - 3.1.4.1.1.3.7 TEXT
+                - 3.1.4.1.1.3.8 BLOB
+                - 3.1.4.1.1.3.9 ENUM
+                - 3.1.4.1.1.3.10 SET
+                - 3.1.4.1.1.3.11 DATE
+                - 3.1.4.1.1.3.12 DATETIME
+                - 3.1.4.1.1.3.13 TIMESTAMP
+                - 3.1.4.1.1.3.14 TIME
+                - 3.1.4.1.1.3.15 JSON
+                - 3.1.4.1.1.3.16 GEOMETRY
+            - 3.1.4.1.1.4 Replication
+                - 3.1.4.1.1.4.1 binary log
+                - 3.1.4.1.1.4.2 relay log
+                - 3.1.4.1.1.4.3 GTID
+                - 3.1.4.1.1.4.4 Group Replication
+            - 3.1.4.1.1.5 Server architecture
+                - 3.1.4.1.1.5.1 client connection
+                - 3.1.4.1.1.5.2 parser
+                - 3.1.4.1.1.5.3 optimizer
+                - 3.1.4.1.1.5.4 executor
+                - 3.1.4.1.1.5.5 data dictionary
+                - 3.1.4.1.1.5.6 plugin interface
+            - 3.1.4.1.1.6 Comparison operators
+                - 3.1.4.1.1.6.1 Null-safe equality
+            - 3.1.4.1.1.7 Client libraries
+                - 3.1.4.1.1.7.1 MySQL Connector/Python
+                - 3.1.4.1.1.7.2 MySQL2 for Node.js
+        - 3.1.4.1.2 PostgreSQL
+            - 3.1.4.1.2.1 Server internals
+                - 3.1.4.1.2.1.1 postmaster
+                - 3.1.4.1.2.1.2 backend process
+                - 3.1.4.1.2.1.3 shared buffers
+                - 3.1.4.1.2.1.4 WAL writer
+                - 3.1.4.1.2.1.5 checkpointer
+                - 3.1.4.1.2.1.6 autovacuum
+                    - 3.1.4.1.2.1.6.1 launcher
+                    - 3.1.4.1.2.1.6.2 worker
+                    - 3.1.4.1.2.1.6.3 VACUUM
+                    - 3.1.4.1.2.1.6.4 ANALYZE
+                    - 3.1.4.1.2.1.6.5 freeze age
+            - 3.1.4.1.2.2 Index access methods
+                - 3.1.4.1.2.2.1 B-tree
+                - 3.1.4.1.2.2.2 Hash
+                - 3.1.4.1.2.2.3 GiST
+                - 3.1.4.1.2.2.4 SP-GiST
+                - 3.1.4.1.2.2.5 GIN
+                - 3.1.4.1.2.2.6 BRIN
+            - 3.1.4.1.2.3 Data types
+                - 3.1.4.1.2.3.1 smallint
+                - 3.1.4.1.2.3.2 integer
+                - 3.1.4.1.2.3.3 bigint
+                - 3.1.4.1.2.3.4 numeric
+                - 3.1.4.1.2.3.5 bytea
+                - 3.1.4.1.2.3.6 uuid
+                - 3.1.4.1.2.3.7 jsonb
+                - 3.1.4.1.2.3.8 arrays
+                - 3.1.4.1.2.3.9 composite types
+                - 3.1.4.1.2.3.10 range types
+            - 3.1.4.1.2.4 Extension and replication interfaces
+                - 3.1.4.1.2.4.1 extension catalog
+                - 3.1.4.1.2.4.2 logical decoding
+                - 3.1.4.1.2.4.3 publication
+                - 3.1.4.1.2.4.4 subscription
+                - 3.1.4.1.2.4.5 replication slot
+                - 3.1.4.1.2.4.6 standby server
+            - 3.1.4.1.2.5 SQL objects
+                - 3.1.4.1.2.5.1 schema
+                - 3.1.4.1.2.5.2 table
+                - 3.1.4.1.2.5.3 foreign table
+                - 3.1.4.1.2.5.4 function
+                - 3.1.4.1.2.5.5 procedure
+                - 3.1.4.1.2.5.6 trigger
+                - 3.1.4.1.2.5.7 view
+                - 3.1.4.1.2.5.8 materialized view
+                - 3.1.4.1.2.5.9 sequence
+            - 3.1.4.1.2.6 Replication
+                - 3.1.4.1.2.6.1 Logical replication
+                    - 3.1.4.1.2.6.1.1 publication
+                    - 3.1.4.1.2.6.1.2 subscription
+                    - 3.1.4.1.2.6.1.3 replication slot
+                    - 3.1.4.1.2.6.1.4 replica identity
+                    - 3.1.4.1.2.6.1.5 apply worker
+            - 3.1.4.1.2.7 Index types
+                - 3.1.4.1.2.7.1 Generalized Inverted Index
+                - 3.1.4.1.2.7.2 Generalized Inverted Index (GIN)
+        - 3.1.4.1.3 Microsoft SQL Server
+            - 3.1.4.1.3.1 Engine subsystems
+                - 3.1.4.1.3.1.1 relational engine
+                - 3.1.4.1.3.1.2 query optimizer
+                - 3.1.4.1.3.1.3 storage engine
+                - 3.1.4.1.3.1.4 buffer manager
+                - 3.1.4.1.3.1.5 transaction log
+                    - 3.1.4.1.3.1.5.1 log record
+                    - 3.1.4.1.3.1.5.2 log sequence number
+                    - 3.1.4.1.3.1.5.3 virtual log file
+                    - 3.1.4.1.3.1.5.4 log truncation
+                - 3.1.4.1.3.1.6 tempdb
+            - 3.1.4.1.3.2 Database objects
+                - 3.1.4.1.3.2.1 schema
+                - 3.1.4.1.3.2.2 view
+                - 3.1.4.1.3.2.3 stored procedure
+                - 3.1.4.1.3.2.4 trigger
+                - 3.1.4.1.3.2.5 synonym
+                - 3.1.4.1.3.2.6 sequence
+                - 3.1.4.1.3.2.7 clustered index
+                - 3.1.4.1.3.2.8 columnstore index
+            - 3.1.4.1.3.3 Data types
+                - 3.1.4.1.3.3.1 bit
+                - 3.1.4.1.3.3.2 int
+                - 3.1.4.1.3.3.3 decimal
+                - 3.1.4.1.3.3.4 nvarchar
+                - 3.1.4.1.3.3.5 datetime2
+                - 3.1.4.1.3.3.6 uniqueidentifier
+                - 3.1.4.1.3.3.7 sql_variant
+            - 3.1.4.1.3.4 Availability and tooling
+                - 3.1.4.1.3.4.1 Availability Groups
+                - 3.1.4.1.3.4.2 log shipping
+                - 3.1.4.1.3.4.3 Query Store
+                - 3.1.4.1.3.4.4 Extended Events
+            - 3.1.4.1.3.5 Query execution
+                - 3.1.4.1.3.5.1 execution plan
+                - 3.1.4.1.3.5.2 batch mode
+                - 3.1.4.1.3.5.3 row mode
+                - 3.1.4.1.3.5.4 join operator
+                - 3.1.4.1.3.5.5 estimated cardinality
+                - 3.1.4.1.3.5.6 memory grant
+        - 3.1.4.1.4 Oracle Database
+            - 3.1.4.1.4.1 Instance architecture
+                - 3.1.4.1.4.1.1 system global area
+                    - 3.1.4.1.4.1.1.1 shared pool
+                    - 3.1.4.1.4.1.1.2 database buffer cache
+                    - 3.1.4.1.4.1.1.3 redo log buffer
+                    - 3.1.4.1.4.1.1.4 large pool
+                    - 3.1.4.1.4.1.1.5 Java pool
+                - 3.1.4.1.4.1.2 program global area
+                - 3.1.4.1.4.1.3 DBWn
+                - 3.1.4.1.4.1.4 LGWR
+                - 3.1.4.1.4.1.5 CKPT
+                - 3.1.4.1.4.1.6 SMON
+                - 3.1.4.1.4.1.7 PMON
+            - 3.1.4.1.4.2 Physical and logical storage
+                - 3.1.4.1.4.2.1 control file
+                - 3.1.4.1.4.2.2 data file
+                - 3.1.4.1.4.2.3 online redo log
+                - 3.1.4.1.4.2.4 tablespace
+                - 3.1.4.1.4.2.5 segment
+                - 3.1.4.1.4.2.6 extent
+                - 3.1.4.1.4.2.7 data block
+                    - 3.1.4.1.4.2.7.1 block header
+                    - 3.1.4.1.4.2.7.2 row directory
+                    - 3.1.4.1.4.2.7.3 free space
+                    - 3.1.4.1.4.2.7.4 row data
+            - 3.1.4.1.4.3 Data types and objects
+                - 3.1.4.1.4.3.1 NUMBER
+                - 3.1.4.1.4.3.2 VARCHAR2
+                - 3.1.4.1.4.3.3 CLOB
+                - 3.1.4.1.4.3.4 date and timestamp types
+                - 3.1.4.1.4.3.5 sequence
+                - 3.1.4.1.4.3.6 materialized view
+                - 3.1.4.1.4.3.7 database link
+            - 3.1.4.1.4.4 Availability and multitenancy
+                - 3.1.4.1.4.4.1 Data Guard
+                - 3.1.4.1.4.4.2 Real Application Clusters
+                - 3.1.4.1.4.4.3 container database
+                - 3.1.4.1.4.4.4 pluggable database
+        - 3.1.4.1.5 SQLite
+            - 3.1.4.1.5.1 Architecture
+                - 3.1.4.1.5.1.1 SQL compiler
+                - 3.1.4.1.5.1.2 VDBE
+                    - 3.1.4.1.5.1.2.1 opcode
+                    - 3.1.4.1.5.1.2.2 register
+                    - 3.1.4.1.5.1.2.3 cursor
+                    - 3.1.4.1.5.1.2.4 prepared statement
+                - 3.1.4.1.5.1.3 B-tree module
+                - 3.1.4.1.5.1.4 pager
+                    - 3.1.4.1.5.1.4.1 database page
+                    - 3.1.4.1.5.1.4.2 lock state
+                    - 3.1.4.1.5.1.4.3 page cache
+                    - 3.1.4.1.5.1.4.4 journal
+                    - 3.1.4.1.5.1.4.5 WAL checkpoint
+                - 3.1.4.1.5.1.5 VFS
+            - 3.1.4.1.5.2 Storage classes
+                - 3.1.4.1.5.2.1 NULL
+                - 3.1.4.1.5.2.2 INTEGER
+                - 3.1.4.1.5.2.3 REAL
+                - 3.1.4.1.5.2.4 TEXT
+                - 3.1.4.1.5.2.5 BLOB
+            - 3.1.4.1.5.3 Persistence and objects
+                - 3.1.4.1.5.3.1 rollback journal
+                - 3.1.4.1.5.3.2 write-ahead log file
+                - 3.1.4.1.5.3.3 page cache
+                - 3.1.4.1.5.3.4 rowid
+                - 3.1.4.1.5.3.5 WITHOUT ROWID table
+                - 3.1.4.1.5.3.6 virtual table
+                - 3.1.4.1.5.3.7 FTS5
+            - 3.1.4.1.5.4 Type affinities
+                - 3.1.4.1.5.4.1 TEXT
+                - 3.1.4.1.5.4.2 NUMERIC
+                - 3.1.4.1.5.4.3 INTEGER
+                - 3.1.4.1.5.4.4 REAL
+                - 3.1.4.1.5.4.5 BLOB
+            - 3.1.4.1.5.5 Query planning
+                - 3.1.4.1.5.5.1 Query plan inspection
+                - 3.1.4.1.5.5.2 Query plans
+    - 3.1.4.2 Relational data modeling
+        - 3.1.4.2.1 Tables
+            - 3.1.4.2.1.1 Rows
+            - 3.1.4.2.1.2 Columns
+            - 3.1.4.2.1.3 Data types
+        - 3.1.4.2.2 Keys
+            - 3.1.4.2.2.1 Primary keys
+            - 3.1.4.2.2.2 Foreign keys
+            - 3.1.4.2.2.3 Composite keys
+    - 3.1.4.3 SQL
+        - 3.1.4.3.1 Joins
+            - 3.1.4.3.1.1 Inner join
+            - 3.1.4.3.1.2 Left join
+            - 3.1.4.3.1.3 Right join
+            - 3.1.4.3.1.4 Full outer join
+        - 3.1.4.3.2 Aggregation
+            - 3.1.4.3.2.1 Grouping
+            - 3.1.4.3.2.2 Group filtering
+            - 3.1.4.3.2.3 Counting
+    - 3.1.4.4 Database engines
+        - 3.1.4.4.1 MySQL 9.7
+            - 3.1.4.4.1.1 Product overview
+            - 3.1.4.4.1.2 Upgrading
+            - 3.1.4.4.1.3 Downgrading
+            - 3.1.4.4.1.4 MySQL programs
+            - 3.1.4.4.1.5 Server administration
+            - 3.1.4.4.1.6 Security
+            - 3.1.4.4.1.7 Backup and recovery
+            - 3.1.4.4.1.8 Optimization
+            - 3.1.4.4.1.9 Language structure
+            - 3.1.4.4.1.10 Character sets and collations
+            - 3.1.4.4.1.11 Data types
+            - 3.1.4.4.1.12 Functions and operators
+                - 3.1.4.4.1.12.1 Operator families
+                    - 3.1.4.4.1.12.1.1 Precedence
+                    - 3.1.4.4.1.12.1.2 Type conversion
+                    - 3.1.4.4.1.12.1.3 Arithmetic operations
+                    - 3.1.4.4.1.12.1.4 Comparison functions and operators
+                        - 3.1.4.4.1.12.1.4.1 Equality and ordering
+                            - 3.1.4.4.1.12.1.4.1.1 Greater than
+                            - 3.1.4.4.1.12.1.4.1.2 Greater than or equal
+                            - 3.1.4.4.1.12.1.4.1.3 Less than
+                            - 3.1.4.4.1.12.1.4.1.4 Not equal
+                            - 3.1.4.4.1.12.1.4.1.5 Less than or equal
+                            - 3.1.4.4.1.12.1.4.1.6 Null-safe equality
+                            - 3.1.4.4.1.12.1.4.1.7 Equal
+                        - 3.1.4.4.1.12.1.4.2 Ranges and membership
+                            - 3.1.4.4.1.12.1.4.2.1 BETWEEN
+                            - 3.1.4.4.1.12.1.4.2.2 NOT BETWEEN
+                            - 3.1.4.4.1.12.1.4.2.3 IN
+                            - 3.1.4.4.1.12.1.4.2.4 NOT IN
+                            - 3.1.4.4.1.12.1.4.2.5 INTERVAL
+                        - 3.1.4.4.1.12.1.4.3 Presence and Boolean tests
+                            - 3.1.4.4.1.12.1.4.3.1 EXISTS
+                            - 3.1.4.4.1.12.1.4.3.2 NOT EXISTS
+                            - 3.1.4.4.1.12.1.4.3.3 IS
+                            - 3.1.4.4.1.12.1.4.3.4 IS NOT
+                            - 3.1.4.4.1.12.1.4.3.5 IS NULL
+                            - 3.1.4.4.1.12.1.4.3.6 IS NOT NULL
+                            - 3.1.4.4.1.12.1.4.3.7 ISNULL
+                        - 3.1.4.4.1.12.1.4.4 Value selection
+                            - 3.1.4.4.1.12.1.4.4.1 COALESCE
+                            - 3.1.4.4.1.12.1.4.4.2 GREATEST
+                            - 3.1.4.4.1.12.1.4.4.3 LEAST
+                        - 3.1.4.4.1.12.1.4.5 String comparison
+                            - 3.1.4.4.1.12.1.4.5.1 LIKE
+                            - 3.1.4.4.1.12.1.4.5.2 NOT LIKE
+                            - 3.1.4.4.1.12.1.4.5.3 STRCMP
+                    - 3.1.4.4.1.12.1.5 Logical operators
+                    - 3.1.4.4.1.12.1.6 Assignment operators
+                - 3.1.4.4.1.12.2 Flow control
+                - 3.1.4.4.1.12.3 Numeric functions
+                - 3.1.4.4.1.12.4 Date and time functions
+                - 3.1.4.4.1.12.5 String functions
+                - 3.1.4.4.1.12.6 Full-text search
+                - 3.1.4.4.1.12.7 Casting
+                - 3.1.4.4.1.12.8 XML functions
+                - 3.1.4.4.1.12.9 Bit functions
+                - 3.1.4.4.1.12.10 Encryption and compression
+                - 3.1.4.4.1.12.11 Locking
+                - 3.1.4.4.1.12.12 Information functions
+                - 3.1.4.4.1.12.13 Spatial analysis
+                - 3.1.4.4.1.12.14 JSON
+                - 3.1.4.4.1.12.15 Replication functions
+                - 3.1.4.4.1.12.16 Aggregate functions
+                - 3.1.4.4.1.12.17 Window functions
+            - 3.1.4.4.1.13 SQL statements
+            - 3.1.4.4.1.14 Data dictionary
+            - 3.1.4.4.1.15 InnoDB
+            - 3.1.4.4.1.16 Alternative storage engines
+            - 3.1.4.4.1.17 Replication
+            - 3.1.4.4.1.18 Group Replication
+            - 3.1.4.4.1.19 MySQL Shell
+            - 3.1.4.4.1.20 Document Store
+            - 3.1.4.4.1.21 InnoDB Cluster
+            - 3.1.4.4.1.22 InnoDB ReplicaSet
+            - 3.1.4.4.1.23 NDB Cluster
+            - 3.1.4.4.1.24 Partitioning
+            - 3.1.4.4.1.25 Stored objects
+            - 3.1.4.4.1.26 Information Schema
+            - 3.1.4.4.1.27 Performance Schema
+            - 3.1.4.4.1.28 sys schema
+            - 3.1.4.4.1.29 Connectors and APIs
+                - 3.1.4.4.1.29.1 Connector/Python
+                    - 3.1.4.4.1.29.1.1 Classic API
+                    - 3.1.4.4.1.29.1.2 X DevAPI
+                    - 3.1.4.4.1.29.1.3 Binary distribution
+                        - 3.1.4.4.1.29.1.3.1 Wheel packages
+                        - 3.1.4.4.1.29.1.3.2 RPM packages
+                    - 3.1.4.4.1.29.1.4 Package verification
+                - 3.1.4.4.1.29.2 MySQL2 for Node.js
+            - 3.1.4.4.1.30 Enterprise Edition
+            - 3.1.4.4.1.31 MySQL Workbench
+            - 3.1.4.4.1.32 OCI Marketplace
+            - 3.1.4.4.1.33 Telemetry
+            - 3.1.4.4.1.34 Frequently asked questions
+        - 3.1.4.4.2 PostgreSQL → 3.1.4.1.2
+        - 3.1.4.4.3 SQLite → 3.1.4.1.5
+        - 3.1.4.4.4 MySQL → 3.1.4.1.1
+    - 3.1.4.5 Data modeling
+        - 3.1.4.5.1 Primary keys
+        - 3.1.4.5.2 Foreign keys
+    - 3.1.4.6 Transaction management
+        - 3.1.4.6.1 Concurrency control
+            - 3.1.4.6.1.1 Multiversion concurrency control
+                - 3.1.4.6.1.1.1 Transaction snapshots
+                - 3.1.4.6.1.1.2 Read visibility
+                - 3.1.4.6.1.1.3 Isolation anomalies
+                - 3.1.4.6.1.1.4 PostgreSQL isolation levels
+                    - 3.1.4.6.1.1.4.1 Read Committed
+                        - 3.1.4.6.1.1.4.1.1 Statement snapshot
+                            - 3.1.4.6.1.1.4.1.1.1 Successive reads
+                    - 3.1.4.6.1.1.4.2 Repeatable Read
+                        - 3.1.4.6.1.1.4.2.1 PostgreSQL phantom-read guarantee
+                        - 3.1.4.6.1.1.4.2.2 Concurrent update conflicts
+                    - 3.1.4.6.1.1.4.3 Serializable
+                        - 3.1.4.6.1.1.4.3.1 Serialization failure
+                            - 3.1.4.6.1.1.4.3.1.1 Whole-transaction retry
+                    - 3.1.4.6.1.1.4.4 Read Uncommitted mapping
+- 3.1.5 Nonrelational databases
+    - 3.1.5.1 Document stores
+        - 3.1.5.1.1 MongoDB
+            - 3.1.5.1.1.1 BSON
+            - 3.1.5.1.1.2 collection
+            - 3.1.5.1.1.3 aggregation pipeline
+            - 3.1.5.1.1.4 replica set
+            - 3.1.5.1.1.5 shard key
+    - 3.1.5.2 Key-value stores
+        - 3.1.5.2.1 Redis
+            - 3.1.5.2.1.1 key expiration
+            - 3.1.5.2.1.2 persistence snapshots
+            - 3.1.5.2.1.3 append-only file
+            - 3.1.5.2.1.4 sorted set
+            - 3.1.5.2.1.5 stream
+    - 3.1.5.3 Wide-column stores
+        - 3.1.5.3.1 Apache Cassandra
+            - 3.1.5.3.1.1 partition key
+            - 3.1.5.3.1.2 clustering column
+            - 3.1.5.3.1.3 SSTable
+            - 3.1.5.3.1.4 compaction
+            - 3.1.5.3.1.5 consistency level
+    - 3.1.5.4 Graph databases
+        - 3.1.5.4.1 Neo4j
+            - 3.1.5.4.1.1 node
+            - 3.1.5.4.1.2 relationship
+            - 3.1.5.4.1.3 property
+            - 3.1.5.4.1.4 label
+            - 3.1.5.4.1.5 Cypher
+    - 3.1.5.5 Vector databases
+        - 3.1.5.5.1 embedding index
+        - 3.1.5.5.2 HNSW
+        - 3.1.5.5.3 IVF
+        - 3.1.5.5.4 product quantization
+        - 3.1.5.5.5 nearest-neighbor search
+    - 3.1.5.6 Document databases
+        - 3.1.5.6.1 MongoDB
+    - 3.1.5.7 Key-value databases
+        - 3.1.5.7.1 Redis
+    - 3.1.5.8 Time-series databases
+- 3.1.6 Specialized databases
+    - 3.1.6.1 time-series databases
+    - 3.1.6.2 spatial databases
+    - 3.1.6.3 object databases
+    - 3.1.6.4 in-memory databases
+    - 3.1.6.5 embedded databases
+- 3.1.7 Database operations
+- 3.1.8 Document databases
+- 3.1.9 Key-value databases
+- 3.1.10 Graph databases
+- 3.1.11 Object-oriented databases
+- 3.1.12 Time-series databases
+- 3.1.13 In-memory databases
+- 3.1.14 Spatial databases
+- 3.1.15 Vector databases
+- 3.1.16 Distributed databases
+- 3.1.17 Database administration
+- 3.1.18 Database architecture
+- 3.1.19 Database development
+- 3.1.20 Database optimization
+    - 3.1.20.1 Index structures
+        - 3.1.20.1.1 B-tree indexes
+            - 3.1.20.1.1.1 Multicolumn indexes
+                - 3.1.20.1.1.1.1 Index key order
+                - 3.1.20.1.1.1.2 Range scans
+                - 3.1.20.1.1.1.3 Covering indexes
+- 3.1.21 Database security
+- 3.1.22 Database replication
+- 3.1.23 Database backup and recovery
+
+### 3.2 Data Engineering → 3.1, 3.7
+- 3.2.1 Data integration
+    - 3.2.1.1 Batch pipelines
+        - 3.2.1.1.1 extraction
+        - 3.2.1.1.2 staging
+        - 3.2.1.1.3 transformation
+        - 3.2.1.1.4 load
+        - 3.2.1.1.5 backfill
+        - 3.2.1.1.6 reconciliation
+    - 3.2.1.2 Streaming pipelines
+        - 3.2.1.2.1 CDC
+        - 3.2.1.2.2 event time
+        - 3.2.1.2.3 watermark
+        - 3.2.1.2.4 tumbling window
+        - 3.2.1.2.5 sliding window
+        - 3.2.1.2.6 session window
+- 3.2.2 Data formats
+    - 3.2.2.1 Record formats
+        - 3.2.2.1.1 JSON
+        - 3.2.2.1.2 XML
+        - 3.2.2.1.3 CSV
+        - 3.2.2.1.4 Apache Avro
+        - 3.2.2.1.5 Protocol Buffers
+    - 3.2.2.2 Columnar formats
+        - 3.2.2.2.1 Apache Parquet
+        - 3.2.2.2.2 Apache ORC
+        - 3.2.2.2.3 Arrow IPC
+- 3.2.3 Data architectures
+    - 3.2.3.1 warehouse
+    - 3.2.3.2 lake
+    - 3.2.3.3 lakehouse
+    - 3.2.3.4 medallion architecture
+    - 3.2.3.5 data mesh
+    - 3.2.3.6 data fabric
+- 3.2.4 Orchestration and transformation tools
+    - 3.2.4.1 Apache Airflow
+    - 3.2.4.2 Dagster
+    - 3.2.4.3 dbt
+    - 3.2.4.4 Azure Data Factory
+    - 3.2.4.5 Apache NiFi
+- 3.2.5 Data pipelines
+- 3.2.6 Batch processing
+- 3.2.7 Stream processing
+    - 3.2.7.1 Apache Kafka → 3.6.2.1
+    - 3.2.7.2 Apache Beam
+    - 3.2.7.3 Windowing
+        - 3.2.7.3.1 Event-time processing
+            - 3.2.7.3.1.1 Completeness and late data
+                - 3.2.7.3.1.1.1 Watermarks
+                    - 3.2.7.3.1.1.1.1 Time and completeness
+                        - 3.2.7.3.1.1.1.1.1 Event time
+                            - 3.2.7.3.1.1.1.1.1.1 Out-of-order events
+                        - 3.2.7.3.1.1.1.1.2 Processing time
+                        - 3.2.7.3.1.1.1.1.3 Watermark progress
+                            - 3.2.7.3.1.1.1.1.3.1 Window-end crossing
+                                - 3.2.7.3.1.1.1.1.3.1.1 Late classification
+                                    - 3.2.7.3.1.1.1.1.3.1.1.1 Allowed-lateness horizon
+                - 3.2.7.3.1.1.2 Allowed lateness
+                - 3.2.7.3.1.1.3 Late-event handling
+        - 3.2.7.3.2 Window boundaries
+            - 3.2.7.3.2.1 Window families
+                - 3.2.7.3.2.1.1 Fixed windows
+                - 3.2.7.3.2.1.2 Sliding windows
+                - 3.2.7.3.2.1.3 Session windows
+    - 3.2.7.4 Output timing
+        - 3.2.7.4.1 Triggers
+            - 3.2.7.4.1.1 Common trigger bases
+                - 3.2.7.4.1.1.1 Event-time triggers
+                - 3.2.7.4.1.1.2 Processing-time triggers
+                - 3.2.7.4.1.1.3 Data-driven triggers
+            - 3.2.7.4.1.2 Pane output
+                - 3.2.7.4.1.2.1 Early firing
+                - 3.2.7.4.1.2.2 Late firing
+            - 3.2.7.4.1.3 Accumulation modes
+                - 3.2.7.4.1.3.1 Accumulating panes
+                - 3.2.7.4.1.3.2 Discarding panes
+            - 3.2.7.4.1.4 Composite triggers
+                - 3.2.7.4.1.4.1 Repeated firing
+- 3.2.8 Orchestration
+    - 3.2.8.1 Apache Airflow
+- 3.2.9 Data architecture
+- 3.2.10 Data ingestion
+- 3.2.11 Data extraction
+- 3.2.12 Data transformation
+- 3.2.13 ETL and ELT
+- 3.2.14 Data orchestration
+    - 3.2.14.1 Workflow execution
+        - 3.2.14.1.1 Recovery and reruns
+            - 3.2.14.1.1.1 Safe reprocessing
+                - 3.2.14.1.1.1.1 Idempotent tasks
+                - 3.2.14.1.1.1.2 Backfill boundaries
+                - 3.2.14.1.1.1.3 Checkpointed progress
+- 3.2.15 Data warehousing
+- 3.2.16 Data lakes
+- 3.2.17 Data lakehouses
+- 3.2.18 Data modeling
+    - 3.2.18.1 Analytics models
+        - 3.2.18.1.1 Dimensional modeling
+            - 3.2.18.1.1.1 Slowly changing dimensions
+                - 3.2.18.1.1.1.1 Type 1 overwrite
+                - 3.2.18.1.1.1.2 Type 2 history
+                - 3.2.18.1.1.1.3 Effective dating
+- 3.2.19 Data migration
+- 3.2.20 Data observability
+- 3.2.21 DataOps
+
+### 3.3 Data Analytics → 3.4
+- 3.3.1 Analytical methods
+    - 3.3.1.1 descriptive
+    - 3.3.1.2 diagnostic
+    - 3.3.1.3 predictive
+    - 3.3.1.4 prescriptive
+- 3.3.2 Data preparation
+    - 3.3.2.1 profiling
+    - 3.3.2.2 deduplication
+    - 3.3.2.3 missing-value handling
+    - 3.3.2.4 type coercion
+    - 3.3.2.5 outlier review
+- 3.3.3 Exploratory analysis
+    - 3.3.3.1 distribution
+    - 3.3.3.2 correlation
+    - 3.3.3.3 cross-tabulation
+    - 3.3.3.4 cohort analysis
+    - 3.3.3.5 segmentation
+    - 3.3.3.6 funnel analysis
+- 3.3.4 Analysis tools
+    - 3.3.4.1 Excel
+        - 3.3.4.1.1 Workbook model
+            - 3.3.4.1.1.1 workbook
+            - 3.3.4.1.1.2 worksheet
+            - 3.3.4.1.1.3 cell
+            - 3.3.4.1.1.4 range
+            - 3.3.4.1.1.5 table
+            - 3.3.4.1.1.6 named range
+        - 3.3.4.1.2 Analytical features
+            - 3.3.4.1.2.1 PivotTable
+            - 3.3.4.1.2.2 Power Query
+            - 3.3.4.1.2.3 conditional formatting
+            - 3.3.4.1.2.4 chart
+            - 3.3.4.1.2.5 spill range
+    - 3.3.4.2 Google Sheets
+    - 3.3.4.3 pandas
+        - 3.3.4.3.1 Core structures
+            - 3.3.4.3.1.1 Series
+            - 3.3.4.3.1.2 DataFrame
+            - 3.3.4.3.1.3 Index
+            - 3.3.4.3.1.4 MultiIndex
+            - 3.3.4.3.1.5 extension array
+        - 3.3.4.3.2 Table operations
+            - 3.3.4.3.2.1 merge
+            - 3.3.4.3.2.2 groupby
+            - 3.3.4.3.2.3 pivot_table
+            - 3.3.4.3.2.4 resample
+            - 3.3.4.3.2.5 rolling
+            - 3.3.4.3.2.6 reindex
+    - 3.3.4.4 NumPy
+        - 3.3.4.4.1 Array model
+            - 3.3.4.4.1.1 ndarray
+            - 3.3.4.4.1.2 shape
+            - 3.3.4.4.1.3 stride
+            - 3.3.4.4.1.4 dtype
+            - 3.3.4.4.1.5 axis
+            - 3.3.4.4.1.6 broadcasting
+    - 3.3.4.5 SciPy
+        - 3.3.4.5.1 Subpackages
+            - 3.3.4.5.1.1 optimize
+            - 3.3.4.5.1.2 integrate
+            - 3.3.4.5.1.3 interpolate
+            - 3.3.4.5.1.4 signal
+            - 3.3.4.5.1.5 stats
+            - 3.3.4.5.1.6 sparse
+    - 3.3.4.6 Jupyter
+- 3.3.5 Time-series analysis
+    - 3.3.5.1 trend
+    - 3.3.5.2 seasonality
+    - 3.3.5.3 autocorrelation
+    - 3.3.5.4 stationarity
+    - 3.3.5.5 ARIMA
+    - 3.3.5.6 exponential smoothing
+- 3.3.6 Spreadsheets
+    - 3.3.6.1 Microsoft Excel → 3.3.4.1
+    - 3.3.6.2 Google Sheets
+- 3.3.7 Data analysis libraries
+    - 3.3.7.1 pandas → 3.3.4.3
+    - 3.3.7.2 NumPy → 3.3.4.4
+- 3.3.8 Descriptive analytics
+- 3.3.9 Diagnostic analytics
+- 3.3.10 Predictive analytics
+- 3.3.11 Prescriptive analytics
+- 3.3.12 Exploratory data analysis
+    - 3.3.12.1 Data quality profiling
+        - 3.3.12.1.1 Value checks
+            - 3.3.12.1.1.1 Anomaly characterization
+                - 3.3.12.1.1.1.1 Missingness
+                - 3.3.12.1.1.1.2 Unexpected categories
+                - 3.3.12.1.1.1.3 Out-of-range values
+- 3.3.13 Statistical analysis
+- 3.3.14 Quantitative analysis
+- 3.3.15 Qualitative analysis
+- 3.3.16 Operational analytics
+- 3.3.17 Financial analytics
+- 3.3.18 Marketing analytics
+- 3.3.19 Customer analytics
+- 3.3.20 Supply-chain analytics
+- 3.3.21 Healthcare analytics
+- 3.3.22 Real-time analytics
+- 3.3.23 Web analytics
+
+### 3.4 Business Intelligence → 3.3, 3.5
+- 3.4.1 Dimensional models
+    - 3.4.1.1 fact table
+    - 3.4.1.2 dimension table
+    - 3.4.1.3 grain
+    - 3.4.1.4 star schema
+    - 3.4.1.5 snowflake schema
+    - 3.4.1.6 slowly changing dimension
+- 3.4.2 Semantic models
+    - 3.4.2.1 calculated measure
+    - 3.4.2.2 hierarchy
+    - 3.4.2.3 aggregate
+    - 3.4.2.4 role-level security
+    - 3.4.2.5 business glossary
+- 3.4.3 BI platforms
+    - 3.4.3.1 Power BI
+        - 3.4.3.1.1 Semantic model
+            - 3.4.3.1.1.1 DAX measure
+            - 3.4.3.1.1.2 calculated column
+            - 3.4.3.1.1.3 relationship
+            - 3.4.3.1.1.4 filter context
+            - 3.4.3.1.1.5 row context
+            - 3.4.3.1.1.6 row-level security
+        - 3.4.3.1.2 Connectors and refresh
+            - 3.4.3.1.2.1 Power Query
+            - 3.4.3.1.2.2 gateway
+            - 3.4.3.1.2.3 Import mode
+            - 3.4.3.1.2.4 DirectQuery
+            - 3.4.3.1.2.5 incremental refresh
+    - 3.4.3.2 Tableau
+        - 3.4.3.2.1 Workbook model
+            - 3.4.3.2.1.1 data source
+            - 3.4.3.2.1.2 worksheet
+            - 3.4.3.2.1.3 dashboard
+            - 3.4.3.2.1.4 story
+            - 3.4.3.2.1.5 extract
+            - 3.4.3.2.1.6 calculated field
+    - 3.4.3.3 Looker
+    - 3.4.3.4 Qlik Sense
+    - 3.4.3.5 Apache Superset
+- 3.4.4 Reporting and visualization
+    - 3.4.4.1 KPI
+    - 3.4.4.2 dashboard
+    - 3.4.4.3 paginated report
+    - 3.4.4.4 drill-down
+    - 3.4.4.5 drill-through
+    - 3.4.4.6 cross-filter
+- 3.4.5 Reporting and dashboards
+    - 3.4.5.1 Power BI → 3.4.3.1
+    - 3.4.5.2 Tableau
+- 3.4.6 Business models
+    - 3.4.6.1 Data models
+    - 3.4.6.2 Measures
+    - 3.4.6.3 Reports
+- 3.4.7 Business reporting
+    - 3.4.7.1 Semantic modeling
+        - 3.4.7.1.1 Measures and dimensions
+            - 3.4.7.1.1.1 Metric definitions
+                - 3.4.7.1.1.1.1 Grain
+                - 3.4.7.1.1.1.2 Aggregation rules
+                - 3.4.7.1.1.1.3 Time dimensions
+- 3.4.8 Management reporting
+- 3.4.9 Executive dashboards
+- 3.4.10 Data visualization
+- 3.4.11 Key performance indicators
+- 3.4.12 Key risk indicators
+- 3.4.13 Online analytical processing (OLAP)
+- 3.4.14 Self-service analytics
+- 3.4.15 Semantic modeling
+- 3.4.16 Decision support systems
+- 3.4.17 Performance management
+- 3.4.18 Embedded analytics
+
+### 3.5 Data Science → 3.4
+- 3.5.1 Statistical learning
+    - 3.5.1.1 estimation
+    - 3.5.1.2 confidence interval
+    - 3.5.1.3 hypothesis test
+    - 3.5.1.4 regularization
+    - 3.5.1.5 resampling
+- 3.5.2 Experimental design
+    - 3.5.2.1 randomized assignment
+    - 3.5.2.2 treatment effect
+    - 3.5.2.3 statistical power
+    - 3.5.2.4 blocking
+    - 3.5.2.5 factorial design
+- 3.5.3 Causal inference
+    - 3.5.3.1 confounding
+    - 3.5.3.2 directed acyclic graph
+    - 3.5.3.3 propensity score
+    - 3.5.3.4 instrumental variable
+    - 3.5.3.5 difference-in-differences
+- 3.5.4 Computational statistics
+    - 3.5.4.1 bootstrap
+    - 3.5.4.2 Monte Carlo
+    - 3.5.4.3 Markov chain Monte Carlo
+    - 3.5.4.4 variational inference
+- 3.5.5 Scientific computing
+    - 3.5.5.1 SciPy → 3.3.4.5
+    - 3.5.5.2 NumPy → 3.3.4.4
+- 3.5.6 Statistical programming
+    - 3.5.6.1 R
+- 3.5.7 Notebooks
+    - 3.5.7.1 Jupyter
+- 3.5.8 Statistical computing
+- 3.5.9 Applied mathematics
+- 3.5.10 Data exploration
+- 3.5.11 Statistical modeling
+- 3.5.12 Feature engineering
+- 3.5.13 Predictive modeling
+    - 3.5.13.1 Model validation
+        - 3.5.13.1.1 Validation design
+            - 3.5.13.1.1.1 Generalization estimates
+                - 3.5.13.1.1.1.1 Cross-validation folds
+                - 3.5.13.1.1.1.2 Holdout sets
+                - 3.5.13.1.1.1.3 Data leakage
+- 3.5.14 Regression analysis
+- 3.5.15 Classification
+- 3.5.16 Clustering
+- 3.5.17 Time-series forecasting
+- 3.5.18 Text analytics
+- 3.5.19 Spatial analytics
+- 3.5.20 Data mining
+- 3.5.21 Knowledge discovery
+
+### 3.6 Big Data → 3.1
+- 3.6.1 Distributed processing
+    - 3.6.1.1 Apache Spark
+        - 3.6.1.1.1 driver
+        - 3.6.1.1.2 executor
+        - 3.6.1.1.3 stage
+        - 3.6.1.1.4 task
+        - 3.6.1.1.5 shuffle
+        - 3.6.1.1.6 Catalyst
+        - 3.6.1.1.7 Structured Streaming
+    - 3.6.1.2 Hadoop ecosystem
+        - 3.6.1.2.1 HDFS
+        - 3.6.1.2.2 YARN
+        - 3.6.1.2.3 MapReduce
+        - 3.6.1.2.4 Hive
+        - 3.6.1.2.5 HBase
+    - 3.6.1.3 Data partitioning
+        - 3.6.1.3.1 Shuffle operations
+            - 3.6.1.3.1.1 Skew management
+                - 3.6.1.3.1.1.1 Hot keys
+                - 3.6.1.3.1.1.2 Partition size
+                - 3.6.1.3.1.1.3 Repartitioning
+- 3.6.2 Event streaming
+    - 3.6.2.1 Apache Kafka
+        - 3.6.2.1.1 broker
+        - 3.6.2.1.2 topic
+        - 3.6.2.1.3 partition
+        - 3.6.2.1.4 offset
+        - 3.6.2.1.5 consumer group
+        - 3.6.2.1.6 retention
+        - 3.6.2.1.7 KRaft
+- 3.6.3 Large-scale query engines
+    - 3.6.3.1 Trino
+    - 3.6.3.2 Presto
+    - 3.6.3.3 Dremio
+    - 3.6.3.4 Apache Flink
+    - 3.6.3.5 Apache Beam
+- 3.6.4 Lakehouse table formats
+    - 3.6.4.1 Apache Iceberg
+    - 3.6.4.2 Delta Lake
+    - 3.6.4.3 Apache Hudi
+- 3.6.5 Large-scale data processing
+- 3.6.6 Distributed storage
+- 3.6.7 Cluster computing
+- 3.6.8 Parallel data processing
+- 3.6.9 Batch analytics
+- 3.6.10 Real-time analytics
+- 3.6.11 Big data architecture
+- 3.6.12 Big data management
+- 3.6.13 Large-scale data platforms
+
+### 3.7 Data Governance and Management → 3.2, 8.8
+- 3.7.1 Data ownership and stewardship
+    - 3.7.1.1 owner
+    - 3.7.1.2 steward
+    - 3.7.1.3 custodian
+    - 3.7.1.4 domain data product
+    - 3.7.1.5 decision rights
+- 3.7.2 Metadata management
+    - 3.7.2.1 catalog
+    - 3.7.2.2 data dictionary
+    - 3.7.2.3 lineage
+    - 3.7.2.4 business glossary
+    - 3.7.2.5 classifications
+- 3.7.3 Data quality
+    - 3.7.3.1 accuracy
+    - 3.7.3.2 validity
+    - 3.7.3.3 completeness
+    - 3.7.3.4 consistency
+    - 3.7.3.5 freshness
+    - 3.7.3.6 uniqueness
+- 3.7.4 Master and reference data
+    - 3.7.4.1 entity matching
+    - 3.7.4.2 survivorship
+    - 3.7.4.3 golden record
+    - 3.7.4.4 reference hierarchy
+    - 3.7.4.5 data syndication
+- 3.7.5 Data lifecycle
+    - 3.7.5.1 retention policy
+    - 3.7.5.2 legal hold
+    - 3.7.5.3 masking
+    - 3.7.5.4 deletion
+    - 3.7.5.5 archival
+- 3.7.6 Data governance frameworks
+- 3.7.7 Data quality management
+- 3.7.8 Master data management
+- 3.7.9 Reference data management
+- 3.7.10 Data catalogs
+- 3.7.11 Data dictionaries
+- 3.7.12 Data lineage
+- 3.7.13 Data classification
+- 3.7.14 Data stewardship
+    - 3.7.14.1 Data cataloging
+        - 3.7.14.1.1 Lineage
+            - 3.7.14.1.1.1 Column-level lineage
+                - 3.7.14.1.1.1.1 Input field mapping
+                - 3.7.14.1.1.1.2 Transformation provenance
+                - 3.7.14.1.1.1.3 Impact analysis
+- 3.7.15 Data ownership
+- 3.7.16 Data lifecycle management
+- 3.7.17 Data retention
+- 3.7.18 Data privacy
+- 3.7.19 Data compliance
+- 3.7.20 Data interoperability
+
+### 3.8 Information and Knowledge Management → 16.3, 16.4
+- 3.8.1 Information organization
+    - 3.8.1.1 controlled vocabulary
+    - 3.8.1.2 thesaurus
+    - 3.8.1.3 taxonomy
+    - 3.8.1.4 ontology
+    - 3.8.1.5 authority control
+- 3.8.2 Knowledge representation
+    - 3.8.2.1 RDF
+    - 3.8.2.2 RDFS
+    - 3.8.2.3 OWL
+    - 3.8.2.4 SPARQL
+    - 3.8.2.5 knowledge graph
+    - 3.8.2.6 linked data
+- 3.8.3 Information retrieval
+    - 3.8.3.1 inverted index
+    - 3.8.3.2 tokenization
+    - 3.8.3.3 BM25
+    - 3.8.3.4 relevance feedback
+    - 3.8.3.5 faceted search
+- 3.8.4 Knowledge management systems
+    - 3.8.4.1 knowledge base
+    - 3.8.4.2 enterprise search
+    - 3.8.4.3 wiki
+    - 3.8.4.4 expert directory
+    - 3.8.4.5 digital repository
+- 3.8.5 Information architecture
+- 3.8.6 Enterprise search
+- 3.8.7 Document management
+- 3.8.8 Records management
+- 3.8.9 Knowledge management
+- 3.8.10 Digital asset management
+- 3.8.11 Enterprise content management
+- 3.8.12 Digital libraries
+- 3.8.13 Taxonomies
+    - 3.8.13.1 Controlled vocabularies
+        - 3.8.13.1.1 Taxonomy management
+            - 3.8.13.1.1.1 Concept mapping
+                - 3.8.13.1.1.1.1 Preferred labels
+                - 3.8.13.1.1.1.2 Alternate labels
+                - 3.8.13.1.1.1.3 Broader and narrower terms
+- 3.8.14 Ontologies
+- 3.8.15 Knowledge graphs
+- 3.8.16 Information classification
+- 3.8.17 Information preservation
+
+## 4 Artificial Intelligence and Intelligent Systems
+
+### 4.1 Artificial Intelligence → 4.8
+- 4.1.1 Knowledge-based AI
+    - 4.1.1.1 inference engine
+    - 4.1.1.2 rule base
+    - 4.1.1.3 forward chaining
+    - 4.1.1.4 backward chaining
+    - 4.1.1.5 expert system
+- 4.1.2 Search and planning
+    - 4.1.2.1 state space
+    - 4.1.2.2 heuristic
+    - 4.1.2.3 A*
+    - 4.1.2.4 minimax
+    - 4.1.2.5 constraint propagation
+    - 4.1.2.6 planning graph
+- 4.1.3 Probabilistic reasoning
+    - 4.1.3.1 Bayesian network
+    - 4.1.3.2 factor graph
+    - 4.1.3.3 belief propagation
+    - 4.1.3.4 hidden Markov model
+- 4.1.4 Agent architectures
+    - 4.1.4.1 reactive agent
+    - 4.1.4.2 deliberative agent
+    - 4.1.4.3 multi-agent coordination
+    - 4.1.4.4 simulation environment
+- 4.1.5 AI systems
+- 4.1.6 Rule-based systems
+- 4.1.7 Intelligent agents
+- 4.1.8 Symbolic artificial intelligence
+- 4.1.9 Expert systems
+- 4.1.10 Knowledge representation
+- 4.1.11 Automated reasoning
+- 4.1.12 Decision intelligence
+- 4.1.13 Cognitive computing
+- 4.1.14 Evolutionary computing
+- 4.1.15 Fuzzy logic
+- 4.1.16 AI planning
+- 4.1.17 Explainable AI
+- 4.1.18 Responsible AI
+    - 4.1.18.1 Risk management
+        - 4.1.18.1.1 Context mapping
+            - 4.1.18.1.1.1 Impact characterization
+                - 4.1.18.1.1.1.1 Affected stakeholders
+                - 4.1.18.1.1.1.2 Deployment setting
+                - 4.1.18.1.1.1.3 Intended use
+
+### 4.2 Machine Learning → 4.9
+- 4.2.1 Supervised learning
+    - 4.2.1.1 linear regression
+    - 4.2.1.2 logistic regression
+    - 4.2.1.3 decision tree
+    - 4.2.1.4 random forest
+    - 4.2.1.5 gradient boosting
+    - 4.2.1.6 support vector machine
+    - 4.2.1.7 Classification
+        - 4.2.1.7.1 Model evaluation
+            - 4.2.1.7.1.1 Threshold-dependent metrics
+                - 4.2.1.7.1.1.1 Precision
+                - 4.2.1.7.1.1.2 Recall
+                - 4.2.1.7.1.1.3 False-positive rate
+- 4.2.2 Unsupervised learning
+    - 4.2.2.1 k-means
+    - 4.2.2.2 hierarchical clustering
+    - 4.2.2.3 DBSCAN
+    - 4.2.2.4 Gaussian mixture
+    - 4.2.2.5 PCA
+    - 4.2.2.6 UMAP
+- 4.2.3 Reinforcement learning
+    - 4.2.3.1 Markov decision process
+    - 4.2.3.2 policy
+    - 4.2.3.3 reward
+    - 4.2.3.4 value function
+    - 4.2.3.5 Q-learning
+    - 4.2.3.6 policy gradient
+- 4.2.4 Model evaluation
+    - 4.2.4.1 train/validation/test split
+    - 4.2.4.2 cross-validation
+    - 4.2.4.3 ROC AUC
+    - 4.2.4.4 precision
+    - 4.2.4.5 recall
+    - 4.2.4.6 calibration
+    - 4.2.4.7 drift
+- 4.2.5 Semi-supervised learning
+- 4.2.6 Self-supervised learning
+- 4.2.7 Transfer learning
+- 4.2.8 Ensemble learning
+- 4.2.9 Federated learning
+- 4.2.10 Online learning
+- 4.2.11 Automated machine learning (AutoML)
+- 4.2.12 Model training
+- 4.2.13 Model optimization
+- 4.2.14 Machine Learning Operations (MLOps)
+
+### 4.3 Deep Learning
+- 4.3.1 Neural network architectures
+    - 4.3.1.1 multilayer perceptron
+    - 4.3.1.2 convolutional neural network
+    - 4.3.1.3 recurrent network
+    - 4.3.1.4 Transformer
+    - 4.3.1.5 graph neural network
+- 4.3.2 Optimization and training
+    - 4.3.2.1 loss function
+    - 4.3.2.2 backpropagation
+    - 4.3.2.3 SGD
+    - 4.3.2.4 Adam
+    - 4.3.2.5 learning rate schedule
+    - 4.3.2.6 gradient clipping
+- 4.3.3 Network operations
+    - 4.3.3.1 convolution
+    - 4.3.3.2 pooling
+    - 4.3.3.3 normalization
+    - 4.3.3.4 attention
+    - 4.3.3.5 residual connection
+    - 4.3.3.6 dropout
+- 4.3.4 Frameworks
+    - 4.3.4.1 PyTorch
+    - 4.3.4.2 TensorFlow
+    - 4.3.4.3 Keras
+    - 4.3.4.4 JAX
+    - 4.3.4.5 ONNX
+- 4.3.5 Artificial neural networks
+- 4.3.6 Convolutional neural networks
+- 4.3.7 Recurrent neural networks
+- 4.3.8 Long short-term memory networks
+- 4.3.9 Graph neural networks
+- 4.3.10 Transformer architectures
+- 4.3.11 Autoencoders
+- 4.3.12 Generative adversarial networks
+- 4.3.13 Diffusion models
+- 4.3.14 Distributed model training
+- 4.3.15 Neural network optimization
+    - 4.3.15.1 Training controls
+        - 4.3.15.1.1 Regularization
+            - 4.3.15.1.1.1 Generalization controls
+                - 4.3.15.1.1.1.1 Weight decay
+                - 4.3.15.1.1.1.2 Dropout
+                - 4.3.15.1.1.1.3 Early stopping
+
+### 4.4 Generative Artificial Intelligence → 4.5, 4.8
+- 4.4.1 Model families
+    - 4.4.1.1 Language models
+        - 4.4.1.1.1 encoder-only
+        - 4.4.1.1.2 decoder-only
+        - 4.4.1.1.3 encoder–decoder
+    - 4.4.1.2 Generative image and media models
+        - 4.4.1.2.1 diffusion
+        - 4.4.1.2.2 autoregressive
+        - 4.4.1.2.3 GAN
+        - 4.4.1.2.4 VAE
+- 4.4.2 Language model internals
+    - 4.4.2.1 Transformer decoder
+        - 4.4.2.1.1 embeddings
+        - 4.4.2.1.2 rotary position encoding
+        - 4.4.2.1.3 multi-head attention
+        - 4.4.2.1.4 key-value cache
+        - 4.4.2.1.5 feedforward layer
+        - 4.4.2.1.6 normalization
+        - 4.4.2.1.7 output projection
+    - 4.4.2.2 Decoding
+        - 4.4.2.2.1 greedy decoding
+        - 4.4.2.2.2 beam search
+        - 4.4.2.2.3 top-k sampling
+        - 4.4.2.2.4 nucleus sampling
+        - 4.4.2.2.5 temperature
+- 4.4.3 Grounding and adaptation
+    - 4.4.3.1 retrieval-augmented generation
+    - 4.4.3.2 chunking
+    - 4.4.3.3 vector retrieval
+    - 4.4.3.4 reranking
+    - 4.4.3.5 instruction tuning
+    - 4.4.3.6 LoRA
+    - 4.4.3.7 preference optimization
+- 4.4.4 Inference systems
+    - 4.4.4.1 model serving
+    - 4.4.4.2 quantization
+    - 4.4.4.3 continuous batching
+    - 4.4.4.4 speculative decoding
+    - 4.4.4.5 throughput
+    - 4.4.4.6 time to first token
+- 4.4.5 AI assurance
+    - 4.4.5.1 hallucination evaluation
+    - 4.4.5.2 data provenance
+    - 4.4.5.3 human oversight
+    - 4.4.5.4 output safety
+    - 4.4.5.5 model cards
+- 4.4.6 Generative models
+    - 4.4.6.1 Text
+    - 4.4.6.2 Images
+    - 4.4.6.3 Audio
+- 4.4.7 Retrieval-augmented generation
+- 4.4.8 Model evaluation
+- 4.4.9 Foundation models
+- 4.4.10 Large language models (LLMs)
+- 4.4.11 Small language models (SLMs)
+- 4.4.12 Large vision models
+- 4.4.13 Multimodal models
+- 4.4.14 Text generation
+- 4.4.15 Image generation
+- 4.4.16 Audio generation
+- 4.4.17 Video generation
+- 4.4.18 Code generation
+- 4.4.19 Prompt engineering
+- 4.4.20 Context engineering
+- 4.4.21 Model fine-tuning
+- 4.4.22 Retrieval-augmented generation (RAG)
+    - 4.4.22.1 Evidence retrieval
+        - 4.4.22.1.1 Evidence grounding
+            - 4.4.22.1.1.1 Answer evaluation
+                - 4.4.22.1.1.1.1 Retrieval relevance
+                - 4.4.22.1.1.1.2 Citation support
+                - 4.4.22.1.1.1.3 Abstention
+- 4.4.23 Embeddings
+- 4.4.24 Agentic AI
+- 4.4.25 AI agents
+- 4.4.26 Multi-agent systems
+- 4.4.27 AI orchestration
+- 4.4.28 LLMOps
+
+### 4.5 Natural Language Processing → 4.4
+- 4.5.1 Text processing
+    - 4.5.1.1 segmentation
+    - 4.5.1.2 tokenization
+    - 4.5.1.3 subword vocabulary
+    - 4.5.1.4 stemming
+    - 4.5.1.5 lemmatization
+- 4.5.2 Linguistic representations
+    - 4.5.2.1 syntax tree
+    - 4.5.2.2 dependency parse
+    - 4.5.2.3 named entity
+    - 4.5.2.4 coreference
+    - 4.5.2.5 semantic role
+- 4.5.3 Language tasks
+    - 4.5.3.1 classification
+    - 4.5.3.2 summarization
+    - 4.5.3.3 question answering
+    - 4.5.3.4 translation
+    - 4.5.3.5 information extraction
+    - 4.5.3.6 sentiment analysis
+- 4.5.4 Speech and language
+    - 4.5.4.1 acoustic feature
+    - 4.5.4.2 automatic speech recognition
+    - 4.5.4.3 speaker diarization
+    - 4.5.4.4 text-to-speech
+    - 4.5.4.5 phoneme
+- 4.5.5 Natural language understanding
+- 4.5.6 Natural language generation
+- 4.5.7 Language modeling
+- 4.5.8 Sentiment analysis
+- 4.5.9 Text classification
+- 4.5.10 Named entity recognition
+    - 4.5.10.1 Information extraction tasks
+        - 4.5.10.1.1 Entity spans
+            - 4.5.10.1.1.1 Span-level evaluation
+                - 4.5.10.1.1.1.1 Entity boundaries
+                - 4.5.10.1.1.1.2 Type labels
+                - 4.5.10.1.1.1.3 Exact-match scoring
+- 4.5.11 Information extraction
+- 4.5.12 Machine translation
+- 4.5.13 Question answering
+- 4.5.14 Text summarization
+- 4.5.15 Speech recognition
+- 4.5.16 Speech synthesis
+- 4.5.17 Conversational AI
+- 4.5.18 Chatbots
+
+### 4.6 Computer Vision
+- 4.6.1 Image processing
+    - 4.6.1.1 convolution kernel
+    - 4.6.1.2 histogram
+    - 4.6.1.3 color space
+    - 4.6.1.4 morphology
+    - 4.6.1.5 Fourier transform
+- 4.6.2 Visual recognition
+    - 4.6.2.1 classification
+    - 4.6.2.2 object detection
+    - 4.6.2.3 semantic segmentation
+    - 4.6.2.4 instance segmentation
+    - 4.6.2.5 tracking
+- 4.6.3 Geometry and reconstruction
+    - 4.6.3.1 camera calibration
+    - 4.6.3.2 epipolar geometry
+    - 4.6.3.3 optical flow
+    - 4.6.3.4 stereo disparity
+    - 4.6.3.5 structure from motion
+- 4.6.4 Vision evaluation
+    - 4.6.4.1 intersection over union
+    - 4.6.4.2 mean average precision
+    - 4.6.4.3 Dice score
+    - 4.6.4.4 pixel accuracy
+- 4.6.5 Image classification
+- 4.6.6 Object detection
+    - 4.6.6.1 Bounding-box prediction
+        - 4.6.6.1.1 Detector evaluation
+            - 4.6.6.1.1.1 Localization quality
+                - 4.6.6.1.1.1.1 Intersection over union
+                - 4.6.6.1.1.1.2 Precision-recall curve
+                - 4.6.6.1.1.1.3 Average precision
+- 4.6.7 Image segmentation
+- 4.6.8 Optical character recognition (OCR)
+- 4.6.9 Facial recognition
+- 4.6.10 Pattern recognition
+- 4.6.11 Video analytics
+- 4.6.12 Motion detection
+- 4.6.13 Image reconstruction
+- 4.6.14 Medical image analysis
+- 4.6.15 Machine vision
+- 4.6.16 Autonomous vision systems
+
+### 4.7 Robotics and Autonomous Systems → 12.1, 12.4
+- 4.7.1 Robotics architectures
+    - 4.7.1.1 sensing
+    - 4.7.1.2 planning
+    - 4.7.1.3 estimation
+    - 4.7.1.4 actuation
+    - 4.7.1.5 supervisory control
+- 4.7.2 Localization and mapping
+    - 4.7.2.1 odometry
+    - 4.7.2.2 Kalman filtering
+    - 4.7.2.3 particle filtering
+    - 4.7.2.4 SLAM
+    - 4.7.2.5 occupancy grid
+- 4.7.3 Robot kinematics and dynamics
+    - 4.7.3.1 forward kinematics
+    - 4.7.3.2 inverse kinematics
+    - 4.7.3.3 Jacobian
+    - 4.7.3.4 rigid body
+    - 4.7.3.5 torque
+- 4.7.4 Robotics software
+    - 4.7.4.1 ROS 2
+    - 4.7.4.2 DDS middleware
+    - 4.7.4.3 URDF
+    - 4.7.4.4 RViz
+    - 4.7.4.5 Gazebo
+- 4.7.5 Industrial and service robotics
+    - 4.7.5.1 collaborative robot
+    - 4.7.5.2 mobile robot
+    - 4.7.5.3 manipulator
+    - 4.7.5.4 human–robot interface
+    - 4.7.5.5 safety interlock
+- 4.7.6 Industrial robotics
+- 4.7.7 Service robotics
+- 4.7.8 Autonomous vehicles
+- 4.7.9 Robotic perception
+- 4.7.10 Robot localization
+- 4.7.11 Motion planning
+- 4.7.12 Robot control systems
+    - 4.7.12.1 Motion and control
+        - 4.7.12.1.1 Feedback control
+            - 4.7.12.1.1.1 Trajectory tracking
+                - 4.7.12.1.1.1.1 Tracking error
+                - 4.7.12.1.1.1.2 Actuator limits
+                - 4.7.12.1.1.1.3 Stability margins
+- 4.7.13 Human-robot interaction
+- 4.7.14 Autonomous navigation
+- 4.7.15 Swarm robotics
+- 4.7.16 Unmanned aerial systems
+- 4.7.17 Autonomous decision-making
+
+### 4.8 Responsible AI and AI Governance → 4.1, 4.4, 8.8, 16.2
+- 4.8.1 AI governance
+    - 4.8.1.1 system inventory
+    - 4.8.1.2 intended use
+    - 4.8.1.3 model risk classification
+    - 4.8.1.4 accountability
+    - 4.8.1.5 human oversight
+- 4.8.2 Validation
+    - 4.8.2.1 dataset shift
+    - 4.8.2.2 fairness metric
+    - 4.8.2.3 robustness
+    - 4.8.2.4 evaluation protocol
+    - 4.8.2.5 model monitoring
+- 4.8.3 Standards and frameworks
+    - 4.8.3.1 NIST AI RMF
+    - 4.8.3.2 ISO/IEC 42001
+    - 4.8.3.3 algorithmic impact assessment
+
+### 4.9 Machine Learning Operations → 4.2
+- 4.9.1 ML pipeline
+    - 4.9.1.1 feature engineering
+    - 4.9.1.2 feature store
+    - 4.9.1.3 dataset version
+    - 4.9.1.4 training job
+    - 4.9.1.5 experiment tracking
+    - 4.9.1.6 model registry
+- 4.9.2 Deployment controls
+    - 4.9.2.1 shadow evaluation
+    - 4.9.2.2 champion–challenger
+    - 4.9.2.3 rollback
+    - 4.9.2.4 drift alert
+- 4.9.3 Platforms
+    - 4.9.3.1 MLflow
+    - 4.9.3.2 Kubeflow
+    - 4.9.3.3 Ray Serve
+    - 4.9.3.4 NVIDIA Triton Inference Server
+
+## 5 IT Infrastructure and Computing Environments
+
+### 5.1 Computer Hardware → 1.9, 5.10
+- 5.1.1 Processor modules
+    - 5.1.1.1 CPU socket
+    - 5.1.1.2 GPU
+    - 5.1.1.3 integrated graphics
+    - 5.1.1.4 accelerator
+    - 5.1.1.5 chipset
+- 5.1.2 Memory modules
+    - 5.1.2.1 DIMM
+    - 5.1.2.2 SO-DIMM
+    - 5.1.2.3 DDR SDRAM
+    - 5.1.2.4 ECC DIMM
+    - 5.1.2.5 persistent memory
+- 5.1.3 Expansion and peripherals
+    - 5.1.3.1 PCI Express
+    - 5.1.3.2 USB
+    - 5.1.3.3 Thunderbolt
+    - 5.1.3.4 NVMe
+    - 5.1.3.5 SATA
+    - 5.1.3.6 display controller
+    - 5.1.3.7 network adapter
+- 5.1.4 Firmware
+    - 5.1.4.1 UEFI
+    - 5.1.4.2 ACPI tables
+    - 5.1.4.3 device firmware
+    - 5.1.4.4 firmware capsule
+    - 5.1.4.5 boot manager
+- 5.1.5 Desktop computers
+- 5.1.6 Workstations
+- 5.1.7 Servers
+- 5.1.8 Mainframes
+- 5.1.9 Processors
+- 5.1.10 Graphics processing units
+- 5.1.11 AI accelerators
+- 5.1.12 Memory
+    - 5.1.12.1 Memory reliability
+        - 5.1.12.1.1 Error detection and correction
+            - 5.1.12.1.1.1 Operational handling
+                - 5.1.12.1.1.1.1 Single-bit correction
+                - 5.1.12.1.1.1.2 Error reporting
+                - 5.1.12.1.1.1.3 Memory scrubbing
+- 5.1.13 Storage devices
+- 5.1.14 Motherboards
+- 5.1.15 Peripheral devices
+- 5.1.16 Hardware diagnostics
+- 5.1.17 Hardware maintenance
+
+### 5.2 Operating Systems → 5.3
+- 5.2.1 Kernel subsystems
+    - 5.2.1.1 Process and thread management
+        - 5.2.1.1.1 task control block
+        - 5.2.1.1.2 scheduler
+        - 5.2.1.1.3 context switch
+        - 5.2.1.1.4 priority
+        - 5.2.1.1.5 time slice
+    - 5.2.1.2 Virtual memory
+        - 5.2.1.2.1 page table
+        - 5.2.1.2.2 translation lookaside buffer
+        - 5.2.1.2.3 page fault
+        - 5.2.1.2.4 copy-on-write
+        - 5.2.1.2.5 memory mapping
+    - 5.2.1.3 Input and output
+        - 5.2.1.3.1 system call
+        - 5.2.1.3.2 interrupt
+        - 5.2.1.3.3 device driver
+        - 5.2.1.3.4 DMA mapping
+        - 5.2.1.3.5 asynchronous I/O
+- 5.2.2 Operating system families
+    - 5.2.2.1 GNU/Linux
+    - 5.2.2.2 Windows
+    - 5.2.2.3 macOS
+    - 5.2.2.4 FreeBSD
+    - 5.2.2.5 OpenBSD
+    - 5.2.2.6 Solaris
+    - 5.2.2.7 z/OS
+    - 5.2.2.8 Linux
+- 5.2.3 Shells
+    - 5.2.3.1 Bash
+    - 5.2.3.2 PowerShell
+- 5.2.4 Windows
+- 5.2.5 Windows Server
+- 5.2.6 Linux
+- 5.2.7 UNIX
+- 5.2.8 macOS
+- 5.2.9 Mobile operating systems
+- 5.2.10 Real-time operating systems (RTOS)
+- 5.2.11 Embedded operating systems
+- 5.2.12 Process management
+- 5.2.13 Memory management
+    - 5.2.13.1 Virtual memory
+        - 5.2.13.1.1 Address translation
+            - 5.2.13.1.1.1 Page tables
+                - 5.2.13.1.1.1.1 Page faults
+                - 5.2.13.1.1.1.2 TLB behavior
+                - 5.2.13.1.1.1.3 Protection bits
+- 5.2.14 File systems
+- 5.2.15 Device management
+- 5.2.16 Kernel architecture
+- 5.2.17 System services
+- 5.2.18 Operating system security
+
+### 5.3 System Administration → 5.2
+- 5.3.1 Host administration
+    - 5.3.1.1 user
+    - 5.3.1.2 group
+    - 5.3.1.3 permissions
+    - 5.3.1.4 daemon
+    - 5.3.1.5 service dependency
+    - 5.3.1.6 scheduled job
+- 5.3.2 Linux administration
+    - 5.3.2.1 systemd unit
+    - 5.3.2.2 journal
+    - 5.3.2.3 package repository
+    - 5.3.2.4 mount table
+    - 5.3.2.5 cgroups
+- 5.3.3 Windows administration
+    - 5.3.3.1 registry
+    - 5.3.3.2 Group Policy
+    - 5.3.3.3 Windows service
+    - 5.3.3.4 event log
+    - 5.3.3.5 WinRM
+- 5.3.4 Configuration lifecycle
+    - 5.3.4.1 baseline
+    - 5.3.4.2 patch cycle
+    - 5.3.4.3 configuration drift
+    - 5.3.4.4 rollback
+- 5.3.5 Server administration
+- 5.3.6 User administration
+- 5.3.7 Directory services
+- 5.3.8 System configuration
+    - 5.3.8.1 Configuration management
+        - 5.3.8.1.1 Desired state
+            - 5.3.8.1.1.1 Drift control
+                - 5.3.8.1.1.1.1 Change baselines
+                - 5.3.8.1.1.1.2 Configuration audit
+                - 5.3.8.1.1.1.3 Rollback state
+- 5.3.9 Package management
+- 5.3.10 Patch management
+- 5.3.11 Process management
+- 5.3.12 Resource monitoring
+- 5.3.13 System logging
+- 5.3.14 Task scheduling
+- 5.3.15 System troubleshooting
+- 5.3.16 Configuration automation
+
+### 5.4 IT Infrastructure Management → 11.3
+- 5.4.1 Infrastructure inventory
+    - 5.4.1.1 asset identifier
+    - 5.4.1.2 owner
+    - 5.4.1.3 dependency graph
+    - 5.4.1.4 topology map
+- 5.4.2 Configuration control
+    - 5.4.2.1 desired state
+    - 5.4.2.2 version baseline
+    - 5.4.2.3 capacity forecast
+    - 5.4.2.4 exception register
+- 5.4.3 Provisioning workflows
+    - 5.4.3.1 capacity request
+    - 5.4.3.2 image catalog
+    - 5.4.3.3 lifecycle state
+    - 5.4.3.4 resource reservation
+- 5.4.4 Enterprise infrastructure
+- 5.4.5 Server infrastructure
+- 5.4.6 Network infrastructure
+- 5.4.7 Storage infrastructure
+- 5.4.8 Computing infrastructure
+- 5.4.9 Infrastructure architecture
+- 5.4.10 Infrastructure provisioning
+- 5.4.11 Capacity planning
+    - 5.4.11.1 Capacity management
+        - 5.4.11.1.1 Resource forecasting
+            - 5.4.11.1.1.1 Saturation analysis
+                - 5.4.11.1.1.1.1 Demand baselines
+                - 5.4.11.1.1.1.2 Headroom
+                - 5.4.11.1.1.1.3 Capacity triggers
+- 5.4.12 Infrastructure monitoring
+- 5.4.13 Infrastructure optimization
+- 5.4.14 Infrastructure modernization
+- 5.4.15 Hardware lifecycle management
+
+### 5.5 Data Center Technologies → 14.6
+- 5.5.1 Power systems
+    - 5.5.1.1 utility feed
+    - 5.5.1.2 UPS
+    - 5.5.1.3 PDU
+    - 5.5.1.4 generator
+    - 5.5.1.5 automatic transfer switch
+- 5.5.2 Cooling systems
+    - 5.5.2.1 CRAC
+    - 5.5.2.2 CRAH
+    - 5.5.2.3 hot aisle containment
+    - 5.5.2.4 cold aisle containment
+    - 5.5.2.5 liquid cooling
+- 5.5.3 Facility telemetry
+    - 5.5.3.1 temperature sensor
+    - 5.5.3.2 humidity sensor
+    - 5.5.3.3 leak detector
+    - 5.5.3.4 branch circuit metering
+    - 5.5.3.5 PUE
+- 5.5.4 Data center architecture
+- 5.5.5 Server racks
+- 5.5.6 Blade servers
+- 5.5.7 Power management
+    - 5.5.7.1 Power distribution
+        - 5.5.7.1.1 Resilience design
+            - 5.5.7.1.1.1 Power path redundancy
+                - 5.5.7.1.1.1.1 Dual feeds
+                - 5.5.7.1.1.1.2 Uninterruptible power
+                - 5.5.7.1.1.1.3 Maintenance bypass
+- 5.5.8 Data center networking
+- 5.5.9 Physical security
+- 5.5.10 Colocation
+- 5.5.11 Data center automation
+- 5.5.12 Data center monitoring
+- 5.5.13 High-availability infrastructure
+- 5.5.14 Data center infrastructure management
+
+### 5.6 Storage Technologies → 11.7
+- 5.6.1 Block storage
+    - 5.6.1.1 LUN
+    - 5.6.1.2 volume
+    - 5.6.1.3 iSCSI
+    - 5.6.1.4 Fibre Channel
+    - 5.6.1.5 NVMe over Fabrics
+- 5.6.2 File storage
+    - 5.6.2.1 inode
+    - 5.6.2.2 directory entry
+    - 5.6.2.3 journal
+    - 5.6.2.4 NFS
+    - 5.6.2.5 SMB
+    - 5.6.2.6 POSIX ACL
+- 5.6.3 Object storage
+    - 5.6.3.1 bucket
+    - 5.6.3.2 object key
+    - 5.6.3.3 version
+    - 5.6.3.4 multipart upload
+    - 5.6.3.5 lifecycle rule
+    - 5.6.3.6 Object organization
+        - 5.6.3.6.1 Object integrity
+            - 5.6.3.6.1.1 Integrity and retention controls
+                - 5.6.3.6.1.1.1 Checksums
+                - 5.6.3.6.1.1.2 Versioning
+                - 5.6.3.6.1.1.3 Object retention
+- 5.6.4 Storage reliability
+    - 5.6.4.1 RAID 0
+    - 5.6.4.2 RAID 1
+    - 5.6.4.3 RAID 5
+    - 5.6.4.4 RAID 6
+    - 5.6.4.5 RAID 10
+    - 5.6.4.6 erasure coding
+    - 5.6.4.7 snapshot
+    - 5.6.4.8 replication
+- 5.6.5 Direct-attached storage (DAS)
+- 5.6.6 Network-attached storage (NAS)
+- 5.6.7 Storage area networks (SAN)
+- 5.6.8 Distributed storage
+- 5.6.9 Software-defined storage
+- 5.6.10 RAID
+- 5.6.11 Storage virtualization
+- 5.6.12 Storage replication
+- 5.6.13 Backup storage
+- 5.6.14 Archival storage
+- 5.6.15 Storage lifecycle management
+
+### 5.7 Virtualization → 5.8
+- 5.7.1 Hypervisors
+    - 5.7.1.1 KVM
+    - 5.7.1.2 Hyper-V
+    - 5.7.1.3 VMware ESXi
+    - 5.7.1.4 Xen
+- 5.7.2 Guest subsystems
+    - 5.7.2.1 vCPU
+    - 5.7.2.2 virtual disk
+    - 5.7.2.3 virtual NIC
+    - 5.7.2.4 guest agent
+    - 5.7.2.5 virtio
+- 5.7.3 Virtualization mechanisms
+    - 5.7.3.1 hardware-assisted translation
+    - 5.7.3.2 IOMMU
+    - 5.7.3.3 device passthrough
+    - 5.7.3.4 live migration
+    - 5.7.3.5 ballooning
+- 5.7.4 Server virtualization
+- 5.7.5 Desktop virtualization
+- 5.7.6 Application virtualization
+- 5.7.7 Network virtualization
+- 5.7.8 Storage virtualization
+- 5.7.9 Virtual machines
+    - 5.7.9.1 Hypervisor resource management
+        - 5.7.9.1.1 Compute allocation
+            - 5.7.9.1.1.1 Resource contention
+                - 5.7.9.1.1.1.1 CPU scheduling
+                - 5.7.9.1.1.1.2 Memory overcommit
+                - 5.7.9.1.1.1.3 I/O isolation
+- 5.7.10 Virtual desktop infrastructure (VDI)
+- 5.7.11 Hardware virtualization
+- 5.7.12 Virtual networking
+- 5.7.13 Virtual machine management
+
+### 5.8 Containerization and Orchestration → 5.7
+- 5.8.1 Container runtime
+    - 5.8.1.1 OCI image index
+    - 5.8.1.2 image manifest
+    - 5.8.1.3 image layer
+    - 5.8.1.4 containerd
+    - 5.8.1.5 CRI-O
+    - 5.8.1.6 runc
+- 5.8.2 Container isolation
+    - 5.8.2.1 mount namespace
+    - 5.8.2.2 PID namespace
+    - 5.8.2.3 network namespace
+    - 5.8.2.4 user namespace
+    - 5.8.2.5 cgroup
+- 5.8.3 Kubernetes
+    - 5.8.3.1 Control plane
+        - 5.8.3.1.1 API server
+            - 5.8.3.1.1.1 authentication
+            - 5.8.3.1.1.2 authorization
+            - 5.8.3.1.1.3 admission
+            - 5.8.3.1.1.4 validation
+            - 5.8.3.1.1.5 watch
+        - 5.8.3.1.2 controller manager
+        - 5.8.3.1.3 scheduler
+        - 5.8.3.1.4 etcd
+            - 5.8.3.1.4.1 key space
+            - 5.8.3.1.4.2 revision
+            - 5.8.3.1.4.3 lease
+            - 5.8.3.1.4.4 watch
+            - 5.8.3.1.4.5 snapshot
+    - 5.8.3.2 Node components
+        - 5.8.3.2.1 kubelet
+        - 5.8.3.2.2 container runtime interface
+        - 5.8.3.2.3 container network interface
+        - 5.8.3.2.4 kube-proxy
+    - 5.8.3.3 Workload objects
+        - 5.8.3.3.1 Pod
+            - 5.8.3.3.1.1 container spec
+            - 5.8.3.3.1.2 init container
+            - 5.8.3.3.1.3 volume
+            - 5.8.3.3.1.4 readiness probe
+            - 5.8.3.3.1.5 liveness probe
+            - 5.8.3.3.1.6 startup probe
+        - 5.8.3.3.2 Deployment
+        - 5.8.3.3.3 ReplicaSet
+        - 5.8.3.3.4 StatefulSet
+        - 5.8.3.3.5 DaemonSet
+        - 5.8.3.3.6 Job
+        - 5.8.3.3.7 CronJob
+    - 5.8.3.4 Service and state
+        - 5.8.3.4.1 Service
+        - 5.8.3.4.2 Ingress
+        - 5.8.3.4.3 Gateway API
+        - 5.8.3.4.4 ConfigMap
+        - 5.8.3.4.5 Secret
+        - 5.8.3.4.6 PersistentVolume
+        - 5.8.3.4.7 PersistentVolumeClaim
+- 5.8.4 Container tools
+    - 5.8.4.1 Docker
+    - 5.8.4.2 Podman
+- 5.8.5 Orchestration
+    - 5.8.5.1 Kubernetes → 5.8.3
+    - 5.8.5.2 Helm
+- 5.8.6 Container architecture
+- 5.8.7 Container runtimes
+- 5.8.8 Container images
+- 5.8.9 Container registries
+- 5.8.10 Container networking
+- 5.8.11 Container storage
+- 5.8.12 Container orchestration
+    - 5.8.12.1 Workload controllers
+        - 5.8.12.1.1 Deployments
+            - 5.8.12.1.1.1 Rolling updates
+                - 5.8.12.1.1.1.1 Readiness probes
+                - 5.8.12.1.1.1.2 Maximum unavailable
+                - 5.8.12.1.1.1.3 Maximum surge
+                - 5.8.12.1.1.1.4 Rolling-update controls
+                    - 5.8.12.1.1.1.4.1 Maximum unavailable Pods
+                    - 5.8.12.1.1.1.4.2 Maximum surge Pods
+                        - 5.8.12.1.1.1.4.2.1 Absolute and percentage settings
+                        - 5.8.12.1.1.1.4.2.2 Rounding distinction
+                - 5.8.12.1.1.1.5 Rollout state
+                    - 5.8.12.1.1.1.5.1 Minimum readiness duration
+                    - 5.8.12.1.1.1.5.2 Progress deadline
+                        - 5.8.12.1.1.1.5.2.1 ProgressDeadlineExceeded condition
+- 5.8.13 Cluster management
+- 5.8.14 Service discovery
+- 5.8.15 Container scheduling
+- 5.8.16 Container scaling
+- 5.8.17 Container security
+- 5.8.18 Service mesh
+
+### 5.9 Distributed and High-Performance Computing → 14.7, 14.8
+- 5.9.1 Distributed systems
+    - 5.9.1.1 consensus
+    - 5.9.1.2 quorum
+    - 5.9.1.3 leader election
+    - 5.9.1.4 vector clock
+    - 5.9.1.5 idempotency
+    - 5.9.1.6 replication lag
+- 5.9.2 Parallel models
+    - 5.9.2.1 SIMD
+    - 5.9.2.2 shared memory
+    - 5.9.2.3 distributed memory
+    - 5.9.2.4 message passing
+    - 5.9.2.5 GPU kernels
+- 5.9.3 HPC toolchains
+    - 5.9.3.1 MPI
+    - 5.9.3.2 OpenMP
+    - 5.9.3.3 CUDA
+    - 5.9.3.4 ROCm
+    - 5.9.3.5 Slurm
+    - 5.9.3.6 SIMD intrinsics
+- 5.9.4 Performance metrics
+    - 5.9.4.1 latency
+    - 5.9.4.2 bandwidth
+    - 5.9.4.3 speedup
+    - 5.9.4.4 efficiency
+    - 5.9.4.5 strong scaling
+    - 5.9.4.6 weak scaling
+- 5.9.5 Cluster computing
+- 5.9.6 Grid computing
+- 5.9.7 High-performance computing (HPC)
+- 5.9.8 Parallel computing
+- 5.9.9 Supercomputing
+- 5.9.10 GPU computing
+- 5.9.11 Accelerated computing
+- 5.9.12 Distributed synchronization
+- 5.9.13 Distributed consensus
+    - 5.9.13.1 Coordination
+        - 5.9.13.1.1 Consensus protocols
+            - 5.9.13.1.1.1 Replicated state machines
+                - 5.9.13.1.1.1.1 Log replication
+                - 5.9.13.1.1.1.2 Leader election
+                - 5.9.13.1.1.1.3 Quorum
+- 5.9.14 Fault-tolerant computing
+- 5.9.15 Distributed scheduling
+- 5.9.16 Workload distribution
+
+### 5.10 Mainframes and Legacy Systems → 5.1
+- 5.10.1 Legacy platforms
+    - 5.10.1.1 IBM z/OS
+    - 5.10.1.2 IBM i
+    - 5.10.1.3 OpenVMS
+    - 5.10.1.4 VAX
+    - 5.10.1.5 System/360 architecture
+- 5.10.2 Mainframe subsystems
+    - 5.10.2.1 JCL
+    - 5.10.2.2 JES
+    - 5.10.2.3 CICS
+    - 5.10.2.4 IMS
+    - 5.10.2.5 VSAM
+    - 5.10.2.6 RACF
+- 5.10.3 Modernization approaches
+    - 5.10.3.1 emulation
+    - 5.10.3.2 rehosting
+    - 5.10.3.3 replatforming
+    - 5.10.3.4 refactoring
+    - 5.10.3.5 strangler pattern
+
+## 6 Networking and Telecommunications
+
+### 6.1 Computer Networking → 6.5
+- 6.1.1 Link layer
+    - 6.1.1.1 Ethernet
+        - 6.1.1.1.1 preamble
+        - 6.1.1.1.2 frame check sequence
+        - 6.1.1.1.3 MAC address
+        - 6.1.1.1.4 EtherType
+        - 6.1.1.1.5 VLAN tag
+    - 6.1.1.2 Switching
+        - 6.1.1.2.1 forwarding table
+        - 6.1.1.2.2 spanning tree
+        - 6.1.1.2.3 link aggregation
+        - 6.1.1.2.4 VLAN trunk
+- 6.1.2 Network layer
+    - 6.1.2.1 IPv4
+        - 6.1.2.1.1 version
+        - 6.1.2.1.2 header length
+        - 6.1.2.1.3 total length
+        - 6.1.2.1.4 identification
+        - 6.1.2.1.5 flags
+        - 6.1.2.1.6 fragment offset
+        - 6.1.2.1.7 TTL
+        - 6.1.2.1.8 protocol field
+        - 6.1.2.1.9 checksum
+        - 6.1.2.1.10 source address
+        - 6.1.2.1.11 destination address
+    - 6.1.2.2 IPv6
+        - 6.1.2.2.1 traffic class
+        - 6.1.2.2.2 flow label
+        - 6.1.2.2.3 payload length
+        - 6.1.2.2.4 next header
+        - 6.1.2.2.5 hop limit
+        - 6.1.2.2.6 extension header
+    - 6.1.2.3 CIDR
+    - 6.1.2.4 fragmentation
+    - 6.1.2.5 NAT
+    - 6.1.2.6 ICMP
+    - 6.1.2.7 neighbor discovery
+- 6.1.3 Routing
+    - 6.1.3.1 BGP
+        - 6.1.3.1.1 autonomous system number
+        - 6.1.3.1.2 AS_PATH
+        - 6.1.3.1.3 NEXT_HOP
+        - 6.1.3.1.4 LOCAL_PREF
+        - 6.1.3.1.5 MED
+        - 6.1.3.1.6 route reflector
+    - 6.1.3.2 OSPF
+    - 6.1.3.3 IS-IS
+    - 6.1.3.4 route advertisement
+    - 6.1.3.5 routing information base
+    - 6.1.3.6 forwarding information base
+    - 6.1.3.7 Interdomain routing
+        - 6.1.3.7.1 Route selection
+            - 6.1.3.7.1.1 Routing policy
+                - 6.1.3.7.1.1.1 Local preference
+                - 6.1.3.7.1.1.2 AS path
+                - 6.1.3.7.1.1.3 Route filtering
+- 6.1.4 Network architecture
+- 6.1.5 Network topologies
+- 6.1.6 OSI model
+- 6.1.7 TCP/IP model
+- 6.1.8 IP addressing
+- 6.1.9 Subnetting
+- 6.1.10 Switching
+- 6.1.11 Local area networks (LAN)
+- 6.1.12 Wide area networks (WAN)
+- 6.1.13 Metropolitan area networks (MAN)
+- 6.1.14 Personal area networks (PAN)
+- 6.1.15 Wireless networks
+- 6.1.16 Virtual private networks (VPN)
+- 6.1.17 Software-defined networking (SDN)
+- 6.1.18 Network functions virtualization (NFV)
+- 6.1.19 Network administration
+- 6.1.20 Network monitoring
+- 6.1.21 Network troubleshooting
+
+### 6.2 Telecommunications → 6.5
+- 6.2.1 Cellular systems
+    - 6.2.1.1 GSM
+    - 6.2.1.2 UMTS
+    - 6.2.1.3 LTE
+    - 6.2.1.4 5G NR
+    - 6.2.1.5 radio access network
+    - 6.2.1.6 core network
+    - 6.2.1.7 SIM/eSIM
+- 6.2.2 Radio transmission
+    - 6.2.2.1 carrier
+    - 6.2.2.2 channel width
+    - 6.2.2.3 OFDM
+    - 6.2.2.4 MIMO
+    - 6.2.2.5 modulation
+    - 6.2.2.6 coding rate
+- 6.2.3 Access networks
+    - 6.2.3.1 DSL
+    - 6.2.3.2 DOCSIS
+    - 6.2.3.3 passive optical network
+    - 6.2.3.4 fixed wireless
+    - 6.2.3.5 satellite access
+- 6.2.4 Voice communications
+- 6.2.5 Data communications
+- 6.2.6 Mobile communications
+- 6.2.7 Radio communications
+- 6.2.8 Satellite communications
+- 6.2.9 Fiber-optic communications
+- 6.2.10 Broadband networks
+- 6.2.11 Cellular networks
+- 6.2.12 4G and LTE
+- 6.2.13 5G networks
+    - 6.2.13.1 5G core
+        - 6.2.13.1.1 Network slicing
+            - 6.2.13.1.1.1 Service isolation
+                - 6.2.13.1.1.1.1 Slice selection
+                - 6.2.13.1.1.1.2 Service profiles
+                - 6.2.13.1.1.1.3 Resource policy
+- 6.2.14 6G research
+- 6.2.15 Radio access networks
+- 6.2.16 Telecommunication infrastructure
+- 6.2.17 Signal processing
+- 6.2.18 Spectrum management
+
+### 6.3 Internet Technologies → 8.7, 6.4
+- 6.3.1 Transport protocols
+    - 6.3.1.1 TCP
+        - 6.3.1.1.1 source port
+        - 6.3.1.1.2 destination port
+        - 6.3.1.1.3 sequence number
+        - 6.3.1.1.4 acknowledgment number
+        - 6.3.1.1.5 flags
+        - 6.3.1.1.6 window size
+        - 6.3.1.1.7 checksum
+        - 6.3.1.1.8 TCP options
+    - 6.3.1.2 UDP
+    - 6.3.1.3 QUIC
+        - 6.3.1.3.1 connection ID
+        - 6.3.1.3.2 stream ID
+        - 6.3.1.3.3 packet number
+        - 6.3.1.3.4 transport parameter
+        - 6.3.1.3.5 flow control
+    - 6.3.1.4 sequence number
+    - 6.3.1.5 acknowledgment
+    - 6.3.1.6 congestion window
+- 6.3.2 Name and addressing services
+    - 6.3.2.1 DNS
+        - 6.3.2.1.1 A
+        - 6.3.2.1.2 AAAA
+        - 6.3.2.1.3 CNAME
+        - 6.3.2.1.4 MX
+        - 6.3.2.1.5 NS
+        - 6.3.2.1.6 TXT
+        - 6.3.2.1.7 SOA
+        - 6.3.2.1.8 PTR
+        - 6.3.2.1.9 SRV
+    - 6.3.2.2 DNSSEC
+    - 6.3.2.3 resolver
+    - 6.3.2.4 authoritative server
+    - 6.3.2.5 DHCP
+    - 6.3.2.6 IP address lease
+- 6.3.3 Web protocols
+    - 6.3.3.1 HTTP/1.1
+    - 6.3.3.2 HTTP/2
+    - 6.3.3.3 HTTP/3
+    - 6.3.3.4 status code
+    - 6.3.3.5 response header
+    - 6.3.3.6 cache control
+    - 6.3.3.7 TLS
+        - 6.3.3.7.1 handshake
+        - 6.3.3.7.2 cipher suite
+        - 6.3.3.7.3 certificate
+        - 6.3.3.7.4 transcript hash
+        - 6.3.3.7.5 session resumption
+        - 6.3.3.7.6 record layer
+- 6.3.4 Internet infrastructure
+    - 6.3.4.1 content delivery network
+    - 6.3.4.2 Internet exchange point
+    - 6.3.4.3 autonomous system
+    - 6.3.4.4 peering
+    - 6.3.4.5 transit
+- 6.3.5 Internet architecture
+- 6.3.6 Internet protocols
+    - 6.3.6.1 IP networking
+        - 6.3.6.1.1 IPv6
+            - 6.3.6.1.1.1 Address scope
+                - 6.3.6.1.1.1.1 Link-local addresses
+                - 6.3.6.1.1.1.2 Global unicast
+                - 6.3.6.1.1.1.3 Multicast scope
+- 6.3.7 Domain Name System (DNS)
+- 6.3.8 Dynamic Host Configuration Protocol (DHCP)
+- 6.3.9 HTTP and HTTPS
+- 6.3.10 File Transfer Protocol (FTP)
+- 6.3.11 Secure Shell (SSH)
+- 6.3.12 Email protocols
+- 6.3.13 WebSocket communications
+- 6.3.14 Content delivery networks (CDNs)
+- 6.3.15 Proxy servers
+- 6.3.16 Reverse proxies
+- 6.3.17 Load balancing
+- 6.3.18 Internet routing
+- 6.3.19 Web hosting
+- 6.3.20 Domain management
+
+### 6.4 Unified Communications and Collaboration → 6.3
+- 6.4.1 Voice and media protocols
+    - 6.4.1.1 SIP
+    - 6.4.1.2 SDP
+    - 6.4.1.3 RTP
+    - 6.4.1.4 SRTP
+    - 6.4.1.5 WebRTC
+    - 6.4.1.6 ICE
+    - 6.4.1.7 STUN
+    - 6.4.1.8 TURN
+- 6.4.2 Collaboration services
+    - 6.4.2.1 presence
+    - 6.4.2.2 calendar integration
+    - 6.4.2.3 audio conferencing
+    - 6.4.2.4 video conferencing
+    - 6.4.2.5 message retention
+- 6.4.3 Enterprise telephony
+    - 6.4.3.1 PBX
+    - 6.4.3.2 session border controller
+    - 6.4.3.3 dial plan
+    - 6.4.3.4 call queue
+    - 6.4.3.5 voicemail
+- 6.4.4 Voice over IP (VoIP)
+- 6.4.5 Internet telephony
+- 6.4.6 Video conferencing
+- 6.4.7 Instant messaging
+- 6.4.8 Enterprise email
+- 6.4.9 Collaboration platforms
+- 6.4.10 Unified communications
+- 6.4.11 Contact center technologies
+- 6.4.12 Digital workplace technologies
+- 6.4.13 Real-time communications
+    - 6.4.13.1 Media delivery
+        - 6.4.13.1.1 Media transport
+            - 6.4.13.1.1.1 Quality of experience
+                - 6.4.13.1.1.1.1 Jitter
+                - 6.4.13.1.1.1.2 Packet loss
+                - 6.4.13.1.1.1.3 One-way latency
+- 6.4.14 Enterprise communication systems
+
+### 6.5 Wireless and Data Center Networking → 6.1, 6.2
+- 6.5.1 Datacenter switching
+    - 6.5.1.1 leaf–spine
+    - 6.5.1.2 Clos fabric
+    - 6.5.1.3 EVPN
+    - 6.5.1.4 VXLAN
+    - 6.5.1.5 underlay
+    - 6.5.1.6 overlay
+- 6.5.2 Wireless networking
+    - 6.5.2.1 IEEE 802.11
+    - 6.5.2.2 access point
+    - 6.5.2.3 SSID
+    - 6.5.2.4 channel
+    - 6.5.2.5 roaming
+    - 6.5.2.6 WPA3
+- 6.5.3 Network automation
+    - 6.5.3.1 NETCONF
+    - 6.5.3.2 RESTCONF
+    - 6.5.3.3 YANG
+    - 6.5.3.4 streaming telemetry
+
+## 7 Cloud Computing and Modern Architecture
+
+### 7.1 Cloud Computing → 7.2, 7.4
+- 7.1.1 Cloud service models
+    - 7.1.1.1 IaaS
+    - 7.1.1.2 PaaS
+    - 7.1.1.3 SaaS
+    - 7.1.1.4 FaaS
+    - 7.1.1.5 managed database
+    - 7.1.1.6 managed messaging
+    - 7.1.1.7 Infrastructure as a Service
+    - 7.1.1.8 Platform as a Service
+    - 7.1.1.9 Software as a Service
+- 7.1.2 Cloud deployment models
+    - 7.1.2.1 public
+    - 7.1.2.2 private
+    - 7.1.2.3 hybrid
+    - 7.1.2.4 multi-cloud
+    - 7.1.2.5 sovereign cloud
+- 7.1.3 Cloud platforms
+    - 7.1.3.1 AWS
+        - 7.1.3.1.1 EC2
+        - 7.1.3.1.2 Lambda
+        - 7.1.3.1.3 S3
+        - 7.1.3.1.4 VPC
+        - 7.1.3.1.5 Route 53
+        - 7.1.3.1.6 IAM
+        - 7.1.3.1.7 CloudWatch
+        - 7.1.3.1.8 RDS
+    - 7.1.3.2 Microsoft Azure
+        - 7.1.3.2.1 Virtual Machines
+        - 7.1.3.2.2 Functions
+        - 7.1.3.2.3 Blob Storage
+        - 7.1.3.2.4 Virtual Network
+        - 7.1.3.2.5 Microsoft Entra ID
+        - 7.1.3.2.6 Azure Monitor
+    - 7.1.3.3 Google Cloud
+        - 7.1.3.3.1 Compute Engine
+        - 7.1.3.3.2 Cloud Run
+        - 7.1.3.3.3 Cloud Storage
+        - 7.1.3.3.4 VPC
+        - 7.1.3.3.5 BigQuery
+        - 7.1.3.3.6 Cloud IAM
+    - 7.1.3.4 Oracle Cloud Infrastructure
+    - 7.1.3.5 OpenStack
+- 7.1.4 Resource governance
+    - 7.1.4.1 organization
+    - 7.1.4.2 account
+    - 7.1.4.3 subscription
+    - 7.1.4.4 project
+    - 7.1.4.5 tagging
+    - 7.1.4.6 quota
+    - 7.1.4.7 billing allocation
+- 7.1.5 Cloud deployment
+    - 7.1.5.1 Private cloud
+    - 7.1.5.2 Hybrid cloud
+    - 7.1.5.3 Multi-cloud
+- 7.1.6 Public cloud
+    - 7.1.6.1 Cloud providers
+        - 7.1.6.1.1 Amazon Web Services
+            - 7.1.6.1.1.1 Compute
+                - 7.1.6.1.1.1.1 Amazon EC2
+                    - 7.1.6.1.1.1.1.1 Instance types
+                    - 7.1.6.1.1.1.1.2 Amazon Machine Images
+                    - 7.1.6.1.1.1.1.3 Pricing
+                    - 7.1.6.1.1.1.1.4 Instance lifecycle
+                        - 7.1.6.1.1.1.1.4.1 States
+                            - 7.1.6.1.1.1.1.4.1.1 Pending
+                            - 7.1.6.1.1.1.1.4.1.2 Running
+                            - 7.1.6.1.1.1.1.4.1.3 Stopping
+                            - 7.1.6.1.1.1.1.4.1.4 Stopped
+                            - 7.1.6.1.1.1.1.4.1.5 Shutting down
+                            - 7.1.6.1.1.1.1.4.1.6 Terminated
+                        - 7.1.6.1.1.1.1.4.2 Operations
+                            - 7.1.6.1.1.1.1.4.2.1 Launch
+                            - 7.1.6.1.1.1.1.4.2.2 Stop and start
+                            - 7.1.6.1.1.1.1.4.2.3 Reboot
+                            - 7.1.6.1.1.1.1.4.2.4 Hibernate
+                            - 7.1.6.1.1.1.1.4.2.5 Terminate
+                    - 7.1.6.1.1.1.1.5 Auto Scaling
+                - 7.1.6.1.1.1.2 Amazon EC2 Auto Scaling
+                - 7.1.6.1.1.1.3 Elastic Load Balancing
+            - 7.1.6.1.1.2 Messaging and events
+                - 7.1.6.1.1.2.1 Amazon EventBridge
+                - 7.1.6.1.1.2.2 Amazon SNS
+                - 7.1.6.1.1.2.3 Amazon SQS
+            - 7.1.6.1.1.3 Serverless computing
+                - 7.1.6.1.1.3.1 AWS Lambda
+            - 7.1.6.1.1.4 Containers
+                - 7.1.6.1.1.4.1 Amazon ECS
+                - 7.1.6.1.1.4.2 Amazon EKS
+                - 7.1.6.1.1.4.3 AWS Fargate
+            - 7.1.6.1.1.5 Overview
+                - 7.1.6.1.1.5.1 Introduction
+                - 7.1.6.1.1.5.2 Cloud benefits
+                - 7.1.6.1.1.5.3 Certification
+- 7.1.7 Private cloud
+- 7.1.8 Hybrid cloud
+- 7.1.9 Multi-cloud
+- 7.1.10 Community cloud
+- 7.1.11 Infrastructure as a Service (IaaS)
+    - 7.1.11.1 Service responsibilities
+        - 7.1.11.1.1 Shared responsibilities
+            - 7.1.11.1.1.1 Control boundaries
+                - 7.1.11.1.1.1.1 Guest OS management
+                - 7.1.11.1.1.1.2 Identity boundaries
+                - 7.1.11.1.1.1.3 Tenant networking
+- 7.1.12 Platform as a Service (PaaS)
+- 7.1.13 Software as a Service (SaaS)
+- 7.1.14 Function as a Service (FaaS)
+- 7.1.15 Backend as a Service (BaaS)
+- 7.1.16 Database as a Service (DBaaS)
+- 7.1.17 Cloud compute
+- 7.1.18 Cloud storage
+- 7.1.19 Cloud networking
+- 7.1.20 Cloud databases
+- 7.1.21 Cloud application development
+- 7.1.22 Cloud administration
+- 7.1.23 Cloud migration
+
+### 7.2 Cloud Architecture and Engineering → 7.1, 11.7
+- 7.2.1 Resilience architecture
+    - 7.2.1.1 multi-zone deployment
+    - 7.2.1.2 multi-region replication
+    - 7.2.1.3 active–active
+    - 7.2.1.4 active–passive
+    - 7.2.1.5 failover
+- 7.2.2 Landing zones
+    - 7.2.2.1 resource hierarchy
+    - 7.2.2.2 organizational policies
+    - 7.2.2.3 hub-and-spoke networking
+    - 7.2.2.4 identity federation
+- 7.2.3 Cloud patterns
+    - 7.2.3.1 autoscaling
+    - 7.2.3.2 load balancing
+    - 7.2.3.3 serverless event processing
+    - 7.2.3.4 managed identity
+    - 7.2.3.5 private service endpoint
+- 7.2.4 Cloud-native architecture
+- 7.2.5 Serverless architecture
+- 7.2.6 Microservices architecture
+- 7.2.7 Cloud landing zones
+- 7.2.8 Cloud infrastructure provisioning
+- 7.2.9 Cloud service integration
+- 7.2.10 Cloud scalability
+- 7.2.11 Cloud elasticity
+- 7.2.12 Cloud availability
+- 7.2.13 Cloud fault tolerance
+- 7.2.14 Cloud disaster recovery
+    - 7.2.14.1 Resilience
+        - 7.2.14.1.1 Regional design
+            - 7.2.14.1.1.1 Failover planning
+                - 7.2.14.1.1.1.1 Recovery time targets
+                - 7.2.14.1.1.1.2 Data replication lag
+                - 7.2.14.1.1.1.3 Failback planning
+- 7.2.15 Cloud migration architecture
+- 7.2.16 Infrastructure as Code (IaC)
+- 7.2.17 Cloud cost optimization
+- 7.2.18 Cloud governance
+- 7.2.19 FinOps
+- 7.2.20 GreenOps
+
+### 7.3 Edge and Fog Computing → 12.2
+- 7.3.1 Edge tiers
+    - 7.3.1.1 device edge
+    - 7.3.1.2 on-premises edge
+    - 7.3.1.3 metro edge
+    - 7.3.1.4 carrier edge
+    - 7.3.1.5 cloud region
+- 7.3.2 Edge coordination
+    - 7.3.2.1 local discovery
+    - 7.3.2.2 disconnected operation
+    - 7.3.2.3 store and forward
+    - 7.3.2.4 synchronization
+    - 7.3.2.5 eventual consistency
+- 7.3.3 Edge workloads
+    - 7.3.3.1 content caching
+    - 7.3.3.2 local stream processing
+    - 7.3.3.3 device fleet management
+    - 7.3.3.4 inference at the edge
+- 7.3.4 Edge computing
+    - 7.3.4.1 Edge data processing
+        - 7.3.4.1.1 Disconnected operation
+            - 7.3.4.1.1.1 Edge synchronization
+                - 7.3.4.1.1.1.1 Local buffering
+                - 7.3.4.1.1.1.2 Reconnection
+                - 7.3.4.1.1.1.3 Conflict handling
+- 7.3.5 Fog computing
+- 7.3.6 Mobile edge computing
+- 7.3.7 Distributed edge infrastructure
+- 7.3.8 Edge analytics
+- 7.3.9 Edge AI
+- 7.3.10 Edge storage
+- 7.3.11 Edge networking
+- 7.3.12 Industrial edge computing
+- 7.3.13 Edge device management
+- 7.3.14 Edge security
+- 7.3.15 Content delivery at the edge
+
+### 7.4 FinOps and Cloud Economics → 7.1
+- 7.4.1 Cloud financial management
+    - 7.4.1.1 allocation
+    - 7.4.1.2 unit economics
+    - 7.4.1.3 usage forecasting
+    - 7.4.1.4 chargeback
+    - 7.4.1.5 showback
+- 7.4.2 Cost controls
+    - 7.4.2.1 budget threshold
+    - 7.4.2.2 anomaly detection
+    - 7.4.2.3 rightsizing
+    - 7.4.2.4 reservations
+    - 7.4.2.5 savings plans
+- 7.4.3 Cost data
+    - 7.4.3.1 FOCUS
+    - 7.4.3.2 billing export
+    - 7.4.3.3 tag coverage
+    - 7.4.3.4 allocated cost
+    - 7.4.3.5 amortized cost
+
+## 8 Cybersecurity, Privacy and Digital Trust
+
+### 8.1 Cybersecurity → 8.2
+- 8.1.1 Security objectives
+    - 8.1.1.1 confidentiality
+    - 8.1.1.2 integrity
+    - 8.1.1.3 availability
+    - 8.1.1.4 authenticity
+    - 8.1.1.5 accountability
+    - 8.1.1.6 nonrepudiation
+- 8.1.2 Security domains
+    - 8.1.2.1 application security
+    - 8.1.2.2 endpoint security
+    - 8.1.2.3 cloud security posture
+    - 8.1.2.4 network defense
+    - 8.1.2.5 operational technology security
+- 8.1.3 Risk foundations
+    - 8.1.3.1 asset
+    - 8.1.3.2 threat
+    - 8.1.3.3 exposure
+    - 8.1.3.4 likelihood
+    - 8.1.3.5 impact
+    - 8.1.3.6 compensating control
+- 8.1.4 Information security
+- 8.1.5 Network security
+- 8.1.6 Application security
+- 8.1.7 Web security
+- 8.1.8 API security
+- 8.1.9 Cloud security
+- 8.1.10 Database security
+- 8.1.11 Endpoint security
+- 8.1.12 Mobile security
+- 8.1.13 Email security
+- 8.1.14 Hardware security
+- 8.1.15 Firmware security
+- 8.1.16 Embedded systems security
+- 8.1.17 IoT security
+- 8.1.18 Operational technology security
+- 8.1.19 Container security
+- 8.1.20 AI security
+- 8.1.21 Supply-chain security
+- 8.1.22 Cybersecurity management
+    - 8.1.22.1 Security controls
+        - 8.1.22.1.1 Control assurance
+            - 8.1.22.1.1.1 Control testing
+                - 8.1.22.1.1.1.1 Evidence collection
+                - 8.1.22.1.1.1.2 Control ownership
+                - 8.1.22.1.1.1.3 Retest cadence
+
+### 8.2 Security Engineering and Architecture → 8.1, 8.10
+- 8.2.1 Architecture analysis
+    - 8.2.1.1 trust boundary
+    - 8.2.1.2 attack surface inventory
+    - 8.2.1.3 threat modeling
+    - 8.2.1.4 secure design review
+- 8.2.2 Protection patterns
+    - 8.2.2.1 least privilege
+    - 8.2.2.2 defense in depth
+    - 8.2.2.3 isolation
+    - 8.2.2.4 deny by default
+    - 8.2.2.5 fail-safe defaults
+    - 8.2.2.6 zero trust
+- 8.2.3 Application protection
+    - 8.2.3.1 input validation
+    - 8.2.3.2 output encoding
+    - 8.2.3.3 parameterized queries
+    - 8.2.3.4 memory safety
+    - 8.2.3.5 isolation boundaries
+- 8.2.4 Secure system design
+- 8.2.5 Security architecture
+    - 8.2.5.1 Zero-trust architecture
+        - 8.2.5.1.1 Access decisions
+            - 8.2.5.1.1.1 Policy enforcement
+                - 8.2.5.1.1.1.1 Subject identity
+                - 8.2.5.1.1.1.2 Device posture
+                - 8.2.5.1.1.1.3 Least privilege
+- 8.2.6 Secure software development
+- 8.2.7 Threat modeling
+- 8.2.8 Security control engineering
+- 8.2.9 Defense in depth
+- 8.2.10 Zero Trust Architecture
+- 8.2.11 Network segmentation
+- 8.2.12 Security automation
+- 8.2.13 Security integration
+- 8.2.14 Secure infrastructure design
+- 8.2.15 Privacy by design
+- 8.2.16 Security by design
+
+### 8.3 Security Operations → 8.5
+- 8.3.1 SOC telemetry
+    - 8.3.1.1 endpoint event
+    - 8.3.1.2 network flow
+    - 8.3.1.3 identity event
+    - 8.3.1.4 audit record
+    - 8.3.1.5 SIEM correlation
+- 8.3.2 Detection operations
+    - 8.3.2.1 data onboarding
+    - 8.3.2.2 alert triage
+    - 8.3.2.3 behavior analytics
+    - 8.3.2.4 enrichment
+    - 8.3.2.5 case management
+- 8.3.3 Defensive response automation
+    - 8.3.3.1 playbook approval
+    - 8.3.3.2 containment action
+    - 8.3.3.3 ticket creation
+    - 8.3.3.4 record retention
+- 8.3.4 Security Operations Centers (SOC)
+    - 8.3.4.1 SOC measurement
+        - 8.3.4.1.1 Response metrics
+            - 8.3.4.1.1.1 Clock and scope definitions
+                - 8.3.4.1.1.1.1 Detection timestamp
+                - 8.3.4.1.1.1.2 Acknowledgment timestamp
+                - 8.3.4.1.1.1.3 Median and percentile reporting
+- 8.3.5 Security monitoring
+    - 8.3.5.1 Telemetry
+        - 8.3.5.1.1 Logging coverage
+            - 8.3.5.1.1.1 Source assurance
+                - 8.3.5.1.1.1.1 Expected event inventory
+                - 8.3.5.1.1.1.2 Missing-source detection
+                - 8.3.5.1.1.1.3 Timestamp consistency
+    - 8.3.5.2 Detection quality
+        - 8.3.5.2.1 Alert triage
+            - 8.3.5.2.1.1 Analyst review
+                - 8.3.5.2.1.1.1 Alert enrichment
+                - 8.3.5.2.1.1.2 Impact assessment
+                - 8.3.5.2.1.1.3 Escalation criteria
+- 8.3.6 Log management
+- 8.3.7 Security information and event management (SIEM)
+- 8.3.8 Security orchestration, automation and response (SOAR)
+- 8.3.9 Endpoint detection and response (EDR)
+- 8.3.10 Extended detection and response (XDR)
+- 8.3.11 Network detection and response (NDR)
+- 8.3.12 Cyber threat intelligence
+- 8.3.13 Threat hunting
+- 8.3.14 Incident detection
+- 8.3.15 Incident response
+    - 8.3.15.1 Incident coordination
+        - 8.3.15.1.1 Response decisions
+            - 8.3.15.1.1.1 Containment governance
+                - 8.3.15.1.1.1.1 Approval authority
+                - 8.3.15.1.1.1.2 Business impact
+                - 8.3.15.1.1.1.3 Decision records
+    - 8.3.15.2 Recovery
+        - 8.3.15.2.1 Service restoration
+            - 8.3.15.2.1.1 Return-to-service criteria
+                - 8.3.15.2.1.1.1 Control validation
+                - 8.3.15.2.1.1.2 Stakeholder sign-off
+                - 8.3.15.2.1.1.3 Post-restoration monitoring
+- 8.3.16 Security analytics
+
+### 8.4 Offensive Security and Security Assessment → 8.9
+- 8.4.1 Authorized security assurance
+    - 8.4.1.1 scope
+    - 8.4.1.2 asset-owner approval
+    - 8.4.1.3 rules of engagement
+    - 8.4.1.4 stop criteria
+    - 8.4.1.5 evidence handling
+- 8.4.2 Defensive assessment
+    - 8.4.2.1 secure code review
+    - 8.4.2.2 configuration review
+    - 8.4.2.3 dependency inventory
+    - 8.4.2.4 control verification
+    - 8.4.2.5 findings validation
+- 8.4.3 Vulnerability management
+    - 8.4.3.1 CVE
+    - 8.4.3.2 CVSS
+    - 8.4.3.3 severity rating
+    - 8.4.3.4 remediation owner
+    - 8.4.3.5 patch verification
+    - 8.4.3.6 exception expiry
+- 8.4.4 Authorized penetration testing
+- 8.4.5 Vulnerability assessment
+- 8.4.6 Security auditing
+- 8.4.7 Web application security testing
+- 8.4.8 Network security testing
+- 8.4.9 Wireless security assessment
+- 8.4.10 Cloud security assessment
+- 8.4.11 Red teaming
+- 8.4.12 Purple teaming
+- 8.4.13 Security control validation
+- 8.4.14 Security research
+- 8.4.15 Authorized security assessment
+    - 8.4.15.1 Assessment governance
+        - 8.4.15.1.1 Rules of engagement
+            - 8.4.15.1.1.1 Scope and safeguards
+                - 8.4.15.1.1.1.1 Owner authorization
+                - 8.4.15.1.1.1.2 Test boundaries
+                - 8.4.15.1.1.1.3 Stop criteria
+
+### 8.5 Digital Forensics and Incident Response → 8.3
+- 8.5.1 Incident lifecycle
+    - 8.5.1.1 preparation
+    - 8.5.1.2 detection
+    - 8.5.1.3 containment
+    - 8.5.1.4 eradication
+    - 8.5.1.5 recovery
+    - 8.5.1.6 lessons learned
+- 8.5.2 Evidence intake
+    - 8.5.2.1 forensic image
+    - 8.5.2.2 checksum
+    - 8.5.2.3 write blocker
+    - 8.5.2.4 chain of custody
+    - 8.5.2.5 preservation hold
+- 8.5.3 Forensic artifacts
+    - 8.5.3.1 filesystem metadata
+    - 8.5.3.2 event log
+    - 8.5.3.3 authentication record
+    - 8.5.3.4 network flow
+    - 8.5.3.5 cloud audit record
+- 8.5.4 Computer forensics
+- 8.5.5 Network forensics
+- 8.5.6 Mobile forensics
+- 8.5.7 Cloud forensics
+- 8.5.8 Memory forensics
+- 8.5.9 Disk forensics
+- 8.5.10 Malware forensics
+- 8.5.11 Email forensics
+- 8.5.12 Database forensics
+- 8.5.13 Digital evidence management
+    - 8.5.13.1 Evidence handling
+        - 8.5.13.1.1 Evidence integrity
+            - 8.5.13.1.1.1 Chain-of-custody documentation
+                - 8.5.13.1.1.1.1 Acquisition records
+                - 8.5.13.1.1.1.2 Hash verification
+                - 8.5.13.1.1.1.3 Transfer documentation
+- 8.5.14 Incident investigation
+- 8.5.15 Chain of custody
+- 8.5.16 Cyber incident recovery
+
+### 8.6 Identity and Access Management → 8.11
+- 8.6.1 Identity protocols
+    - 8.6.1.1 SAML
+    - 8.6.1.2 OpenID Connect
+    - 8.6.1.3 OAuth 2.0
+    - 8.6.1.4 SCIM
+    - 8.6.1.5 LDAP
+    - 8.6.1.6 Kerberos
+- 8.6.2 Authentication factors
+    - 8.6.2.1 password
+    - 8.6.2.2 TOTP
+    - 8.6.2.3 FIDO2
+    - 8.6.2.4 WebAuthn
+    - 8.6.2.5 hardware security key
+    - 8.6.2.6 recovery code
+- 8.6.3 Access policy
+    - 8.6.3.1 DAC
+    - 8.6.3.2 MAC
+    - 8.6.3.3 RBAC
+    - 8.6.3.4 ABAC
+    - 8.6.3.5 ReBAC
+    - 8.6.3.6 privilege elevation
+    - 8.6.3.7 periodic access review
+- 8.6.4 Authentication
+- 8.6.5 Authorization
+- 8.6.6 Identity management
+- 8.6.7 Access control
+- 8.6.8 Directory services
+- 8.6.9 Single sign-on (SSO)
+- 8.6.10 Multi-factor authentication (MFA)
+- 8.6.11 Identity federation
+- 8.6.12 Privileged access management (PAM)
+- 8.6.13 Identity governance and administration (IGA)
+    - 8.6.13.1 Access lifecycle
+        - 8.6.13.1.1 Access reviews
+            - 8.6.13.1.1.1 Review controls
+                - 8.6.13.1.1.1.1 Entitlement owner
+                - 8.6.13.1.1.1.2 Reviewer independence
+                - 8.6.13.1.1.1.3 Remediation tracking
+- 8.6.14 Customer identity and access management (CIAM)
+- 8.6.15 Machine identities
+- 8.6.16 Certificate-based authentication
+- 8.6.17 Passwordless authentication
+
+### 8.7 Cryptography and Digital Trust → 6.3, 14.1
+- 8.7.1 Symmetric cryptography
+    - 8.7.1.1 AES
+    - 8.7.1.2 ChaCha20
+    - 8.7.1.3 block cipher
+    - 8.7.1.4 stream cipher
+    - 8.7.1.5 nonce
+    - 8.7.1.6 authenticated encryption
+    - 8.7.1.7 GCM
+    - 8.7.1.8 Poly1305
+- 8.7.2 Public-key cryptography
+    - 8.7.2.1 RSA
+    - 8.7.2.2 ECDH
+    - 8.7.2.3 ECDSA
+    - 8.7.2.4 Ed25519
+    - 8.7.2.5 key exchange
+    - 8.7.2.6 digital signature
+- 8.7.3 Post-quantum cryptography
+    - 8.7.3.1 ML-KEM
+        - 8.7.3.1.1 encapsulation key
+        - 8.7.3.1.2 decapsulation key
+        - 8.7.3.1.3 shared secret
+        - 8.7.3.1.4 ciphertext
+        - 8.7.3.1.5 ML-KEM-512
+        - 8.7.3.1.6 ML-KEM-768
+        - 8.7.3.1.7 ML-KEM-1024
+    - 8.7.3.2 ML-DSA
+        - 8.7.3.2.1 signing key
+        - 8.7.3.2.2 verification key
+        - 8.7.3.2.3 signature
+        - 8.7.3.2.4 ML-DSA-44
+        - 8.7.3.2.5 ML-DSA-65
+        - 8.7.3.2.6 ML-DSA-87
+    - 8.7.3.3 SLH-DSA
+    - 8.7.3.4 crypto-agility
+    - 8.7.3.5 hybrid key establishment
+- 8.7.4 Hash and key derivation
+    - 8.7.4.1 SHA-2
+    - 8.7.4.2 SHA-3
+    - 8.7.4.3 HMAC
+    - 8.7.4.4 HKDF
+    - 8.7.4.5 Argon2id
+    - 8.7.4.6 salt
+- 8.7.5 PKI
+    - 8.7.5.1 trust anchor
+    - 8.7.5.2 intermediate CA
+    - 8.7.5.3 X.509
+        - 8.7.5.3.1 serial number
+        - 8.7.5.3.2 issuer
+        - 8.7.5.3.3 subject
+        - 8.7.5.3.4 validity
+        - 8.7.5.3.5 subject public key info
+        - 8.7.5.3.6 certificate extensions
+    - 8.7.5.4 certificate chain
+    - 8.7.5.5 CRL
+    - 8.7.5.6 OCSP
+    - 8.7.5.7 renewal
+- 8.7.6 Asymmetric cryptography
+- 8.7.7 Cryptographic hashing
+- 8.7.8 Digital signatures
+- 8.7.9 Public key infrastructure (PKI)
+- 8.7.10 Digital certificates
+- 8.7.11 Key management
+    - 8.7.11.1 Operational key management
+        - 8.7.11.1.1 Key lifecycle
+            - 8.7.11.1.1.1 Rotation policy
+                - 8.7.11.1.1.1.1 Cryptoperiod
+                - 8.7.11.1.1.1.2 Key retirement
+                - 8.7.11.1.1.1.3 Revocation
+- 8.7.12 Cryptographic protocols
+- 8.7.13 Hardware security modules
+- 8.7.14 Cryptographic engineering
+- 8.7.15 Post-quantum cryptography (PQC)
+- 8.7.16 Crypto-agility
+- 8.7.17 Privacy-enhancing cryptography
+- 8.7.18 Digital identity
+- 8.7.19 Trust services
+
+### 8.8 Privacy and Data Protection → 3.7, 4.8
+- 8.8.1 Privacy principles
+    - 8.8.1.1 minimization
+    - 8.8.1.2 purpose limitation
+    - 8.8.1.3 storage limitation
+    - 8.8.1.4 transparency
+    - 8.8.1.5 accountability
+- 8.8.2 Privacy engineering
+    - 8.8.2.1 anonymization
+    - 8.8.2.2 pseudonymization
+    - 8.8.2.3 differential privacy
+    - 8.8.2.4 k-anonymity
+    - 8.8.2.5 consent preference
+    - 8.8.2.6 Data minimization
+        - 8.8.2.6.1 Retention management
+            - 8.8.2.6.1.1 Deletion lifecycle
+                - 8.8.2.6.1.1.1 Retention schedules
+                - 8.8.2.6.1.1.2 Legal hold exceptions
+                - 8.8.2.6.1.1.3 Deletion verification
+- 8.8.3 Privacy operations
+    - 8.8.3.1 processing inventory
+    - 8.8.3.2 impact assessment
+    - 8.8.3.3 deletion request
+    - 8.8.3.4 access request
+    - 8.8.3.5 breach notice
+- 8.8.4 Personal data protection
+- 8.8.5 Privacy impact assessments
+- 8.8.6 Data protection assessments
+- 8.8.7 Data anonymization
+- 8.8.8 Data pseudonymization
+- 8.8.9 Data masking
+- 8.8.10 Data tokenization
+- 8.8.11 Data loss prevention
+- 8.8.12 Consent management
+- 8.8.13 Privacy-enhancing technologies
+- 8.8.14 Data residency
+- 8.8.15 Data sovereignty
+- 8.8.16 Privacy compliance
+
+### 8.9 Governance, Risk and Compliance → 8.4, 11.9
+- 8.9.1 Risk governance
+    - 8.9.1.1 risk appetite
+    - 8.9.1.2 tolerance
+    - 8.9.1.3 owner
+    - 8.9.1.4 register
+    - 8.9.1.5 key risk indicator
+    - 8.9.1.6 escalation threshold
+- 8.9.2 Security frameworks
+    - 8.9.2.1 NIST CSF
+    - 8.9.2.2 ISO/IEC 27001
+    - 8.9.2.3 CIS Controls
+    - 8.9.2.4 COBIT
+    - 8.9.2.5 NIST RMF
+- 8.9.3 Control assurance
+    - 8.9.3.1 control objective
+    - 8.9.3.2 evidence
+    - 8.9.3.3 design effectiveness
+    - 8.9.3.4 operating effectiveness
+    - 8.9.3.5 exception tracking
+- 8.9.4 IT governance
+- 8.9.5 Cybersecurity governance
+- 8.9.6 Enterprise risk management (ERM)
+- 8.9.7 IT risk management
+- 8.9.8 Cyber risk management
+- 8.9.9 Third-party risk management
+- 8.9.10 Vendor risk management
+- 8.9.11 Technology compliance
+- 8.9.12 Regulatory compliance
+- 8.9.13 Security policies
+- 8.9.14 Security standards
+- 8.9.15 Control assessments
+    - 8.9.15.1 Control mapping
+        - 8.9.15.1.1 Control evidence
+            - 8.9.15.1.1.1 Evidence traceability
+                - 8.9.15.1.1.1.1 Requirement ID
+                - 8.9.15.1.1.1.2 Control ID
+                - 8.9.15.1.1.1.3 Evidence ownership
+- 8.9.16 IT audit
+- 8.9.17 Cybersecurity audit
+- 8.9.18 Risk reporting
+- 8.9.19 AI governance
+
+### 8.10 Formal Security and Resilience Assurance → 8.2
+- 8.10.1 Cryptographic protocol verification
+    - 8.10.1.1 security property
+    - 8.10.1.2 symbolic model
+    - 8.10.1.3 proof obligation
+    - 8.10.1.4 protocol trace
+- 8.10.2 High-integrity software verification
+    - 8.10.2.1 invariants
+    - 8.10.2.2 bounded model checking
+    - 8.10.2.3 proof assistant
+    - 8.10.2.4 equivalence checking
+- 8.10.3 Resilience assurance
+    - 8.10.3.1 dependency review
+    - 8.10.3.2 failure mode
+    - 8.10.3.3 recovery objective
+    - 8.10.3.4 test evidence
+
+### 8.11 Digital Identity Assurance and Trust Services → 8.6
+- 8.11.1 Digital account models
+    - 8.11.1.1 identity record
+    - 8.11.1.2 tenant
+    - 8.11.1.3 entitlement
+    - 8.11.1.4 delegated administrator
+- 8.11.2 Digital trust operations
+    - 8.11.2.1 assurance level
+    - 8.11.2.2 credential lifecycle
+    - 8.11.2.3 relying party
+    - 8.11.2.4 identity proofing
+- 8.11.3 E-signature and evidence
+    - 8.11.3.1 signer identity
+    - 8.11.3.2 timestamp authority
+    - 8.11.3.3 integrity verification
+    - 8.11.3.4 audit record
+
+## 9 DevOps, Reliability and Automation
+
+### 9.1 DevOps → 9.8
+- 9.1.1 Version control
+    - 9.1.1.1 Git
+        - 9.1.1.1.1 working tree
+        - 9.1.1.1.2 staging area
+        - 9.1.1.1.3 commit
+        - 9.1.1.1.4 branch
+        - 9.1.1.1.5 tag
+        - 9.1.1.1.6 merge
+        - 9.1.1.1.7 rebase
+        - 9.1.1.1.8 remote
+        - 9.1.1.1.9 Repositories
+        - 9.1.1.1.10 Changes and history
+        - 9.1.1.1.11 Branches
+        - 9.1.1.1.12 Merging and conflicts
+        - 9.1.1.1.13 Remote repositories
+- 9.1.2 CI/CD
+    - 9.1.2.1 pipeline
+    - 9.1.2.2 runner
+    - 9.1.2.3 artifact
+    - 9.1.2.4 promotion
+    - 9.1.2.5 deployment gate
+    - 9.1.2.6 rollback
+- 9.1.3 Delivery strategies
+    - 9.1.3.1 rolling
+    - 9.1.3.2 blue–green
+    - 9.1.3.3 canary
+    - 9.1.3.4 feature flag
+    - 9.1.3.5 dark launch
+- 9.1.4 Development and operations integration
+- 9.1.5 Source code management
+- 9.1.6 Continuous integration (CI)
+    - 9.1.6.1 Integration pipelines
+        - 9.1.6.1.1 Build automation
+            - 9.1.6.1.1.1 Repeatable builds
+                - 9.1.6.1.1.1.1 Dependency pinning
+                - 9.1.6.1.1.1.2 Artifact identifiers
+                - 9.1.6.1.1.1.3 Build provenance
+- 9.1.7 Continuous delivery (CD)
+- 9.1.8 Continuous deployment
+- 9.1.9 Build automation
+- 9.1.10 Release automation
+- 9.1.11 Configuration management
+- 9.1.12 Environment management
+- 9.1.13 Infrastructure as Code
+- 9.1.14 Deployment strategies
+- 9.1.15 GitOps
+- 9.1.16 DevOps monitoring
+- 9.1.17 DevOps metrics
+
+### 9.2 DevSecOps → 9.7
+- 9.2.1 Software supply-chain assurance
+    - 9.2.1.1 SBOM
+    - 9.2.1.2 provenance attestation
+    - 9.2.1.3 dependency review
+    - 9.2.1.4 signature verification
+    - 9.2.1.5 policy enforcement
+- 9.2.2 Security verification
+    - 9.2.2.1 SAST
+    - 9.2.2.2 DAST
+    - 9.2.2.3 SCA
+    - 9.2.2.4 secrets scanning
+    - 9.2.2.5 container image scanning
+    - 9.2.2.6 infrastructure-as-code scanning
+- 9.2.3 Release control
+    - 9.2.3.1 artifact integrity
+    - 9.2.3.2 approved registries
+    - 9.2.3.3 separation of duties
+    - 9.2.3.4 change audit
+- 9.2.4 Secure development lifecycle
+    - 9.2.4.1 Software supply-chain assurance
+        - 9.2.4.1.1 Artifact provenance
+            - 9.2.4.1.1.1 Build attestations
+                - 9.2.4.1.1.1.1 Builder identity
+                - 9.2.4.1.1.1.2 Declared inputs
+                - 9.2.4.1.1.1.3 Verification policy
+- 9.2.5 Security integration in CI/CD
+- 9.2.6 Static application security testing (SAST)
+- 9.2.7 Dynamic application security testing (DAST)
+- 9.2.8 Interactive application security testing (IAST)
+- 9.2.9 Software composition analysis (SCA)
+- 9.2.10 Dependency management
+- 9.2.11 Secret management
+- 9.2.12 Container security scanning
+- 9.2.13 Infrastructure security scanning
+- 9.2.14 Software bill of materials (SBOM)
+- 9.2.15 Software supply-chain security
+- 9.2.16 Policy as Code
+
+### 9.3 Site Reliability Engineering → 9.5
+- 9.3.1 Service objectives
+    - 9.3.1.1 indicator
+    - 9.3.1.2 objective
+    - 9.3.1.3 agreement
+    - 9.3.1.4 error budget
+    - 9.3.1.5 burn rate
+- 9.3.2 Reliability engineering
+    - 9.3.2.1 redundancy
+    - 9.3.2.2 graceful degradation
+    - 9.3.2.3 backpressure
+    - 9.3.2.4 circuit breaker
+    - 9.3.2.5 queue saturation
+- 9.3.3 Operational readiness
+    - 9.3.3.1 on-call rotation
+    - 9.3.3.2 runbook
+    - 9.3.3.3 escalation path
+    - 9.3.3.4 incident command
+    - 9.3.3.5 postmortem
+- 9.3.4 Service reliability
+- 9.3.5 Availability management
+- 9.3.6 Service-level indicators (SLIs)
+- 9.3.7 Service-level objectives (SLOs)
+- 9.3.8 Service-level agreements (SLAs)
+- 9.3.9 Error budgets
+    - 9.3.9.1 Service objectives and budgets
+        - 9.3.9.1.1 Budget consumption
+            - 9.3.9.1.1.1 Burn-rate monitoring
+                - 9.3.9.1.1.1.1 Budget consumption
+                - 9.3.9.1.1.1.2 Alert windows
+                - 9.3.9.1.1.1.3 Escalation thresholds
+                - 9.3.9.1.1.1.4 Error-budget burn rate
+                    - 9.3.9.1.1.1.4.1 Steady-state interpretation
+                    - 9.3.9.1.1.1.4.2 Rapid budget consumption
+                - 9.3.9.1.1.1.5 Multiwindow alerting
+                    - 9.3.9.1.1.1.5.1 Long evaluation window
+                    - 9.3.9.1.1.1.5.2 Short confirmation window
+                - 9.3.9.1.1.1.6 Multiple burn-rate thresholds
+                    - 9.3.9.1.1.1.6.1 Paging versus ticketing
+- 9.3.10 Incident management
+- 9.3.11 Capacity engineering
+- 9.3.12 Performance engineering
+- 9.3.13 Chaos engineering
+- 9.3.14 Resilience engineering
+- 9.3.15 Reliability automation
+- 9.3.16 Root cause analysis
+
+### 9.4 Platform Engineering → 9.6
+- 9.4.1 Developer platforms
+    - 9.4.1.1 service catalog
+    - 9.4.1.2 golden path
+    - 9.4.1.3 templates
+    - 9.4.1.4 self-service environment
+    - 9.4.1.5 identity integration
+- 9.4.2 Platform interfaces
+    - 9.4.2.1 portal
+    - 9.4.2.2 CLI
+    - 9.4.2.3 API
+    - 9.4.2.4 admission policy
+    - 9.4.2.5 provisioning controller
+- 9.4.3 Platform controls
+    - 9.4.3.1 quotas
+    - 9.4.3.2 tenancy
+    - 9.4.3.3 default policies
+    - 9.4.3.4 versioned templates
+    - 9.4.3.5 cost allocation
+- 9.4.4 Internal developer platforms
+    - 9.4.4.1 Self-service
+        - 9.4.4.1.1 Platform interfaces
+            - 9.4.4.1.1.1 Golden-path templates
+                - 9.4.4.1.1.1.1 Starter configurations
+                - 9.4.4.1.1.1.2 Guardrails
+                - 9.4.4.1.1.1.3 Lifecycle ownership
+- 9.4.5 Developer portals
+- 9.4.6 Self-service infrastructure
+- 9.4.7 Platform orchestration
+- 9.4.8 Standardized development environments
+- 9.4.9 Infrastructure templates
+- 9.4.10 Automated provisioning
+- 9.4.11 Developer experience
+- 9.4.12 Platform governance
+- 9.4.13 Platform observability
+- 9.4.14 Platform security
+
+### 9.5 Observability and Monitoring → 9.3
+- 9.5.1 Telemetry signals
+    - 9.5.1.1 metric
+    - 9.5.1.2 log
+    - 9.5.1.3 trace
+    - 9.5.1.4 event
+    - 9.5.1.5 profile
+- 9.5.2 Metrics systems
+    - 9.5.2.1 counter
+    - 9.5.2.2 gauge
+    - 9.5.2.3 histogram
+    - 9.5.2.4 label
+    - 9.5.2.5 cardinality
+    - 9.5.2.6 scrape interval
+- 9.5.3 Tracing
+    - 9.5.3.1 span
+    - 9.5.3.2 trace identifier
+    - 9.5.3.3 parent span
+    - 9.5.3.4 propagation
+    - 9.5.3.5 sampling
+    - 9.5.3.6 baggage
+- 9.5.4 Tooling
+    - 9.5.4.1 OpenTelemetry
+    - 9.5.4.2 Prometheus
+    - 9.5.4.3 Grafana
+    - 9.5.4.4 Jaeger
+    - 9.5.4.5 Loki
+- 9.5.5 Application performance monitoring (APM)
+- 9.5.6 Infrastructure monitoring
+- 9.5.7 Network monitoring
+- 9.5.8 Log aggregation
+- 9.5.9 Metrics collection
+- 9.5.10 Distributed tracing
+    - 9.5.10.1 Trace structure
+        - 9.5.10.1.1 Span structure
+            - 9.5.10.1.1.1 Span relationships
+                - 9.5.10.1.1.1.1 Trace ID
+                - 9.5.10.1.1.1.2 Parent span
+                - 9.5.10.1.1.1.3 Context propagation
+            - 9.5.10.1.1.2 Span metadata
+                - 9.5.10.1.1.2.1 Operation name
+                - 9.5.10.1.1.2.2 Attributes
+                    - 9.5.10.1.1.2.2.1 Semantic conventions
+                - 9.5.10.1.1.2.3 Span event
+                    - 9.5.10.1.1.2.3.1 Attribute versus event
+                - 9.5.10.1.1.2.4 Span status
+            - 9.5.10.1.1.3 Related operations
+                - 9.5.10.1.1.3.1 Span links
+                    - 9.5.10.1.1.3.1.1 Asynchronous relationships
+- 9.5.11 Alert management
+- 9.5.12 Real-user monitoring
+- 9.5.13 Synthetic monitoring
+- 9.5.14 Database monitoring
+- 9.5.15 Cloud monitoring
+- 9.5.16 Telemetry
+- 9.5.17 Performance analytics
+
+### 9.6 IT Automation and Process Automation → 9.4
+- 9.6.1 Infrastructure as code
+    - 9.6.1.1 Terraform
+    - 9.6.1.2 OpenTofu
+    - 9.6.1.3 Pulumi
+    - 9.6.1.4 declarative configuration
+    - 9.6.1.5 provider
+    - 9.6.1.6 state
+    - 9.6.1.7 plan
+- 9.6.2 Configuration automation
+    - 9.6.2.1 Ansible
+    - 9.6.2.2 Puppet
+    - 9.6.2.3 Chef
+    - 9.6.2.4 Salt
+    - 9.6.2.5 inventory
+    - 9.6.2.6 idempotent task
+- 9.6.3 Process automation
+    - 9.6.3.1 workflow engine
+    - 9.6.3.2 trigger
+    - 9.6.3.3 action
+    - 9.6.3.4 condition
+    - 9.6.3.5 approval
+    - 9.6.3.6 exception queue
+- 9.6.4 System automation
+- 9.6.5 Infrastructure automation
+- 9.6.6 Network automation
+- 9.6.7 Application automation
+- 9.6.8 Workflow automation
+    - 9.6.8.1 Workflow execution
+        - 9.6.8.1.1 Exception handling
+            - 9.6.8.1.1.1 Retry controls
+                - 9.6.8.1.1.1.1 Backoff
+                - 9.6.8.1.1.1.2 Idempotency keys
+                - 9.6.8.1.1.1.3 Dead-letter handling
+- 9.6.9 Robotic process automation (RPA)
+- 9.6.10 Intelligent process automation (IPA)
+- 9.6.11 Business process automation (BPA)
+- 9.6.12 IT task scheduling
+- 9.6.13 Document processing automation
+- 9.6.14 Automated reporting
+- 9.6.15 Hyperautomation
+- 9.6.16 AI-driven automation
+
+### 9.7 Software Testing and Quality Engineering → 9.2
+- 9.7.1 Test levels
+    - 9.7.1.1 unit
+    - 9.7.1.2 integration
+    - 9.7.1.3 system
+    - 9.7.1.4 acceptance
+    - 9.7.1.5 end-to-end
+- 9.7.2 Test design
+    - 9.7.2.1 equivalence partition
+    - 9.7.2.2 boundary value
+    - 9.7.2.3 decision table
+    - 9.7.2.4 state transition
+    - 9.7.2.5 property-based testing
+- 9.7.3 Quality attributes
+    - 9.7.3.1 performance
+    - 9.7.3.2 accessibility
+    - 9.7.3.3 reliability
+    - 9.7.3.4 interoperability
+    - 9.7.3.5 usability
+- 9.7.4 Testing tools
+    - 9.7.4.1 pytest
+    - 9.7.4.2 JUnit
+    - 9.7.4.3 NUnit
+    - 9.7.4.4 Playwright
+    - 9.7.4.5 Selenium
+    - 9.7.4.6 Cypress
+    - 9.7.4.7 k6
+- 9.7.5 Testing types
+    - 9.7.5.1 Unit
+    - 9.7.5.2 Integration
+    - 9.7.5.3 End-to-end
+- 9.7.6 Manual testing
+- 9.7.7 Automated testing
+- 9.7.8 Unit testing
+- 9.7.9 Integration testing
+    - 9.7.9.1 Integration scopes
+        - 9.7.9.1.1 Contract testing
+            - 9.7.9.1.1.1 Consumer-provider checks
+                - 9.7.9.1.1.1.1 Schema expectations
+                - 9.7.9.1.1.1.2 Backward compatibility
+                - 9.7.9.1.1.1.3 Contract drift
+- 9.7.10 System testing
+- 9.7.11 Functional testing
+- 9.7.12 Regression testing
+- 9.7.13 End-to-end testing
+- 9.7.14 Acceptance testing
+- 9.7.15 API testing
+- 9.7.16 Database testing
+- 9.7.17 Performance testing
+- 9.7.18 Load testing
+- 9.7.19 Stress testing
+- 9.7.20 Usability testing
+- 9.7.21 Accessibility testing
+- 9.7.22 Security testing
+- 9.7.23 Mobile application testing
+- 9.7.24 Cross-browser testing
+- 9.7.25 Test management
+- 9.7.26 Quality engineering
+
+### 9.8 Developer Toolchains and Build Engineering → 1.3, 9.1
+- 9.8.1 Developer environments
+    - 9.8.1.1 IDE
+    - 9.8.1.2 language server
+    - 9.8.1.3 build system
+    - 9.8.1.4 debugger
+    - 9.8.1.5 linter
+- 9.8.2 Build tooling
+    - 9.8.2.1 Make
+    - 9.8.2.2 CMake
+    - 9.8.2.3 Ninja
+    - 9.8.2.4 Bazel
+    - 9.8.2.5 Maven
+    - 9.8.2.6 Gradle
+- 9.8.3 Dependency and package management
+    - 9.8.3.1 npm
+    - 9.8.3.2 pip
+    - 9.8.3.3 Cargo
+    - 9.8.3.4 NuGet
+    - 9.8.3.5 package lock
+    - 9.8.3.6 dependency resolution
+
+## 10 Enterprise Information Systems and Business Technologies
+
+### 10.1 Enterprise Resource Planning → 10.5
+- 10.1.1 ERP modules
+    - 10.1.1.1 general ledger
+    - 10.1.1.2 procurement
+    - 10.1.1.3 inventory
+    - 10.1.1.4 production planning
+    - 10.1.1.5 sales order
+    - 10.1.1.6 project accounting
+- 10.1.2 Enterprise platforms
+    - 10.1.2.1 SAP S/4HANA
+    - 10.1.2.2 Oracle Fusion Cloud ERP
+    - 10.1.2.3 Microsoft Dynamics 365 Finance
+    - 10.1.2.4 NetSuite
+- 10.1.3 Financial management systems
+- 10.1.4 Accounting systems
+- 10.1.5 Procurement systems
+    - 10.1.5.1 Procure-to-pay
+        - 10.1.5.1.1 Invoice control
+            - 10.1.5.1.1.1 Three-way matching
+                - 10.1.5.1.1.1.1 Purchase-order lines
+                - 10.1.5.1.1.1.2 Goods receipts
+                - 10.1.5.1.1.1.3 Invoice exceptions
+- 10.1.6 Inventory management
+- 10.1.7 Manufacturing management
+- 10.1.8 Order management
+- 10.1.9 Asset management
+- 10.1.10 Enterprise planning
+- 10.1.11 Project accounting
+- 10.1.12 Enterprise reporting
+- 10.1.13 ERP implementation
+- 10.1.14 ERP customization
+- 10.1.15 ERP integration
+- 10.1.16 ERP administration
+
+### 10.2 Customer Relationship Management
+- 10.2.1 Pipeline and service objects
+    - 10.2.1.1 account
+    - 10.2.1.2 contact
+    - 10.2.1.3 lead
+    - 10.2.1.4 opportunity
+    - 10.2.1.5 quote
+    - 10.2.1.6 case
+    - 10.2.1.7 SLA timer
+- 10.2.2 CRM platforms
+    - 10.2.2.1 Salesforce
+    - 10.2.2.2 Dynamics 365 Sales
+    - 10.2.2.3 HubSpot
+- 10.2.3 Customer journey systems
+    - 10.2.3.1 consent record
+    - 10.2.3.2 contact history
+    - 10.2.3.3 segment
+    - 10.2.3.4 campaign attribution
+- 10.2.4 Customer information management
+    - 10.2.4.1 Customer records
+        - 10.2.4.1.1 Entity resolution
+            - 10.2.4.1.1.1 Record matching
+                - 10.2.4.1.1.1.1 Deterministic keys
+                - 10.2.4.1.1.1.2 Match thresholds
+                - 10.2.4.1.1.1.3 Duplicate review
+- 10.2.5 Sales management
+- 10.2.6 Lead management
+- 10.2.7 Opportunity management
+- 10.2.8 Customer service management
+- 10.2.9 Marketing automation
+- 10.2.10 Customer experience management
+- 10.2.11 Customer engagement
+- 10.2.12 Customer segmentation
+- 10.2.13 Customer analytics
+- 10.2.14 CRM integration
+- 10.2.15 CRM administration
+
+### 10.3 Supply Chain Management Technologies → 15.8
+- 10.3.1 Planning systems
+    - 10.3.1.1 demand signal
+    - 10.3.1.2 forecast horizon
+    - 10.3.1.3 safety stock
+    - 10.3.1.4 reorder point
+    - 10.3.1.5 allocation rule
+- 10.3.2 Warehouse objects
+    - 10.3.2.1 item master
+    - 10.3.2.2 lot
+    - 10.3.2.3 serial number
+    - 10.3.2.4 bin
+    - 10.3.2.5 pick wave
+    - 10.3.2.6 shipment notice
+- 10.3.3 Supply chain identifiers
+    - 10.3.3.1 GTIN
+    - 10.3.3.2 GLN
+    - 10.3.3.3 SSCC
+    - 10.3.3.4 GS1 EPCIS
+- 10.3.4 Supply chain planning
+- 10.3.5 Demand forecasting
+- 10.3.6 Inventory optimization
+- 10.3.7 Warehouse management systems (WMS)
+- 10.3.8 Transportation management systems (TMS)
+- 10.3.9 Order management systems (OMS)
+- 10.3.10 Supplier management
+- 10.3.11 Procurement technologies
+- 10.3.12 Logistics technologies
+- 10.3.13 Distribution management
+- 10.3.14 Supply chain visibility
+    - 10.3.14.1 Traceability events
+        - 10.3.14.1.1 Event exchange
+            - 10.3.14.1.1.1 Product movement records
+                - 10.3.14.1.1.1.1 Event time
+                - 10.3.14.1.1.1.2 Read point
+                - 10.3.14.1.1.1.3 Business location
+- 10.3.15 Supply chain analytics
+
+### 10.4 Human Resource Information Systems
+- 10.4.1 HR master data
+    - 10.4.1.1 worker
+    - 10.4.1.2 position
+    - 10.4.1.3 reporting line
+    - 10.4.1.4 cost center
+    - 10.4.1.5 effective date
+- 10.4.2 Payroll controls
+    - 10.4.2.1 earning code
+    - 10.4.2.2 deduction
+    - 10.4.2.3 withholding
+    - 10.4.2.4 time entry
+    - 10.4.2.5 pay period
+- 10.4.3 HR platforms
+    - 10.4.3.1 Workday
+    - 10.4.3.2 SAP SuccessFactors
+    - 10.4.3.3 Oracle HCM
+    - 10.4.3.4 UKG
+- 10.4.4 Employee information management
+    - 10.4.4.1 Employee lifecycle
+        - 10.4.4.1.1 Role changes
+            - 10.4.4.1.1.1 Record synchronization
+                - 10.4.4.1.1.1.1 Effective dating
+                - 10.4.4.1.1.1.2 Approvals
+                - 10.4.4.1.1.1.3 Downstream provisioning
+- 10.4.5 Human capital management (HCM)
+- 10.4.6 Recruitment systems
+- 10.4.7 Applicant tracking systems (ATS)
+- 10.4.8 Payroll systems
+- 10.4.9 Attendance management
+- 10.4.10 Workforce management
+- 10.4.11 Performance management
+- 10.4.12 Talent management
+- 10.4.13 Employee benefits management
+- 10.4.14 Learning management systems
+- 10.4.15 Workforce analytics
+
+### 10.5 Financial Information Systems → 10.1, 15.1, 15.15
+- 10.5.1 Core ledger
+    - 10.5.1.1 journal
+    - 10.5.1.2 chart of accounts
+    - 10.5.1.3 posting rule
+    - 10.5.1.4 settlement account
+    - 10.5.1.5 reconciliation status
+- 10.5.2 Payments and trade messaging
+    - 10.5.2.1 ISO 20022
+    - 10.5.2.2 SWIFT MT
+    - 10.5.2.3 payment instruction
+    - 10.5.2.4 confirmation
+    - 10.5.2.5 settlement status
+- 10.5.3 Financial crime systems
+    - 10.5.3.1 identity record
+    - 10.5.3.2 screening result
+    - 10.5.3.3 monitoring alert
+    - 10.5.3.4 investigation case
+    - 10.5.3.5 audit trail
+- 10.5.4 Banking information systems
+- 10.5.5 Accounting information systems
+    - 10.5.5.1 Accounting systems
+        - 10.5.5.1.1 General ledger
+            - 10.5.5.1.1.1 Posting controls
+                - 10.5.5.1.1.1.1 Journal validation
+                - 10.5.5.1.1.1.2 Period controls
+                - 10.5.5.1.1.1.3 Reconciliation
+- 10.5.6 Core banking platforms
+- 10.5.7 Payment processing systems
+- 10.5.8 Digital payment platforms
+- 10.5.9 Treasury management
+- 10.5.10 Trade finance systems
+- 10.5.11 Financial reporting systems
+- 10.5.12 Investment management systems
+- 10.5.13 Insurance information systems
+- 10.5.14 Fraud detection systems
+- 10.5.15 AML and KYC systems
+- 10.5.16 Financial risk systems
+- 10.5.17 Regulatory technology (RegTech)
+
+### 10.6 Enterprise Content and Document Management → 16.3
+- 10.6.1 Document repository
+    - 10.6.1.1 version
+    - 10.6.1.2 content type
+    - 10.6.1.3 metadata
+    - 10.6.1.4 permission
+    - 10.6.1.5 search index
+- 10.6.2 Record preservation
+    - 10.6.2.1 retention rule
+    - 10.6.2.2 legal hold
+    - 10.6.2.3 archival package
+    - 10.6.2.4 disposition certificate
+- 10.6.3 Content platforms
+    - 10.6.3.1 SharePoint
+    - 10.6.3.2 OpenText
+    - 10.6.3.3 Alfresco
+    - 10.6.3.4 Box
+- 10.6.4 Document management systems
+- 10.6.5 Enterprise content management
+- 10.6.6 Digital asset management
+- 10.6.7 Records management
+    - 10.6.7.1 Records lifecycle
+        - 10.6.7.1.1 Disposition
+            - 10.6.7.1.1.1 Retention controls
+                - 10.6.7.1.1.1.1 Retention schedules
+                - 10.6.7.1.1.1.2 Hold exceptions
+                - 10.6.7.1.1.1.3 Disposition audit
+- 10.6.8 Electronic signatures
+- 10.6.9 Document workflow
+- 10.6.10 Document classification
+- 10.6.11 Document retention
+- 10.6.12 Optical character recognition
+- 10.6.13 Enterprise search
+- 10.6.14 Collaboration management
+- 10.6.15 Knowledge repositories
+
+### 10.7 Business Process Management → 10.9
+- 10.7.1 BPMN elements
+    - 10.7.1.1 start event
+    - 10.7.1.2 intermediate event
+    - 10.7.1.3 end event
+    - 10.7.1.4 activity
+    - 10.7.1.5 sequence flow
+    - 10.7.1.6 gateway
+    - 10.7.1.7 pool
+    - 10.7.1.8 lane
+- 10.7.2 Process mining
+    - 10.7.2.1 case ID
+    - 10.7.2.2 activity label
+    - 10.7.2.3 timestamp
+    - 10.7.2.4 directly-follows graph
+    - 10.7.2.5 conformance checking
+- 10.7.3 Decision systems
+    - 10.7.3.1 DMN
+    - 10.7.3.2 decision table
+    - 10.7.3.3 input data
+    - 10.7.3.4 decision service
+- 10.7.4 Business process modeling
+    - 10.7.4.1 Workflow design
+        - 10.7.4.1.1 Decision points
+            - 10.7.4.1.1.1 Process gateways
+                - 10.7.4.1.1.1.1 Exclusive branches
+                - 10.7.4.1.1.1.2 Parallel branches
+                - 10.7.4.1.1.1.3 Join behavior
+- 10.7.5 Business process analysis
+- 10.7.6 Business process design
+- 10.7.7 Business process reengineering
+- 10.7.8 Process optimization
+- 10.7.9 Process automation
+- 10.7.10 Task mining
+- 10.7.11 Workflow management
+- 10.7.12 Business rules engines
+- 10.7.13 Decision management
+- 10.7.14 Process performance monitoring
+
+### 10.8 Enterprise Architecture → 1.10
+- 10.8.1 Architecture frameworks
+    - 10.8.1.1 TOGAF
+    - 10.8.1.2 ArchiMate
+    - 10.8.1.3 Zachman Framework
+- 10.8.2 Architecture artifacts
+    - 10.8.2.1 capability map
+    - 10.8.2.2 application portfolio
+    - 10.8.2.3 architecture decision record
+    - 10.8.2.4 reference architecture
+    - 10.8.2.5 transition state
+- 10.8.3 Governance
+    - 10.8.3.1 design authority
+    - 10.8.3.2 exception workflow
+    - 10.8.3.3 architecture principle
+    - 10.8.3.4 lifecycle stage
+- 10.8.4 Business architecture
+- 10.8.5 Application architecture
+- 10.8.6 Data architecture
+- 10.8.7 Information architecture
+- 10.8.8 Technology architecture
+- 10.8.9 Infrastructure architecture
+- 10.8.10 Security architecture
+- 10.8.11 Integration architecture
+- 10.8.12 Solution architecture
+- 10.8.13 Enterprise architecture frameworks
+- 10.8.14 Architecture governance
+    - 10.8.14.1 Enterprise roadmaps
+        - 10.8.14.1.1 Capability mapping
+            - 10.8.14.1.1.1 Gap assessment
+                - 10.8.14.1.1.1.1 Current state
+                - 10.8.14.1.1.1.2 Target state
+                - 10.8.14.1.1.1.3 Transition dependencies
+- 10.8.15 Technology roadmaps
+- 10.8.16 Application portfolio management
+- 10.8.17 Technology standardization
+
+### 10.9 Enterprise Middleware and Business Interchange → 2.5, 10.7
+- 10.9.1 Industry interchange
+    - 10.9.1.1 EDI X12
+    - 10.9.1.2 UN/EDIFACT
+    - 10.9.1.3 AS2
+    - 10.9.1.4 SFTP
+    - 10.9.1.5 managed file transfer
+- 10.9.2 Enterprise integration middleware
+    - 10.9.2.1 API gateway
+    - 10.9.2.2 message broker
+    - 10.9.2.3 event bus
+    - 10.9.2.4 enterprise service bus
+    - 10.9.2.5 integration platform
+- 10.9.3 Integration controls
+    - 10.9.3.1 message identifier
+    - 10.9.3.2 correlation identifier
+    - 10.9.3.3 schema validation
+    - 10.9.3.4 retry policy
+    - 10.9.3.5 replay tracking
+
+## 11 IT Management, Governance and Service Delivery
+
+### 11.1 IT Service Management → 11.2, 11.8
+- 11.1.1 ITIL practices
+    - 11.1.1.1 incident management
+    - 11.1.1.2 problem management
+    - 11.1.1.3 change enablement
+    - 11.1.1.4 service request management
+    - 11.1.1.5 service level management
+- 11.1.2 Service operations records
+    - 11.1.2.1 ticket
+    - 11.1.2.2 priority
+    - 11.1.2.3 request catalog
+    - 11.1.2.4 configuration item
+    - 11.1.2.5 known error
+- 11.1.3 Service platforms
+    - 11.1.3.1 ServiceNow
+    - 11.1.3.2 Jira Service Management
+    - 11.1.3.3 BMC Helix
+- 11.1.4 Service strategy
+- 11.1.5 Service design
+- 11.1.6 Service transition
+- 11.1.7 Service operations
+- 11.1.8 Service improvement
+- 11.1.9 Incident management
+    - 11.1.9.1 Incident handling
+        - 11.1.9.1.1 Service restoration
+            - 11.1.9.1.1.1 Operational triage
+                - 11.1.9.1.1.1.1 Impact and urgency
+                - 11.1.9.1.1.1.2 Escalation paths
+                - 11.1.9.1.1.1.3 Major incident coordination
+- 11.1.10 Problem management
+- 11.1.11 Change management
+- 11.1.12 Service request management
+- 11.1.13 Service catalog management
+- 11.1.14 Configuration management
+- 11.1.15 Release management
+- 11.1.16 Service-level management
+- 11.1.17 Knowledge management
+- 11.1.18 Configuration management databases (CMDB)
+
+### 11.2 IT Operations Management → 11.1
+- 11.2.1 Operations instrumentation
+    - 11.2.1.1 health check
+    - 11.2.1.2 alert
+    - 11.2.1.3 event correlation
+    - 11.2.1.4 maintenance window
+    - 11.2.1.5 escalation policy
+- 11.2.2 Operations domains
+    - 11.2.2.1 workload scheduling
+    - 11.2.2.2 production support
+    - 11.2.2.3 patching
+    - 11.2.2.4 capacity management
+    - 11.2.2.5 availability management
+- 11.2.3 Infrastructure operations
+- 11.2.4 Application operations
+- 11.2.5 Cloud operations
+- 11.2.6 Network operations
+- 11.2.7 IT event management
+    - 11.2.7.1 Event processing
+        - 11.2.7.1.1 Operational alerts
+            - 11.2.7.1.1.1 Noise reduction
+                - 11.2.7.1.1.1.1 Deduplication
+                - 11.2.7.1.1.1.2 Correlation windows
+                - 11.2.7.1.1.1.3 Maintenance suppression
+- 11.2.8 IT resource monitoring
+- 11.2.9 IT discovery
+- 11.2.10 Service mapping
+- 11.2.11 Operational automation
+- 11.2.12 Capacity management
+- 11.2.13 Availability management
+- 11.2.14 AIOps
+
+### 11.3 IT Asset Management → 5.4, 11.9
+- 11.3.1 Asset records
+    - 11.3.1.1 hardware inventory
+    - 11.3.1.2 software inventory
+    - 11.3.1.3 serial number
+    - 11.3.1.4 license entitlement
+    - 11.3.1.5 lifecycle status
+- 11.3.2 Asset controls
+    - 11.3.2.1 discovery
+    - 11.3.2.2 reconciliation
+    - 11.3.2.3 contract matching
+    - 11.3.2.4 renewal
+    - 11.3.2.5 secure disposal
+- 11.3.3 Hardware asset management
+- 11.3.4 Software asset management
+- 11.3.5 Cloud asset management
+- 11.3.6 License management
+- 11.3.7 Technology inventory
+- 11.3.8 Asset procurement
+- 11.3.9 Asset tracking
+- 11.3.10 Asset lifecycle management
+    - 11.3.10.1 Inventory reconciliation
+        - 11.3.10.1.1 Asset identification
+            - 11.3.10.1.1.1 Record completeness
+                - 11.3.10.1.1.1.1 Asset owner
+                - 11.3.10.1.1.1.2 Location
+                - 11.3.10.1.1.1.3 Lifecycle state
+- 11.3.11 Software license compliance
+- 11.3.12 Asset disposal
+- 11.3.13 Configuration inventory
+
+### 11.4 IT Project and Program Management
+- 11.4.1 Project controls
+    - 11.4.1.1 scope baseline
+    - 11.4.1.2 work breakdown structure
+    - 11.4.1.3 dependency
+    - 11.4.1.4 milestone
+    - 11.4.1.5 critical path
+    - 11.4.1.6 issue log
+- 11.4.2 Delivery approaches
+    - 11.4.2.1 predictive
+    - 11.4.2.2 Agile
+    - 11.4.2.3 Scrum
+    - 11.4.2.4 Kanban
+    - 11.4.2.5 hybrid
+- 11.4.3 Portfolio governance
+    - 11.4.3.1 business case
+    - 11.4.3.2 prioritization
+    - 11.4.3.3 stage gate
+    - 11.4.3.4 benefits realization
+- 11.4.4 Project planning
+- 11.4.5 Scope management
+- 11.4.6 Schedule management
+    - 11.4.6.1 Planning
+        - 11.4.6.1.1 Scheduling
+            - 11.4.6.1.1.1 Critical-path analysis
+                - 11.4.6.1.1.1.1 Dependencies
+                - 11.4.6.1.1.1.2 Float
+                - 11.4.6.1.1.1.3 Schedule baseline
+- 11.4.7 Cost management
+- 11.4.8 Resource management
+- 11.4.9 Stakeholder management
+- 11.4.10 Risk management
+- 11.4.11 Quality management
+- 11.4.12 Agile project management
+- 11.4.13 Scrum
+- 11.4.14 Kanban
+- 11.4.15 Waterfall
+- 11.4.16 Program management
+- 11.4.17 Portfolio management
+- 11.4.18 Product management
+
+### 11.5 IT Strategy and Digital Transformation → 11.8
+- 11.5.1 Strategy artifacts
+    - 11.5.1.1 operating model
+    - 11.5.1.2 capability baseline
+    - 11.5.1.3 target-state architecture
+    - 11.5.1.4 investment portfolio
+- 11.5.2 Transformation mechanisms
+    - 11.5.2.1 process redesign
+    - 11.5.2.2 modernization
+    - 11.5.2.3 change enablement
+    - 11.5.2.4 adoption measurement
+    - 11.5.2.5 value realization
+- 11.5.3 Technology strategy
+- 11.5.4 Digital strategy
+- 11.5.5 IT operating models
+- 11.5.6 Technology innovation
+- 11.5.7 Technology adoption
+- 11.5.8 Technology modernization
+- 11.5.9 Legacy system transformation
+- 11.5.10 Digital transformation
+    - 11.5.10.1 Change enablement
+        - 11.5.10.1.1 Adoption measurement
+            - 11.5.10.1.1.1 Benefits tracking
+                - 11.5.10.1.1.1.1 Baseline metrics
+                - 11.5.10.1.1.1.2 Target outcomes
+                - 11.5.10.1.1.1.3 Adoption indicators
+- 11.5.11 Digital maturity assessment
+- 11.5.12 Organizational change management
+- 11.5.13 Technology investment management
+- 11.5.14 IT financial management
+- 11.5.15 Technology sourcing
+- 11.5.16 Technology vendor management
+
+### 11.6 IT Support and End-User Computing
+- 11.6.1 Endpoint management
+    - 11.6.1.1 enrollment
+    - 11.6.1.2 inventory
+    - 11.6.1.3 configuration profile
+    - 11.6.1.4 application deployment
+    - 11.6.1.5 remote support
+    - 11.6.1.6 Managed devices
+        - 11.6.1.6.1 Device compliance
+            - 11.6.1.6.1.1 Lifecycle controls
+                - 11.6.1.6.1.1.1 Enrollment
+                - 11.6.1.6.1.1.2 Configuration profiles
+                - 11.6.1.6.1.1.3 Device retirement
+- 11.6.2 Workspace technologies
+    - 11.6.2.1 MDM
+    - 11.6.2.2 UEM
+    - 11.6.2.3 VDI
+    - 11.6.2.4 digital employee experience
+- 11.6.3 Endpoint platforms
+    - 11.6.3.1 Microsoft Intune
+    - 11.6.3.2 Jamf
+    - 11.6.3.3 Omnissa Horizon
+- 11.6.4 Help desk support
+- 11.6.5 Service desk support
+- 11.6.6 Desktop support
+- 11.6.7 Technical support
+- 11.6.8 Remote support
+- 11.6.9 Mobile device management (MDM)
+- 11.6.10 Unified endpoint management (UEM)
+- 11.6.11 Software deployment
+- 11.6.12 Device provisioning
+- 11.6.13 User account support
+- 11.6.14 Hardware troubleshooting
+- 11.6.15 Software troubleshooting
+- 11.6.16 Workplace technology support
+
+### 11.7 Business Continuity and Disaster Recovery → 5.6, 7.2
+- 11.7.1 Continuity planning
+    - 11.7.1.1 business impact analysis
+    - 11.7.1.2 critical process
+    - 11.7.1.3 minimum service level
+    - 11.7.1.4 dependency inventory
+- 11.7.2 Recovery objectives
+    - 11.7.2.1 RTO
+    - 11.7.2.2 RPO
+    - 11.7.2.3 maximum tolerable downtime
+- 11.7.3 Recovery design
+    - 11.7.3.1 immutable backup
+    - 11.7.3.2 offsite copy
+    - 11.7.3.3 recovery runbook
+    - 11.7.3.4 restore test
+    - 11.7.3.5 failover exercise
+- 11.7.4 Business impact analysis
+- 11.7.5 Business continuity planning
+- 11.7.6 Disaster recovery planning
+- 11.7.7 Backup management
+- 11.7.8 Data restoration
+- 11.7.9 System recovery
+- 11.7.10 Infrastructure recovery
+- 11.7.11 Application recovery
+- 11.7.12 Recovery time objectives (RTO)
+- 11.7.13 Recovery point objectives (RPO)
+- 11.7.14 Crisis management
+- 11.7.15 Emergency response
+- 11.7.16 Operational resilience
+- 11.7.17 Technology resilience
+- 11.7.18 Disaster recovery testing
+    - 11.7.18.1 Recovery planning
+        - 11.7.18.1.1 Recovery objectives
+            - 11.7.18.1.1.1 Recovery validation
+                - 11.7.18.1.1.1.1 RTO
+                - 11.7.18.1.1.1.2 RPO
+                - 11.7.18.1.1.1.3 Restore validation
+
+### 11.8 IT Product and Service Design → 11.1, 11.5
+- 11.8.1 Product portfolio
+    - 11.8.1.1 offering
+    - 11.8.1.2 capability
+    - 11.8.1.3 release train
+    - 11.8.1.4 customer segment
+    - 11.8.1.5 product lifecycle
+- 11.8.2 Product planning
+    - 11.8.2.1 outcome
+    - 11.8.2.2 opportunity
+    - 11.8.2.3 prioritization
+    - 11.8.2.4 acceptance criteria
+    - 11.8.2.5 adoption metric
+- 11.8.3 Service design
+    - 11.8.3.1 service blueprint
+    - 11.8.3.2 journey
+    - 11.8.3.3 stakeholder map
+    - 11.8.3.4 service evidence
+
+### 11.9 Technology Procurement and Supplier Management → 8.9, 11.3
+- 11.9.1 Technology procurement
+    - 11.9.1.1 RFI
+    - 11.9.1.2 RFP
+    - 11.9.1.3 requirements matrix
+    - 11.9.1.4 evaluation scorecard
+    - 11.9.1.5 acceptance terms
+- 11.9.2 Supplier governance
+    - 11.9.2.1 due diligence
+    - 11.9.2.2 service commitment
+    - 11.9.2.3 fourth-party inventory
+    - 11.9.2.4 concentration risk
+    - 11.9.2.5 exit strategy
+- 11.9.3 Contract controls
+    - 11.9.3.1 audit right
+    - 11.9.3.2 change notification
+    - 11.9.3.3 incident notification
+    - 11.9.3.4 data return
+    - 11.9.3.5 termination assistance
+
+## 12 Embedded Systems, Industrial and Physical Technologies
+
+### 12.1 Embedded Systems → 4.7, 12.2
+- 12.1.1 Microcontroller subsystems
+    - 12.1.1.1 timer
+    - 12.1.1.2 watchdog
+    - 12.1.1.3 GPIO
+    - 12.1.1.4 ADC
+    - 12.1.1.5 PWM
+    - 12.1.1.6 interrupt controller
+- 12.1.2 Serial interfaces
+    - 12.1.2.1 UART
+    - 12.1.2.2 SPI
+    - 12.1.2.3 I²C
+    - 12.1.2.4 CAN
+    - 12.1.2.5 LIN
+- 12.1.3 Embedded runtime
+    - 12.1.3.1 bare metal
+    - 12.1.3.2 bootloader
+    - 12.1.3.3 FreeRTOS
+    - 12.1.3.4 Zephyr
+    - 12.1.3.5 interrupt service routine
+    - 12.1.3.6 real-time scheduling
+- 12.1.4 Microcontrollers
+- 12.1.5 Microprocessors
+- 12.1.6 Firmware engineering
+- 12.1.7 Embedded programming
+- 12.1.8 Embedded operating systems
+- 12.1.9 Real-time systems
+    - 12.1.9.1 Real-time execution
+        - 12.1.9.1.1 Scheduling
+            - 12.1.9.1.1.1 Timing analysis
+                - 12.1.9.1.1.1.1 Deadlines
+                - 12.1.9.1.1.1.2 Worst-case execution time
+                - 12.1.9.1.1.1.3 Priority inversion
+- 12.1.10 Hardware interfaces
+- 12.1.11 Sensor integration
+- 12.1.12 Device drivers
+- 12.1.13 Power management
+- 12.1.14 Embedded networking
+- 12.1.15 Embedded security
+
+### 12.2 Internet of Things → 7.3, 12.1
+- 12.2.1 Device connectivity
+    - 12.2.1.1 Bluetooth Low Energy
+    - 12.2.1.2 Zigbee
+    - 12.2.1.3 Thread
+    - 12.2.1.4 Matter
+    - 12.2.1.5 LoRaWAN
+    - 12.2.1.6 NB-IoT
+- 12.2.2 Messaging protocols
+    - 12.2.2.1 MQTT
+    - 12.2.2.2 CoAP
+    - 12.2.2.3 AMQP
+    - 12.2.2.4 device twin
+    - 12.2.2.5 telemetry topic
+- 12.2.3 Device lifecycle
+    - 12.2.3.1 identity enrollment
+    - 12.2.3.2 provisioning
+    - 12.2.3.3 signed update
+    - 12.2.3.4 fleet monitoring
+    - 12.2.3.5 secure retirement
+- 12.2.4 Connected devices
+- 12.2.5 Smart sensors
+- 12.2.6 Smart actuators
+- 12.2.7 IoT gateways
+- 12.2.8 IoT platforms
+- 12.2.9 IoT communication protocols
+- 12.2.10 IoT device management
+    - 12.2.10.1 Device onboarding
+        - 12.2.10.1.1 Identity enrollment
+            - 12.2.10.1.1.1 Device trust
+                - 12.2.10.1.1.1.1 Unique identifiers
+                - 12.2.10.1.1.1.2 Credential provisioning
+                - 12.2.10.1.1.1.3 Lifecycle rotation
+- 12.2.11 IoT data processing
+- 12.2.12 Consumer IoT
+- 12.2.13 Industrial IoT (IIoT)
+- 12.2.14 Internet of Medical Things (IoMT)
+- 12.2.15 Smart homes
+- 12.2.16 Smart buildings
+- 12.2.17 Smart cities
+- 12.2.18 IoT security
+
+### 12.3 Operational Technology → 15.9
+- 12.3.1 Industrial control systems
+    - 12.3.1.1 PLC
+    - 12.3.1.2 RTU
+    - 12.3.1.3 SCADA
+    - 12.3.1.4 DCS
+    - 12.3.1.5 HMI
+    - 12.3.1.6 historian
+- 12.3.2 Industrial communication
+    - 12.3.2.1 OPC UA
+    - 12.3.2.2 Modbus
+    - 12.3.2.3 DNP3
+    - 12.3.2.4 EtherNet/IP
+    - 12.3.2.5 PROFINET
+- 12.3.3 OT protection
+    - 12.3.3.1 safety zones
+    - 12.3.3.2 conduits
+    - 12.3.3.3 network segmentation
+    - 12.3.3.4 IEC 62443
+    - 12.3.3.5 asset inventory
+- 12.3.4 Industrial control systems (ICS)
+- 12.3.5 Supervisory control and data acquisition (SCADA)
+- 12.3.6 Programmable logic controllers (PLC)
+- 12.3.7 Distributed control systems (DCS)
+- 12.3.8 Human-machine interfaces (HMI)
+- 12.3.9 Remote terminal units (RTU)
+- 12.3.10 Industrial networking
+- 12.3.11 Industrial communication protocols
+- 12.3.12 Process control systems
+- 12.3.13 Manufacturing execution systems (MES)
+- 12.3.14 Industrial automation
+- 12.3.15 Safety instrumented systems
+- 12.3.16 Industrial cybersecurity
+    - 12.3.16.1 System architecture
+        - 12.3.16.1.1 Segmentation
+            - 12.3.16.1.1.1 Zone boundaries
+                - 12.3.16.1.1.1.1 Asset grouping
+                - 12.3.16.1.1.1.2 Allowed flows
+                - 12.3.16.1.1.1.3 Remote-access oversight
+
+### 12.4 Cyber-Physical Systems → 4.7, 12.6
+- 12.4.1 Sensor-to-control loop
+    - 12.4.1.1 sensor fusion
+    - 12.4.1.2 state estimation
+    - 12.4.1.3 controller
+    - 12.4.1.4 actuator
+    - 12.4.1.5 feedback
+- 12.4.2 Safety properties
+    - 12.4.2.1 timing deadline
+    - 12.4.2.2 fault detection
+    - 12.4.2.3 watchdog
+    - 12.4.2.4 redundant channel
+    - 12.4.2.5 fail-safe state
+- 12.4.3 Modeling and assurance
+    - 12.4.3.1 hybrid automata
+    - 12.4.3.2 temporal logic
+    - 12.4.3.3 hardware-in-the-loop simulation
+    - 12.4.3.4 traceability
+- 12.4.4 Physical system integration
+- 12.4.5 Sensor networks
+- 12.4.6 Actuator systems
+- 12.4.7 Feedback control systems
+    - 12.4.7.1 Timing and synchronization
+        - 12.4.7.1.1 Control loops
+            - 12.4.7.1.1.1 Timing dependencies
+                - 12.4.7.1.1.1.1 Sampling interval
+                - 12.4.7.1.1.1.2 Control latency
+                - 12.4.7.1.1.1.3 Jitter
+- 12.4.8 Real-time monitoring
+- 12.4.9 Autonomous control
+- 12.4.10 Intelligent infrastructure
+- 12.4.11 Digital-physical integration
+- 12.4.12 Critical infrastructure systems
+- 12.4.13 Cyber-physical security
+- 12.4.14 Safety engineering
+- 12.4.15 System resilience
+
+### 12.5 Digital Twins and Simulation → 15.17
+- 12.5.1 Model types
+    - 12.5.1.1 physics-based
+    - 12.5.1.2 statistical
+    - 12.5.1.3 discrete-event
+    - 12.5.1.4 agent-based
+    - 12.5.1.5 hybrid
+- 12.5.2 Simulation processes
+    - 12.5.2.1 calibration
+    - 12.5.2.2 parameter estimation
+    - 12.5.2.3 verification
+    - 12.5.2.4 validation
+    - 12.5.2.5 uncertainty quantification
+- 12.5.3 Twin synchronization
+    - 12.5.3.1 telemetry feed
+    - 12.5.3.2 asset identity
+    - 12.5.3.3 time alignment
+    - 12.5.3.4 state update
+- 12.5.4 Physical system modeling
+- 12.5.5 Virtual system representations
+- 12.5.6 Real-time synchronization
+    - 12.5.6.1 Model and data integration
+        - 12.5.6.1.1 Synchronization controls
+            - 12.5.6.1.1.1 Model fidelity
+                - 12.5.6.1.1.1.1 Input freshness
+                - 12.5.6.1.1.1.2 Calibration
+                - 12.5.6.1.1.1.3 Uncertainty bounds
+- 12.5.7 Process simulation
+- 12.5.8 Manufacturing simulation
+- 12.5.9 Predictive maintenance
+- 12.5.10 Digital twin platforms
+- 12.5.11 Industrial digital twins
+- 12.5.12 Infrastructure digital twins
+- 12.5.13 Healthcare digital twins
+- 12.5.14 Simulation-based optimization
+- 12.5.15 Virtual commissioning
+
+### 12.6 Industrial Automation and Smart Manufacturing → 12.4
+- 12.6.1 Manufacturing systems
+    - 12.6.1.1 MES
+    - 12.6.1.2 SCADA integration
+    - 12.6.1.3 manufacturing operations management
+    - 12.6.1.4 computerized maintenance management
+- 12.6.2 Production data
+    - 12.6.2.1 bill of materials
+    - 12.6.2.2 process route
+    - 12.6.2.3 production order
+    - 12.6.2.4 quality record
+    - 12.6.2.5 OEE
+- 12.6.3 Industrial engineering
+    - 12.6.3.1 machine vision inspection
+    - 12.6.3.2 preventive maintenance
+    - 12.6.3.3 digital thread
+    - 12.6.3.4 traceability
+- 12.6.4 Factory automation
+- 12.6.5 Industrial robotics
+- 12.6.6 Machine automation
+- 12.6.7 Computer-integrated manufacturing
+- 12.6.8 Smart factories
+- 12.6.9 Industry 4.0
+- 12.6.10 Industry 5.0
+- 12.6.11 Predictive maintenance
+- 12.6.12 Computer-aided design (CAD)
+- 12.6.13 Computer-aided manufacturing (CAM)
+- 12.6.14 Product lifecycle management (PLM)
+- 12.6.15 Manufacturing analytics
+    - 12.6.15.1 Production monitoring
+        - 12.6.15.1.1 Equipment effectiveness
+            - 12.6.15.1.1.1 OEE factors
+                - 12.6.15.1.1.1.1 Availability
+                - 12.6.15.1.1.1.2 Performance
+                - 12.6.15.1.1.1.3 Quality
+- 12.6.16 Additive manufacturing
+- 12.6.17 Industrial machine vision
+
+## 13 Human-Computer Interaction and Digital Experience
+
+### 13.1 Human-Computer Interaction → 13.2, 13.4
+- 13.1.1 Interaction models
+    - 13.1.1.1 direct manipulation
+    - 13.1.1.2 command interface
+    - 13.1.1.3 conversational interface
+    - 13.1.1.4 multimodal interaction
+- 13.1.2 Human factors
+    - 13.1.2.1 mental model
+    - 13.1.2.2 cognitive load
+    - 13.1.2.3 feedback
+    - 13.1.2.4 affordance
+    - 13.1.2.5 human error
+- 13.1.3 Usability research
+    - 13.1.3.1 task analysis
+    - 13.1.3.2 think-aloud
+    - 13.1.3.3 heuristic evaluation
+    - 13.1.3.4 accessibility evaluation
+- 13.1.4 Human-centered computing
+- 13.1.5 Human-centered design
+- 13.1.6 Interaction design
+- 13.1.7 Cognitive ergonomics
+- 13.1.8 Human factors engineering
+- 13.1.9 Interface design
+- 13.1.10 Usability engineering
+    - 13.1.10.1 Usability evaluation
+        - 13.1.10.1.1 Task-based testing
+            - 13.1.10.1.1.1 Observation and scoring
+                - 13.1.10.1.1.1.1 Task completion
+                - 13.1.10.1.1.1.2 Time on task
+                - 13.1.10.1.1.1.3 Observed errors
+- 13.1.11 Human-computer communication
+- 13.1.12 Multimodal interaction
+- 13.1.13 Voice interfaces
+- 13.1.14 Gesture-based interaction
+- 13.1.15 Assistive technologies
+
+### 13.2 User Interface and User Experience → 2.1, 13.1
+- 13.2.1 Design-system elements
+    - 13.2.1.1 token
+    - 13.2.1.2 component
+    - 13.2.1.3 variant
+    - 13.2.1.4 layout
+    - 13.2.1.5 typography scale
+    - 13.2.1.6 color role
+- 13.2.2 Accessibility
+    - 13.2.2.1 WCAG
+    - 13.2.2.2 accessible name
+    - 13.2.2.3 keyboard focus
+    - 13.2.2.4 contrast
+    - 13.2.2.5 screen reader
+    - 13.2.2.6 text alternatives
+- 13.2.3 Experience artifacts
+    - 13.2.3.1 information architecture
+    - 13.2.3.2 journey map
+    - 13.2.3.3 wireframe
+    - 13.2.3.4 navigation model
+- 13.2.4 Interface design
+- 13.2.5 Accessible interfaces
+    - 13.2.5.1 Web Content Accessibility Guidelines
+        - 13.2.5.1.1 Perceivable
+        - 13.2.5.1.2 Operable
+        - 13.2.5.1.3 Understandable
+        - 13.2.5.1.4 Robust
+- 13.2.6 User interface design
+- 13.2.7 User experience design
+- 13.2.8 User research
+- 13.2.9 Information architecture
+- 13.2.10 Interaction design
+- 13.2.11 Visual design
+- 13.2.12 Wireframing
+- 13.2.13 Prototyping
+- 13.2.14 Design systems
+- 13.2.15 Usability testing
+- 13.2.16 Customer journey mapping
+- 13.2.17 Responsive design
+- 13.2.18 Accessibility design
+    - 13.2.18.1 Keyboard and focus
+        - 13.2.18.1.1 Focus visibility
+            - 13.2.18.1.1.1 Accessible focus behavior
+                - 13.2.18.1.1.1.1 Visible indicators
+                - 13.2.18.1.1.1.2 Focus not obscured
+                - 13.2.18.1.1.1.3 Logical focus order
+        - 13.2.18.1.2 Keyboard focus criteria
+            - 13.2.18.1.2.1 Focus Visible (2.4.7, AA)
+            - 13.2.18.1.2.2 Focus Not Obscured Minimum (2.4.11, AA)
+                - 13.2.18.1.2.2.1 Obscuration boundary
+            - 13.2.18.1.2.3 Focus Not Obscured Enhanced (2.4.12, AAA)
+            - 13.2.18.1.2.4 Focus Appearance (2.4.13, AAA)
+                - 13.2.18.1.2.4.1 Indicator area
+                - 13.2.18.1.2.4.2 State contrast
+        - 13.2.18.1.3 Focus Order (2.4.3, A)
+- 13.2.19 Design thinking
+
+### 13.3 Computer Graphics and Multimedia → 2.4, 15.10
+- 13.3.1 Rendering pipeline
+    - 13.3.1.1 vertex processing
+    - 13.3.1.2 rasterization
+    - 13.3.1.3 fragment shading
+    - 13.3.1.4 depth buffer
+    - 13.3.1.5 blending
+- 13.3.2 Graphics APIs
+    - 13.3.2.1 OpenGL
+    - 13.3.2.2 Vulkan
+    - 13.3.2.3 Direct3D
+    - 13.3.2.4 Metal
+    - 13.3.2.5 WebGPU
+- 13.3.3 Multimedia formats
+    - 13.3.3.1 PNG
+    - 13.3.3.2 JPEG
+    - 13.3.3.3 SVG
+    - 13.3.3.4 WAV
+    - 13.3.3.5 FLAC
+    - 13.3.3.6 MP4
+    - 13.3.3.7 WebM
+- 13.3.4 Image models
+    - 13.3.4.1 raster
+    - 13.3.4.2 vector
+    - 13.3.4.3 pixel
+    - 13.3.4.4 alpha channel
+    - 13.3.4.5 color space
+- 13.3.5 Web graphics
+    - 13.3.5.1 SVG
+    - 13.3.5.2 Canvas
+    - 13.3.5.3 Colors
+    - 13.3.5.4 Icons
+- 13.3.6 Two-dimensional graphics
+- 13.3.7 Three-dimensional graphics
+- 13.3.8 Computer animation
+- 13.3.9 Image processing
+- 13.3.10 Digital imaging
+- 13.3.11 Audio processing
+- 13.3.12 Video processing
+- 13.3.13 Graphics rendering
+    - 13.3.13.1 Rendering pipelines
+        - 13.3.13.1.1 Rasterization
+            - 13.3.13.1.1.1 Anti-aliasing
+                - 13.3.13.1.1.1.1 Coverage samples
+                - 13.3.13.1.1.1.2 Multisample anti-aliasing
+                - 13.3.13.1.1.1.3 Resolve step
+- 13.3.14 Visual effects
+- 13.3.15 Multimedia systems
+- 13.3.16 Digital content creation
+- 13.3.17 Interactive visualization
+
+### 13.4 Extended Reality → 13.1
+- 13.4.1 Reality modalities
+    - 13.4.1.1 virtual reality
+    - 13.4.1.2 augmented reality
+    - 13.4.1.3 mixed reality
+- 13.4.2 Spatial tracking
+    - 13.4.2.1 six degrees of freedom
+    - 13.4.2.2 pose
+    - 13.4.2.3 anchor
+    - 13.4.2.4 spatial mapping
+    - 13.4.2.5 hand tracking
+- 13.4.3 Runtime interfaces
+    - 13.4.3.1 OpenXR
+    - 13.4.3.2 WebXR
+    - 13.4.3.3 compositor
+    - 13.4.3.4 frame timing
+    - 13.4.3.5 reprojection
+- 13.4.4 Virtual reality (VR)
+- 13.4.5 Augmented reality (AR)
+- 13.4.6 Mixed reality (MR)
+- 13.4.7 Spatial computing
+- 13.4.8 Immersive computing
+- 13.4.9 Virtual environments
+- 13.4.10 Immersive interfaces
+- 13.4.11 Motion tracking
+    - 13.4.11.1 Spatial tracking
+        - 13.4.11.1.1 Pose estimation
+            - 13.4.11.1.1.1 Registration quality
+                - 13.4.11.1.1.1.1 Tracking drift
+                - 13.4.11.1.1.1.2 Coordinate frames
+                - 13.4.11.1.1.1.3 Re-localization
+- 13.4.12 Haptic technologies
+- 13.4.13 Virtual collaboration
+- 13.4.14 Immersive simulation
+- 13.4.15 Digital worlds
+
+## 14 Emerging and Advanced Computing Technologies
+
+### 14.1 Quantum Computing → 8.7
+- 14.1.1 Quantum circuit model
+    - 14.1.1.1 qubit
+    - 14.1.1.2 register
+    - 14.1.1.3 measurement
+    - 14.1.1.4 superposition
+    - 14.1.1.5 entanglement
+- 14.1.2 Quantum gates
+    - 14.1.2.1 Pauli-X
+    - 14.1.2.2 Pauli-Y
+    - 14.1.2.3 Pauli-Z
+    - 14.1.2.4 Hadamard
+    - 14.1.2.5 controlled-NOT
+    - 14.1.2.6 Toffoli
+- 14.1.3 Quantum algorithms
+    - 14.1.3.1 quantum Fourier transform
+    - 14.1.3.2 Grover search
+    - 14.1.3.3 Shor factoring
+    - 14.1.3.4 phase estimation
+- 14.1.4 Fault tolerance
+    - 14.1.4.1 syndrome
+    - 14.1.4.2 stabilizer
+    - 14.1.4.3 logical qubit
+    - 14.1.4.4 physical qubit
+    - 14.1.4.5 surface code
+- 14.1.5 Quantum information science
+- 14.1.6 Qubits
+- 14.1.7 Quantum circuits
+- 14.1.8 Quantum programming
+- 14.1.9 Quantum simulation
+- 14.1.10 Quantum hardware
+- 14.1.11 Quantum error correction
+    - 14.1.11.1 Code families
+        - 14.1.11.1.1 Stabilizer codes
+            - 14.1.11.1.1.1 Syndrome-based correction
+                - 14.1.11.1.1.1.1 Logical qubits
+                - 14.1.11.1.1.1.2 Syndrome measurements
+                - 14.1.11.1.1.1.3 Decoding
+- 14.1.12 Quantum networking
+- 14.1.13 Quantum communication
+- 14.1.14 Quantum cryptography
+- 14.1.15 Hybrid quantum-classical computing
+
+### 14.2 Blockchain and Distributed Ledger Technologies
+- 14.2.1 Ledger models
+    - 14.2.1.1 public
+    - 14.2.1.2 permissioned
+    - 14.2.1.3 UTXO
+    - 14.2.1.4 account-based
+- 14.2.2 Block structures
+    - 14.2.2.1 block header
+    - 14.2.2.2 transaction
+    - 14.2.2.3 Merkle root
+    - 14.2.2.4 state root
+    - 14.2.2.5 validator
+- 14.2.3 Consensus
+    - 14.2.3.1 proof of work
+    - 14.2.3.2 proof of stake
+    - 14.2.3.3 Byzantine fault tolerance
+    - 14.2.3.4 finality
+- 14.2.4 Smart contract platforms
+    - 14.2.4.1 Ethereum
+    - 14.2.4.2 Hyperledger Fabric
+    - 14.2.4.3 Solidity
+    - 14.2.4.4 EVM
+- 14.2.5 Distributed ledgers
+    - 14.2.5.1 Transaction processing
+        - 14.2.5.1.1 Consensus
+            - 14.2.5.1.1.1 Ledger finality
+                - 14.2.5.1.1.1.1 Probabilistic finality
+                - 14.2.5.1.1.1.2 Deterministic finality
+                - 14.2.5.1.1.1.3 Fork handling
+- 14.2.6 Blockchain architecture
+- 14.2.7 Consensus mechanisms
+- 14.2.8 Public blockchains
+- 14.2.9 Private blockchains
+- 14.2.10 Permissioned blockchains
+- 14.2.11 Smart contracts
+- 14.2.12 Decentralized applications (DApps)
+- 14.2.13 Decentralized finance (DeFi)
+- 14.2.14 Digital assets
+- 14.2.15 Tokenization
+- 14.2.16 Decentralized identity
+- 14.2.17 Blockchain interoperability
+- 14.2.18 Blockchain security
+- 14.2.19 Web3 technologies
+
+### 14.3 Geospatial Information Technologies → 15.13, 15.6
+- 14.3.1 Spatial data
+    - 14.3.1.1 vector geometry
+    - 14.3.1.2 raster grid
+    - 14.3.1.3 coordinate reference system
+    - 14.3.1.4 projection
+    - 14.3.1.5 datum
+- 14.3.2 Spatial operations
+    - 14.3.2.1 buffer
+    - 14.3.2.2 intersect
+    - 14.3.2.3 union
+    - 14.3.2.4 overlay
+    - 14.3.2.5 spatial join
+    - 14.3.2.6 geocoding
+- 14.3.3 Formats and protocols
+    - 14.3.3.1 GeoJSON
+    - 14.3.3.2 GeoPackage
+    - 14.3.3.3 GeoTIFF
+    - 14.3.3.4 WMS
+    - 14.3.3.5 WFS
+    - 14.3.3.6 STAC
+- 14.3.4 GIS tools
+    - 14.3.4.1 QGIS
+    - 14.3.4.2 ArcGIS
+    - 14.3.4.3 GDAL
+    - 14.3.4.4 PostGIS
+- 14.3.5 Geographic information systems (GIS)
+    - 14.3.5.1 Feature data
+        - 14.3.5.1.1 Spatial APIs
+            - 14.3.5.1.1.1 Feature collections
+                - 14.3.5.1.1.1.1 Spatial bounds
+                - 14.3.5.1.1.1.2 Coordinate reference systems
+                - 14.3.5.1.1.1.3 Paging
+- 14.3.6 Global positioning systems (GPS)
+- 14.3.7 Global navigation satellite systems (GNSS)
+- 14.3.8 Remote sensing
+- 14.3.9 Satellite imaging
+- 14.3.10 Digital mapping
+- 14.3.11 Spatial databases
+- 14.3.12 Spatial data processing
+- 14.3.13 Location intelligence
+- 14.3.14 Geospatial analytics
+- 14.3.15 Geographic visualization
+- 14.3.16 Location-based services
+
+### 14.4 Neuromorphic and Alternative Computing
+- 14.4.1 Neuromorphic models
+    - 14.4.1.1 spiking neural network
+    - 14.4.1.2 spike timing
+    - 14.4.1.3 membrane potential
+    - 14.4.1.4 integrate-and-fire neuron
+- 14.4.2 Alternative computing
+    - 14.4.2.1 optical computing
+    - 14.4.2.2 analog computing
+    - 14.4.2.3 reversible computing
+    - 14.4.2.4 in-memory computing
+    - 14.4.2.5 stochastic computing
+- 14.4.3 Neuromorphic computing
+    - 14.4.3.1 Spiking networks
+        - 14.4.3.1.1 Neuron models
+            - 14.4.3.1.1.1 Integrate-and-fire models
+                - 14.4.3.1.1.1.1 Membrane potential
+                - 14.4.3.1.1.1.2 Threshold crossing
+                - 14.4.3.1.1.1.3 Reset behavior
+- 14.4.4 Brain-inspired computing
+- 14.4.5 Spiking neural networks
+- 14.4.6 Photonic computing
+- 14.4.7 Optical computing
+- 14.4.8 Analog computing
+- 14.4.9 In-memory computing
+- 14.4.10 Computational storage
+- 14.4.11 Molecular computing
+- 14.4.12 DNA computing
+- 14.4.13 Unconventional computing architectures
+
+### 14.5 Ubiquitous and Pervasive Computing → 16.1
+- 14.5.1 Context-aware systems
+    - 14.5.1.1 context model
+    - 14.5.1.2 presence
+    - 14.5.1.3 indoor location
+    - 14.5.1.4 activity recognition
+- 14.5.2 Device interaction
+    - 14.5.2.1 wearables
+    - 14.5.2.2 ambient display
+    - 14.5.2.3 proximity sensing
+    - 14.5.2.4 ubiquitous service discovery
+- 14.5.3 Context privacy
+    - 14.5.3.1 sensor permission
+    - 14.5.3.2 local inference
+    - 14.5.3.3 contextual consent
+    - 14.5.3.4 data minimization
+- 14.5.4 Ubiquitous computing
+- 14.5.5 Context-aware computing
+    - 14.5.5.1 Context modeling
+        - 14.5.5.1.1 Context inference
+            - 14.5.5.1.1.1 Sensor observations
+                - 14.5.5.1.1.1.1 Context freshness
+                - 14.5.5.1.1.1.2 Uncertainty
+                - 14.5.5.1.1.1.3 User consent
+- 14.5.6 Ambient intelligence
+- 14.5.7 Wearable computing
+- 14.5.8 Smart environments
+- 14.5.9 Sensor-based computing
+- 14.5.10 Human augmentation
+- 14.5.11 Brain-computer interfaces
+- 14.5.12 Intelligent personal devices
+- 14.5.13 Ambient computing
+
+### 14.6 Sustainable Computing and Green IT → 5.5
+- 14.6.1 Energy metrics
+    - 14.6.1.1 PUE
+    - 14.6.1.2 WUE
+    - 14.6.1.3 watts per workload
+    - 14.6.1.4 energy per transaction
+    - 14.6.1.5 embodied carbon
+- 14.6.2 Efficiency mechanisms
+    - 14.6.2.1 dynamic voltage and frequency scaling
+    - 14.6.2.2 resource consolidation
+    - 14.6.2.3 sleep state
+    - 14.6.2.4 efficient cooling
+- 14.6.3 Carbon-aware operations
+    - 14.6.3.1 carbon intensity
+    - 14.6.3.2 workload shifting
+    - 14.6.3.3 utilization
+    - 14.6.3.4 equipment lifecycle
+- 14.6.4 Energy-efficient computing
+- 14.6.5 Sustainable infrastructure
+- 14.6.6 Green data centers
+    - 14.6.6.1 Energy measurement
+        - 14.6.6.1.1 Data center efficiency
+            - 14.6.6.1.1.1 Facility metrics
+                - 14.6.6.1.1.1.1 IT equipment energy
+                - 14.6.6.1.1.1.2 Facility energy
+                - 14.6.6.1.1.1.3 Power usage effectiveness
+- 14.6.7 Carbon-aware computing
+- 14.6.8 Sustainable software engineering
+- 14.6.9 Cloud sustainability
+- 14.6.10 Electronic waste management
+- 14.6.11 Hardware recycling
+- 14.6.12 Technology lifecycle sustainability
+- 14.6.13 Environmental monitoring technologies
+
+### 14.7 Scientific and Numerical Computing → 5.9, 15.13
+- 14.7.1 Scientific workloads
+    - 14.7.1.1 finite elements
+    - 14.7.1.2 finite volumes
+    - 14.7.1.3 molecular data analysis
+    - 14.7.1.4 climate simulation
+    - 14.7.1.5 computational fluid dynamics
+- 14.7.2 Research software infrastructure
+    - 14.7.2.1 reproducible environment
+    - 14.7.2.2 workflow provenance
+    - 14.7.2.3 persistent identifier
+    - 14.7.2.4 archival package
+- 14.7.3 Parallel numerical libraries
+    - 14.7.3.1 BLAS
+    - 14.7.3.2 LAPACK
+    - 14.7.3.3 PETSc
+    - 14.7.3.4 OpenBLAS
+
+### 14.8 Research Computing Infrastructure → 5.9
+- 14.8.1 Spatial and research computing systems
+    - 14.8.1.1 GIS workbench
+    - 14.8.1.2 digital repository
+    - 14.8.1.3 research data archive
+    - 14.8.1.4 research workflow scheduler
+- 14.8.2 Research infrastructure operations
+    - 14.8.2.1 high-throughput storage
+    - 14.8.2.2 instrument integration
+    - 14.8.2.3 checkpointing
+    - 14.8.2.4 data staging
+- 14.8.3 Research governance
+    - 14.8.3.1 reproducibility record
+    - 14.8.3.2 dataset citation metadata
+    - 14.8.3.3 restricted-access enclave
+
+## 15 Industry-Specific Information Technology
+
+### 15.1 Financial Technology → 10.5, 15.7
+- 15.1.1 Digital payments
+    - 15.1.1.1 UPI
+        - 15.1.1.1.1 payer PSP
+        - 15.1.1.1.2 payee PSP
+        - 15.1.1.1.3 remitter bank
+        - 15.1.1.1.4 beneficiary bank
+        - 15.1.1.1.5 NPCI switch
+        - 15.1.1.1.6 VPA
+        - 15.1.1.1.7 UPI PIN
+        - 15.1.1.1.8 transaction reference
+        - 15.1.1.1.9 Consumer applications
+            - 15.1.1.1.9.1 BHIM
+            - 15.1.1.1.9.2 PhonePe
+            - 15.1.1.1.9.3 Google Pay
+        - 15.1.1.1.10 Transaction records
+            - 15.1.1.1.10.1 payment request
+            - 15.1.1.1.10.2 payment status
+            - 15.1.1.1.10.3 transaction reference
+            - 15.1.1.1.10.4 reversal record
+            - 15.1.1.1.10.5 dispute reference
+    - 15.1.1.2 instant payments
+    - 15.1.1.3 tokenization
+    - 15.1.1.4 clearing
+    - 15.1.1.5 settlement
+    - 15.1.1.6 dispute lifecycle
+    - 15.1.1.7 Payment processing
+        - 15.1.1.7.1 Payment tokenization
+            - 15.1.1.7.1.1 Card-data protection
+                - 15.1.1.7.1.1.1 Token vault
+                - 15.1.1.7.1.1.2 Token mapping
+                - 15.1.1.7.1.1.3 Scope boundaries
+- 15.1.2 FinTech platforms
+    - 15.1.2.1 open banking
+    - 15.1.2.2 account aggregation
+    - 15.1.2.3 digital identity
+    - 15.1.2.4 digital wallet
+    - 15.1.2.5 fraud monitoring
+- 15.1.3 Financial exchange interfaces
+    - 15.1.3.1 payment request
+    - 15.1.3.2 authorization
+    - 15.1.3.3 confirmation
+    - 15.1.3.4 reconciliation
+    - 15.1.3.5 reversal
+- 15.1.4 Digital banking
+- 15.1.5 Mobile banking
+- 15.1.6 Payment gateways
+- 15.1.7 Financial market technologies
+- 15.1.8 Algorithmic trading systems
+- 15.1.9 Lending technologies
+- 15.1.10 Wealth management technologies
+- 15.1.11 InsurTech
+- 15.1.12 RegTech
+- 15.1.13 Fraud prevention technologies
+
+### 15.2 Healthcare Information Technology → 15.11
+- 15.2.1 Clinical systems
+    - 15.2.1.1 EHR
+    - 15.2.1.2 computerized provider order entry
+    - 15.2.1.3 clinical decision support
+    - 15.2.1.4 patient portal
+    - 15.2.1.5 e-prescribing
+- 15.2.2 Interoperability
+    - 15.2.2.1 HL7 FHIR
+        - 15.2.2.1.1 Patient
+        - 15.2.2.1.2 Encounter
+        - 15.2.2.1.3 Observation
+        - 15.2.2.1.4 MedicationRequest
+        - 15.2.2.1.5 Bundle
+    - 15.2.2.2 DICOM
+        - 15.2.2.2.1 study
+        - 15.2.2.2.2 series
+        - 15.2.2.2.3 instance
+        - 15.2.2.2.4 SOP class
+        - 15.2.2.2.5 transfer syntax
+- 15.2.3 Administrative systems
+    - 15.2.3.1 claims
+    - 15.2.3.2 revenue cycle
+    - 15.2.3.3 scheduling
+    - 15.2.3.4 master patient index
+- 15.2.4 Healthcare interoperability
+    - 15.2.4.1 HL7 FHIR → 15.2.2.1
+    - 15.2.4.2 FHIR data exchange
+        - 15.2.4.2.1 Clinical resources
+            - 15.2.4.2.1.1 Observation data
+                - 15.2.4.2.1.1.1 Codes
+                - 15.2.4.2.1.1.2 Subject reference
+                - 15.2.4.2.1.1.3 Value and units
+- 15.2.5 Medical imaging
+    - 15.2.5.1 DICOM → 15.2.2.2
+- 15.2.6 Electronic health records (EHR)
+- 15.2.7 Electronic medical records (EMR)
+- 15.2.8 Hospital information systems
+- 15.2.9 Clinical information systems
+- 15.2.10 Clinical decision support systems
+- 15.2.11 Medical imaging systems
+- 15.2.12 Laboratory information systems
+- 15.2.13 Telemedicine
+- 15.2.14 Digital health platforms
+- 15.2.15 Connected medical devices
+- 15.2.16 Healthcare informatics
+- 15.2.17 Healthcare cybersecurity
+
+### 15.3 Educational Technology
+- 15.3.1 Learning platforms
+    - 15.3.1.1 LMS
+    - 15.3.1.2 student information system
+    - 15.3.1.3 assessment platform
+    - 15.3.1.4 learning record store
+- 15.3.2 Learning standards
+    - 15.3.2.1 SCORM
+    - 15.3.2.2 xAPI
+    - 15.3.2.3 LTI
+    - 15.3.2.4 QTI
+- 15.3.3 Learning analytics
+    - 15.3.3.1 activity event
+    - 15.3.3.2 completion
+    - 15.3.3.3 competency
+    - 15.3.3.4 gradebook
+    - 15.3.3.5 intervention flag
+- 15.3.4 Learning management systems
+- 15.3.5 Online learning platforms
+- 15.3.6 Virtual classrooms
+- 15.3.7 Student information systems
+- 15.3.8 Digital assessment systems
+    - 15.3.8.1 Assessment design
+        - 15.3.8.1.1 Item banks
+            - 15.3.8.1.1.1 Test assembly
+                - 15.3.8.1.1.1.1 Competency mapping
+                - 15.3.8.1.1.1.2 Difficulty tags
+                - 15.3.8.1.1.1.3 Version control
+- 15.3.9 Adaptive learning
+- 15.3.10 Intelligent tutoring systems
+- 15.3.11 Educational simulation
+- 15.3.12 Digital educational resources
+
+### 15.4 Government Technology → 15.18
+- 15.4.1 Digital government services
+    - 15.4.1.1 single sign-on
+    - 15.4.1.2 service portal
+    - 15.4.1.3 case management
+    - 15.4.1.4 registry
+    - 15.4.1.5 open-data portal
+- 15.4.2 Public administration
+    - 15.4.2.1 tax systems
+    - 15.4.2.2 citizen identity
+    - 15.4.2.3 procurement platform
+    - 15.4.2.4 records retention
+    - 15.4.2.5 geospatial services
+- 15.4.3 Digital government
+- 15.4.4 Electronic governance
+- 15.4.5 Public administration systems
+- 15.4.6 Digital identity systems
+- 15.4.7 Government service portals
+- 15.4.8 Tax administration systems
+- 15.4.9 Public records systems
+- 15.4.10 Election management systems
+- 15.4.11 Public safety information systems
+- 15.4.12 Government data platforms
+    - 15.4.12.1 Data publication
+        - 15.4.12.1.1 Open data portals
+            - 15.4.12.1.1.1 Dataset discovery
+                - 15.4.12.1.1.1.1 Metadata catalogs
+                - 15.4.12.1.1.1.2 License metadata
+                - 15.4.12.1.1.1.3 Update cadence
+- 15.4.13 Civic technology
+
+### 15.5 Legal Technology
+- 15.5.1 Legal practice systems
+    - 15.5.1.1 matter management
+    - 15.5.1.2 case docketing
+    - 15.5.1.3 contract lifecycle
+    - 15.5.1.4 e-discovery
+- 15.5.2 Evidence processing
+    - 15.5.2.1 preservation
+    - 15.5.2.2 collection
+    - 15.5.2.3 deduplication
+    - 15.5.2.4 review
+    - 15.5.2.5 production
+- 15.5.3 Document controls
+    - 15.5.3.1 privilege flag
+    - 15.5.3.2 redaction
+    - 15.5.3.3 retention
+    - 15.5.3.4 audit history
+- 15.5.4 Legal research platforms
+- 15.5.5 Legal case management
+- 15.5.6 Contract management
+- 15.5.7 Electronic discovery
+    - 15.5.7.1 Records processing
+        - 15.5.7.1.1 Review preparation
+            - 15.5.7.1.1.1 Document review
+                - 15.5.7.1.1.1.1 Deduplication
+                - 15.5.7.1.1.1.2 Legal holds
+                - 15.5.7.1.1.1.3 Privilege review
+- 15.5.8 Legal document automation
+- 15.5.9 Regulatory monitoring
+- 15.5.10 Legal analytics
+- 15.5.11 Digital evidence systems
+- 15.5.12 Compliance management
+
+### 15.6 Agricultural Technology → 14.3
+- 15.6.1 Precision agriculture
+    - 15.6.1.1 field boundary
+    - 15.6.1.2 yield map
+    - 15.6.1.3 variable-rate prescription
+    - 15.6.1.4 soil moisture
+    - 15.6.1.5 weather station
+    - 15.6.1.6 Field data
+        - 15.6.1.6.1 Sensor-guided irrigation
+            - 15.6.1.6.1.1 Soil water monitoring
+                - 15.6.1.6.1.1.1 Sensor calibration
+                - 15.6.1.6.1.1.2 Field zones
+                - 15.6.1.6.1.1.3 Threshold alerts
+- 15.6.2 Farm information systems
+    - 15.6.2.1 crop record
+    - 15.6.2.2 herd record
+    - 15.6.2.3 input inventory
+    - 15.6.2.4 traceability
+    - 15.6.2.5 equipment telematics
+- 15.6.3 Agricultural IoT
+- 15.6.4 Smart irrigation
+- 15.6.5 Crop monitoring
+- 15.6.6 Agricultural robotics
+- 15.6.7 Agricultural drones
+- 15.6.8 Farm management systems
+- 15.6.9 Soil analytics
+- 15.6.10 Weather analytics
+- 15.6.11 Agricultural supply-chain systems
+
+### 15.7 Retail and E-Commerce Technology → 15.1
+- 15.7.1 Commerce systems
+    - 15.7.1.1 storefront
+    - 15.7.1.2 product information management
+    - 15.7.1.3 cart
+    - 15.7.1.4 checkout
+    - 15.7.1.5 point of sale
+- 15.7.2 Merchandising data
+    - 15.7.2.1 SKU
+    - 15.7.2.2 product variant
+    - 15.7.2.3 price book
+    - 15.7.2.4 stock status
+    - 15.7.2.5 promotion rule
+- 15.7.3 Order lifecycle
+    - 15.7.3.1 authorization
+    - 15.7.3.2 fulfillment
+    - 15.7.3.3 shipment
+    - 15.7.3.4 return
+    - 15.7.3.5 refund
+- 15.7.4 E-commerce platforms
+- 15.7.5 Point-of-sale systems
+- 15.7.6 Digital storefronts
+- 15.7.7 Product information management
+    - 15.7.7.1 Merchandising
+        - 15.7.7.1.1 Product data management
+            - 15.7.7.1.1.1 Catalog model
+                - 15.7.7.1.1.1.1 Product families
+                - 15.7.7.1.1.1.2 Variants
+                - 15.7.7.1.1.1.3 Attribute validation
+- 15.7.8 Inventory management
+- 15.7.9 Retail analytics
+- 15.7.10 Recommendation systems
+- 15.7.11 Digital marketing
+- 15.7.12 Customer loyalty systems
+- 15.7.13 Omnichannel commerce
+- 15.7.14 Online payment integration
+
+### 15.8 Transportation and Logistics Technology → 10.3, 15.16
+- 15.8.1 Transport systems
+    - 15.8.1.1 fleet telematics
+    - 15.8.1.2 route planning
+    - 15.8.1.3 dispatch
+    - 15.8.1.4 smart ticketing
+- 15.8.2 Logistics records
+    - 15.8.2.1 consignment
+    - 15.8.2.2 container
+    - 15.8.2.3 waypoint
+    - 15.8.2.4 proof of delivery
+    - 15.8.2.5 estimated arrival
+- 15.8.3 Interchange standards
+    - 15.8.3.1 EDI
+    - 15.8.3.2 GS1 identifiers
+    - 15.8.3.3 transport event interchange
+- 15.8.4 Intelligent transportation systems
+- 15.8.5 Fleet management
+    - 15.8.5.1 Fleet systems
+        - 15.8.5.1.1 Vehicle telemetry
+            - 15.8.5.1.1.1 Location data
+                - 15.8.5.1.1.1.1 GPS sampling
+                - 15.8.5.1.1.1.2 Map matching
+                - 15.8.5.1.1.1.3 Geofence events
+- 15.8.6 Traffic management
+- 15.8.7 Vehicle tracking
+- 15.8.8 Route optimization
+- 15.8.9 Logistics platforms
+- 15.8.10 Warehouse automation
+- 15.8.11 Transportation analytics
+- 15.8.12 Autonomous transportation
+- 15.8.13 Aviation information systems
+- 15.8.14 Railway information systems
+- 15.8.15 Maritime information systems
+
+### 15.9 Energy and Utility Technologies → 12.3, 15.14
+- 15.9.1 Utility IT
+    - 15.9.1.1 AMI
+    - 15.9.1.2 meter data management
+    - 15.9.1.3 outage management
+    - 15.9.1.4 distribution management
+- 15.9.2 Grid information
+    - 15.9.2.1 meter interval
+    - 15.9.2.2 outage event
+    - 15.9.2.3 feeder record
+    - 15.9.2.4 load forecast
+    - 15.9.2.5 demand response
+- 15.9.3 Energy monitoring
+    - 15.9.3.1 submeter
+    - 15.9.3.2 power quality
+    - 15.9.3.3 renewable generation telemetry
+    - 15.9.3.4 billing integration
+- 15.9.4 Smart grids
+- 15.9.5 Energy management systems
+- 15.9.6 Power system monitoring
+- 15.9.7 Renewable energy management
+- 15.9.8 Smart metering
+    - 15.9.8.1 Meter data collection
+        - 15.9.8.1.1 Meter data management
+            - 15.9.8.1.1.1 Interval data assurance
+                - 15.9.8.1.1.1.1 Missing interval detection
+                - 15.9.8.1.1.1.2 Estimation
+                - 15.9.8.1.1.1.3 Validation rules
+- 15.9.9 Utility billing systems
+- 15.9.10 Water management systems
+- 15.9.11 Oil and gas information systems
+- 15.9.12 Industrial monitoring
+- 15.9.13 Energy analytics
+- 15.9.14 Critical infrastructure protection
+
+### 15.10 Media and Entertainment Technology → 13.3, 16.4
+- 15.10.1 Media workflows
+    - 15.10.1.1 ingest
+    - 15.10.1.2 transcoding
+    - 15.10.1.3 editing
+    - 15.10.1.4 packaging
+    - 15.10.1.5 distribution
+    - 15.10.1.6 archival
+- 15.10.2 Streaming formats
+    - 15.10.2.1 HLS
+    - 15.10.2.2 MPEG-DASH
+    - 15.10.2.3 manifest
+    - 15.10.2.4 media segment
+    - 15.10.2.5 adaptive bitrate
+- 15.10.3 Rights and discovery
+    - 15.10.3.1 DRM
+    - 15.10.3.2 content identifier
+    - 15.10.3.3 catalog metadata
+    - 15.10.3.4 captions
+    - 15.10.3.5 accessibility track
+- 15.10.4 Digital publishing
+- 15.10.5 Content delivery
+- 15.10.6 Video streaming
+    - 15.10.6.1 Adaptive delivery
+        - 15.10.6.1.1 Encoding representations
+            - 15.10.6.1.1.1 Bitrate adaptation
+                - 15.10.6.1.1.1.1 Segment duration
+                - 15.10.6.1.1.1.2 Buffer occupancy
+                - 15.10.6.1.1.1.3 Representation switching
+- 15.10.7 Audio streaming
+- 15.10.8 Broadcasting systems
+- 15.10.9 Digital advertising
+- 15.10.10 Media management systems
+- 15.10.11 Content recommendation
+- 15.10.12 Digital rights management
+- 15.10.13 Social media platforms
+- 15.10.14 Interactive entertainment
+
+### 15.11 Bioinformatics and Computational Biology → 15.2
+- 15.11.1 Biological data management
+    - 15.11.1.1 Data formats
+        - 15.11.1.1.1 FASTA
+        - 15.11.1.1.2 FASTQ
+        - 15.11.1.1.3 SAM
+        - 15.11.1.1.4 BAM
+        - 15.11.1.1.5 VCF
+    - 15.11.1.2 Genomic file formats
+        - 15.11.1.2.1 Variant data formats
+            - 15.11.1.2.1.1 Variant record structure
+                - 15.11.1.2.1.1.1 Reference assembly
+                - 15.11.1.2.1.1.2 Coordinate conventions
+                - 15.11.1.2.1.1.3 Annotation metadata
+- 15.11.2 Scientific data stewardship
+    - 15.11.2.1 accession identifier
+    - 15.11.2.2 sample metadata
+    - 15.11.2.3 reference assembly
+    - 15.11.2.4 annotation
+    - 15.11.2.5 provenance
+- 15.11.3 Computational analysis
+    - 15.11.3.1 sequence alignment
+    - 15.11.3.2 gene expression matrices
+    - 15.11.3.3 ontology annotation
+    - 15.11.3.4 visualization
+- 15.11.4 Genomic computing
+- 15.11.5 Proteomic computing
+- 15.11.6 Computational genetics
+- 15.11.7 Biological sequence analysis
+- 15.11.8 Biomedical data science
+- 15.11.9 Biological information systems
+
+### 15.12 Defense, Aerospace and Space Information Technology → 1.10
+- 15.12.1 Civil and safety-critical systems
+    - 15.12.1.1 flight management computing
+    - 15.12.1.2 avionics data buses
+    - 15.12.1.3 space weather processing
+    - 15.12.1.4 satellite telemetry archival
+- 15.12.2 Avionics assurance
+    - 15.12.2.1 DO-178C
+    - 15.12.2.2 DO-254
+    - 15.12.2.3 redundancy
+    - 15.12.2.4 fault isolation
+    - 15.12.2.5 independent verification
+- 15.12.3 Ground and satellite data
+    - 15.12.3.1 command authorization
+    - 15.12.3.2 telemetry packet record
+    - 15.12.3.3 ground station scheduling
+    - 15.12.3.4 asset registry
+- 15.12.4 Aerospace information systems
+- 15.12.5 Satellite information systems
+    - 15.12.5.1 Satellite data management
+        - 15.12.5.1.1 Telemetry records
+            - 15.12.5.1.1.1 Ground data quality
+                - 15.12.5.1.1.1.1 Timestamp alignment
+                - 15.12.5.1.1.1.2 Missing-data checks
+                - 15.12.5.1.1.1.3 Metadata validation
+- 15.12.6 Space communications
+- 15.12.7 Avionics computing
+- 15.12.8 Mission management systems
+- 15.12.9 Aerospace simulation
+- 15.12.10 Geospatial intelligence
+- 15.12.11 Secure communications
+- 15.12.12 Critical systems engineering
+- 15.12.13 Space-based computing
+- 15.12.14 Aerospace cybersecurity
+
+### 15.13 Environmental and Climate Information Technology → 14.3, 14.7
+- 15.13.1 Environmental data formats
+    - 15.13.1.1 netCDF
+    - 15.13.1.2 CF Metadata Conventions
+    - 15.13.1.3 GRIB
+    - 15.13.1.4 HDF5
+- 15.13.2 Environmental analytics
+    - 15.13.2.1 climate reanalysis
+    - 15.13.2.2 emissions inventory
+    - 15.13.2.3 watershed model
+    - 15.13.2.4 air quality index
+- 15.13.3 Observational systems
+    - 15.13.3.1 remote sensing imagery
+    - 15.13.3.2 weather radar
+    - 15.13.3.3 station network
+    - 15.13.3.4 surface observation
+    - 15.13.3.5 geospatial catalog
+- 15.13.4 Environmental and climate data
+    - 15.13.4.1 netCDF
+    - 15.13.4.2 CF Metadata Conventions
+- 15.13.5 Environmental information systems
+    - 15.13.5.1 Remote sensing
+        - 15.13.5.1.1 Satellite imagery products
+            - 15.13.5.1.1.1 Surface reflectance analysis
+                - 15.13.5.1.1.1.1 Cloud masking
+                - 15.13.5.1.1.1.2 Quality flags
+                - 15.13.5.1.1.1.3 Band metadata
+- 15.13.6 Climate modeling
+- 15.13.7 Weather information systems
+- 15.13.8 Environmental sensor networks
+- 15.13.9 Disaster monitoring systems
+- 15.13.10 Pollution monitoring
+- 15.13.11 Climate analytics
+- 15.13.12 Environmental geographic information systems
+- 15.13.13 Natural resource management
+- 15.13.14 Sustainability reporting systems
+
+### 15.14 Smart Cities and Building Technology → 15.9
+- 15.14.1 Grid and utility applications
+    - 15.14.1.1 grid data acquisition
+    - 15.14.1.2 distributed energy resource management
+    - 15.14.1.3 demand forecasting
+    - 15.14.1.4 outage notifications
+- 15.14.2 Building technology
+    - 15.14.2.1 building management system
+    - 15.14.2.2 BACnet
+    - 15.14.2.3 energy management
+    - 15.14.2.4 occupancy sensing
+- 15.14.3 Smart-city systems
+    - 15.14.3.1 civic sensors
+    - 15.14.3.2 public infrastructure inventory
+    - 15.14.3.3 smart lighting
+    - 15.14.3.4 integrated mobility data
+
+### 15.15 Insurance Technology → 10.5
+- 15.15.1 Insurance operations
+    - 15.15.1.1 policy administration
+    - 15.15.1.2 rating engine
+    - 15.15.1.3 underwriting workbench
+    - 15.15.1.4 claims platform
+- 15.15.2 Insurance records
+    - 15.15.2.1 coverage
+    - 15.15.2.2 endorsement
+    - 15.15.2.3 loss event
+    - 15.15.2.4 reserve
+    - 15.15.2.5 settlement
+- 15.15.3 Insurance risk analytics
+    - 15.15.3.1 catastrophe model
+    - 15.15.3.2 exposure aggregation
+    - 15.15.3.3 claims fraud detection
+
+### 15.16 Travel and Hospitality Technology → 15.8
+- 15.16.1 Hospitality technology
+    - 15.16.1.1 property management system
+    - 15.16.1.2 central reservation system
+    - 15.16.1.3 channel manager
+    - 15.16.1.4 guest profile
+- 15.16.2 Travel systems
+    - 15.16.2.1 itinerary
+    - 15.16.2.2 reservation record
+    - 15.16.2.3 fare class
+    - 15.16.2.4 seat inventory
+    - 15.16.2.5 passenger service system
+- 15.16.3 Venue operations
+    - 15.16.3.1 event registration
+    - 15.16.3.2 ticketing
+    - 15.16.3.3 access control
+    - 15.16.3.4 occupancy monitoring
+
+### 15.17 Construction and Built-Environment Technology → 12.5
+- 15.17.1 Construction information systems
+    - 15.17.1.1 BIM
+    - 15.17.1.2 digital construction model
+    - 15.17.1.3 project common data environment
+    - 15.17.1.4 asset handover
+- 15.17.2 Built-environment standards
+    - 15.17.2.1 IFC
+    - 15.17.2.2 COBie
+    - 15.17.2.3 ISO 19650
+    - 15.17.2.4 classification code
+- 15.17.3 Project controls
+    - 15.17.3.1 schedule model
+    - 15.17.3.2 cost model
+    - 15.17.3.3 issue log
+    - 15.17.3.4 revision status
+    - 15.17.3.5 clash detection
+
+### 15.18 Public Safety and Emergency Management IT → 15.4
+- 15.18.1 Defense administrative and assurance systems
+    - 15.18.1.1 personnel information system
+    - 15.18.1.2 logistics inventory
+    - 15.18.1.3 records management
+    - 15.18.1.4 compliance evidence
+- 15.18.2 Emergency management technology
+    - 15.18.2.1 emergency notification
+    - 15.18.2.2 incident command records
+    - 15.18.2.3 resource tracking
+    - 15.18.2.4 common operating picture
+- 15.18.3 Public-safety interoperability
+    - 15.18.3.1 computer-aided dispatch
+    - 15.18.3.2 emergency communications
+    - 15.18.3.3 incident geocoding
+    - 15.18.3.4 audit trails
+
+## 16 Computing, Society, and Standards
+
+### 16.1 Computing and Society → 14.5
+- 16.1.1 Civic and societal computing
+    - 16.1.1.1 digital inclusion
+    - 16.1.1.2 public-interest technology
+    - 16.1.1.3 civic participation platforms
+    - 16.1.1.4 social computing
+- 16.1.2 Computing ethics
+    - 16.1.2.1 professional responsibility
+    - 16.1.2.2 consent
+    - 16.1.2.3 algorithmic accountability
+    - 16.1.2.4 accessibility
+    - 16.1.2.5 research ethics
+- 16.1.3 Sociotechnical systems
+    - 16.1.3.1 stakeholder analysis
+    - 16.1.3.2 human oversight
+    - 16.1.3.3 participatory design
+    - 16.1.3.4 escalation path
+
+### 16.2 Standardization and Interoperability → 4.8
+- 16.2.1 Specification lifecycle
+    - 16.2.1.1 working group
+    - 16.2.1.2 proposal
+    - 16.2.1.3 draft
+    - 16.2.1.4 ballot
+    - 16.2.1.5 ratification
+    - 16.2.1.6 revision
+    - 16.2.1.7 withdrawal
+- 16.2.2 Interoperability assurance
+    - 16.2.2.1 conformance
+    - 16.2.2.2 profile
+    - 16.2.2.3 implementation option
+    - 16.2.2.4 test vector
+    - 16.2.2.5 compatibility matrix
+- 16.2.3 Standards organizations
+    - 16.2.3.1 ISO
+    - 16.2.3.2 IEC
+    - 16.2.3.3 IEEE
+    - 16.2.3.4 IETF
+    - 16.2.3.5 W3C
+    - 16.2.3.6 OASIS
+    - 16.2.3.7 ITU
+
+### 16.3 Library and Cultural Heritage Informatics → 3.8, 10.6, 16.4
+- 16.3.1 Library informatics
+    - 16.3.1.1 MARC 21
+    - 16.3.1.2 Dublin Core
+    - 16.3.1.3 BIBFRAME
+    - 16.3.1.4 authority record
+    - 16.3.1.5 discovery catalog
+- 16.3.2 Digital preservation
+    - 16.3.2.1 OAIS
+    - 16.3.2.2 ingest
+    - 16.3.2.3 archival information package
+    - 16.3.2.4 fixity
+    - 16.3.2.5 format migration
+    - 16.3.2.6 preservation metadata
+- 16.3.3 Cultural heritage systems
+    - 16.3.3.1 IIIF
+    - 16.3.3.2 object record
+    - 16.3.3.3 digital surrogate
+    - 16.3.3.4 rights metadata
+
+### 16.4 Digital Publishing and Preservation → 3.8, 15.10, 16.3
+- 16.4.1 Block and paper archives
+    - 16.4.1.1 image capture
+    - 16.4.1.2 OCR
+    - 16.4.1.3 checksum
+    - 16.4.1.4 retention class
+    - 16.4.1.5 indexed metadata
+- 16.4.2 Digital publishing
+    - 16.4.2.1 EPUB
+    - 16.4.2.2 PDF/A
+    - 16.4.2.3 WebVTT
+    - 16.4.2.4 TTML
+    - 16.4.2.5 captions
+    - 16.4.2.6 document accessibility
+- 16.4.3 Publishing operations
+    - 16.4.3.1 content workflow
+    - 16.4.3.2 editorial roles
+    - 16.4.3.3 structured authoring
+    - 16.4.3.4 version control
